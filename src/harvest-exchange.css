@@ -1,0 +1,30 @@
+.exchange-sheet {container-type:inline-size;display:grid;gap:20px;color:var(--ui-ink)}
+.exchange-intro,.exchange-order {min-width:0}
+.exchange-season,.exchange-count span,.exchange-empty span,.exchange-awards small {color:var(--ui-muted);font-size:0.8125rem}
+#panel-body .exchange-season {margin:0 0 5px;font-weight:600}
+.exchange-count {display:flex;align-items:baseline;gap:9px}
+.exchange-count strong {font:600 clamp(2.125rem,7cqw,3rem)/1.2 var(--ui-numeric);letter-spacing:-.015em;font-variant-numeric:tabular-nums}
+.exchange-count small {font:500 0.9375rem/1 var(--ui-sans);color:var(--ui-muted)}
+.exchange-intro>p:not(.exchange-season),.exchange-terms p {line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.exchange-terms {margin-top:5px}
+.exchange-terms summary {display:list-item;width:fit-content;min-height:44px;padding-block:11px;cursor:pointer;color:var(--ui-accent);font-weight:600;font-size:0.8125rem}
+.exchange-rows {list-style:none;margin:0 0 12px;padding:0;border-block-start:1px solid var(--ui-ink)}
+.exchange-row {
+ display:grid;grid-template-columns:minmax(60px,5em) minmax(0,1fr);align-items:center;
+ gap:6px 10px;min-height:60px;padding:6px 0;border-block-end:1px solid var(--ui-rule);
+}
+.exchange-row>strong {font:700 0.9375rem/1.4 var(--ui-serif);word-break:keep-all}
+.exchange-choice {display:flex;align-items:center;gap:6px;min-width:0}
+.exchange-choice img {width:clamp(34px,7cqw,50px);height:44px;object-fit:contain;flex:none}
+.exchange-choice select {width:100%;min-width:0;min-height:44px;color:var(--ui-ink);background:#fcfaf2;border:1px solid #a4af9c;border-radius:2px;padding:4px;font:500 1rem/1.4 var(--ui-sans)}
+.exchange-empty {grid-template-columns:minmax(60px,5em) minmax(0,1fr) auto}
+#panel .exchange-empty .chip {min-height:44px;background:transparent;color:var(--ui-ink);border:0;text-decoration:underline;text-decoration-color:var(--ui-rule);text-underline-offset:4px}
+.exchange-total {display:flex;justify-content:space-between;gap:8px;margin:8px 0;color:var(--ui-ink);font-size:0.875rem;font-variant-numeric:tabular-nums}
+.exchange-awards {grid-column:1/-1}
+.exchange-awards>div {display:grid;gap:3px;margin:8px 0 12px}
+@container(min-width:39rem) {
+ .exchange-sheet>.exchange-intro {grid-area:1/1}
+ .exchange-sheet>.exchange-order {grid-area:1/2}
+ .exchange-intro {width:clamp(168px,31cqw,245px);padding-inline-end:15px}
+ .exchange-order {width:calc(100cqw - clamp(168px,31cqw,245px) - 20px)}
+}

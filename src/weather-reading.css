@@ -1,0 +1,27 @@
+.weather-reading {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;margin:3px 0 16px;padding:8px 0 15px;border-bottom:1px solid var(--page-line);color:var(--page-ink);}
+.weather-symbol {flex:none;width:44px;height:44px;display:grid;place-items:center;background:#e5e6d8;border-radius:50%;color:#415a45;}
+.weather-symbol svg {width:26px;height:26px;stroke-width:1.45;}
+.weather-reading small,.weather-reading dt,.daybook-date,.daybook-rows dt {color:var(--page-light);font:500 .8rem/1.45 var(--ui-sans);}
+.weather-reading strong {display:block;font:700 clamp(1.25rem,3.5vw,1.85rem)/1.4 var(--ui-serif);letter-spacing:-.015em;}
+.weather-temperature {font-family:var(--ui-sans);font-weight:600;white-space:nowrap;letter-spacing:-.015em;}
+.weather-reading dl {margin:0 0 0 auto;text-align:end;}
+.weather-reading dd {margin:0;font:600 1.18rem/1.45 var(--ui-numeric);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.weather-register>.weather-reading {margin-bottom:0;border-bottom:0;}
+.excursion-weather {container:daybook / inline-size;}
+.excursion-weather>h3 {margin-top:1.3rem;}
+.daybook-rows {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;margin:12px 0 18px;list-style:none;border-block:1px solid var(--page-line);}
+.daybook-rows li {min-width:0;padding:11px 8px;border-inline-start:1px solid var(--page-line);}
+.daybook-rows li:first-child {border-inline-start:0;}
+.daybook-rows strong {display:flex;align-items:center;gap:5px;padding:7px 0;color:var(--page-ink);font:600 1rem/1.4 var(--ui-sans);}
+.daybook-rows strong svg {flex:none;width:17px;height:17px;stroke-width:1.7;}
+.daybook-rows dl {display:grid;gap:4px;margin:0;}
+.daybook-rows dl>div {display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 6px;}
+.daybook-rows dd {margin:0;font:600 .88rem/1.4 var(--ui-sans);font-variant-numeric:tabular-nums;}
+@container daybook (max-width:29em){
+ .daybook-rows {grid-template-columns:minmax(0,1fr);}
+ .daybook-rows li {display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.94fr) minmax(0,1.1fr);gap:7px;align-items:center;padding:8px 0;border:0;}
+ .daybook-rows li+li {border-top:1px solid var(--page-line);}
+ .daybook-rows strong {padding:0;}
+ .daybook-rows dl {justify-items:end;text-align:end;}
+ .daybook-rows dl>div {justify-content:end;}
+}

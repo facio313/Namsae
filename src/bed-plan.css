@@ -1,0 +1,53 @@
+.plan-sheet {container-type:inline-size;color:var(--ui-ink)}
+.plan-spread {display:grid;align-items:start;gap:15px}
+.plan-setup,.plan-work,.plan-picker {min-width:0;display:grid;gap:11px}
+#panel-body .plan-intro {margin:0;font-size:0.875rem;line-height:1.65}
+.plan-sheet .plan-tools {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;border-block:1px solid var(--ui-rule)}
+#panel .plan-tools .chip {min-width:0;min-height:44px;padding:5px 3px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--ui-muted)}
+#panel .plan-tools [aria-pressed="true"] {border-bottom-color:var(--ui-accent);color:var(--ui-ink)}
+.plan-seed-choice,.plan-crop-choice,.plan-variety {min-width:0;color:var(--ui-ink);background:transparent;text-align:start}
+.plan-seed-choice {display:flex;align-items:center;gap:8px;width:100%;min-height:56px;padding:4px 0;border-bottom:1px solid var(--ui-rule)}
+.plan-seed-choice>img,.plan-crop-choice>img {display:block;width:36px;height:39px;object-fit:contain;flex:none}
+.plan-seed-choice span,.plan-crop-choice span,.plan-variety {display:flex;flex-direction:column;justify-content:center}
+.plan-seed-choice strong,.plan-variety strong {font:700 0.9375rem/1.45 var(--ui-serif)}
+.plan-crop-choice span {font-size:0.875rem;line-height:1.4}
+.plan-seed-choice small,.plan-crop-choice small,.plan-variety small {font:500 0.75rem/1.5 var(--ui-sans);color:var(--ui-muted)}
+.plan-seed-choice b {margin-left:auto;color:var(--ui-accent);font:600 0.8125rem/1.4 var(--ui-sans);white-space:nowrap}
+.plan-picker {border-bottom:1px solid var(--ui-rule);padding:0 0 10px}
+.plan-crops {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px}
+.plan-crop-choice {display:flex;align-items:center;gap:4px;min-height:45px;padding:3px}
+.plan-crop-choice>img {width:27px;height:30px}
+.plan-crop-choice[aria-pressed="true"],.plan-variety[aria-pressed="true"] {background:#e7eadc;box-shadow:inset 2px 0 var(--ui-accent)}
+.plan-varieties {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.plan-variety {padding:6px 8px;min-height:45px;border:1px solid var(--ui-rule);border-radius:2px}
+.plan-sheet .plan-grid {gap:1px;padding:1px;background:#bac0aa}
+.plan-grid .plan-cell {
+ position:relative;display:flex;flex-direction:column;align-items:start;min-width:0;min-height:105px;
+ margin:0;padding:8px 6px;border:0;border-radius:0;background:#f3f0e4;color:var(--ui-ink);text-align:start;
+}
+.plan-grid .plan-cell:disabled {opacity:1;background:#e6e5d8;color:#5d665b}
+.plan-grid .plan-cell.chosen {background:#e1e5d2;box-shadow:inset 0 0 0 2px #4a6147}
+.plan-grid .plan-cell:focus-visible {outline-offset:-3px;outline:2px solid var(--ui-accent)}
+.plan-cell .plan-rank {position:absolute;top:4px;right:4px;display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#405440;color:#fffef1;font:700 0.75rem/1 var(--ui-numeric)}
+.plan-grid .plan-cell>img,.plan-grid .empty-soil {width:100%;height:clamp(45px,12cqw,81px);margin:2px 0 3px;object-fit:contain}
+.plan-grid .empty-soil {display:grid;place-items:center}
+.plan-grid .empty-soil::before {content:'+';margin:0;width:auto;height:auto;border-radius:0;background:transparent;color:#8a917d;font:300 1.875rem/1 var(--ui-numeric)}
+.plan-grid .plan-cell small,.plan-grid .plan-cell span {font:500 0.75rem/1.4 var(--ui-sans);color:var(--ui-muted);overflow-wrap:anywhere}
+.plan-grid .plan-cell small {font-variant-numeric:tabular-nums}
+.plan-grid .plan-cell strong {font:700 0.9375rem/1.45 var(--ui-serif);overflow-wrap:anywhere}
+.plan-cell .plan-soil {margin-top:3px}
+.plan-summary {display:grid;gap:2px}
+.plan-summary strong {font:700 1.125rem/1.4 var(--ui-serif)}
+.plan-summary small {color:var(--ui-muted);font-size:0.8125rem}
+#panel .plan-work>.actions {margin:0}
+#panel .plan-work>.actions button {min-height:44px}
+@container(min-width:42rem) {
+ .plan-spread {grid-template-columns:minmax(205px,.85fr) minmax(0,1.65fr);gap:24px}
+ .plan-crops {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container(max-width:21rem) {
+ .plan-grid .plan-cell {padding:6px 4px}
+ .plan-cell .plan-rank {width:18px;height:18px;top:3px;right:3px}
+ .plan-grid .plan-cell small,.plan-grid .plan-cell span {font-size:0.6875rem}
+ .plan-crop-choice>img {width:22px;height:25px}
+}

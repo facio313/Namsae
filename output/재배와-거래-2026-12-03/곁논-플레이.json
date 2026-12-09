@@ -1,0 +1,97 @@
+{
+  "flow": "아랫논 여울벼 판매, 곁논 매입 후 재접속, 개답, 담수, 모내기, 배수, 첫 수확",
+  "wallet": [
+    32,
+    40,
+    0,
+    8
+  ],
+  "saved": {
+    "coins": 8,
+    "paddy": {
+      "version": 2,
+      "elapsed": 489,
+      "annex": {
+        "phase": "ready",
+        "revision": 2
+      },
+      "seeds": {
+        "yeoul": 3,
+        "noeul": 1
+      },
+      "harvests": {
+        "yeoul": 2,
+        "noeul": 0
+      },
+      "plots": [
+        {
+          "varietyId": null,
+          "growth": 0,
+          "stubble": true,
+          "strawBundles": 1,
+          "gate": "hold",
+          "water": 0.5765999999999998,
+          "revision": 2
+        },
+        {
+          "varietyId": "noeul",
+          "growth": 0.49,
+          "stubble": false,
+          "strawBundles": 0,
+          "gate": "drain",
+          "water": 0,
+          "revision": 5
+        },
+        {
+          "varietyId": null,
+          "growth": 0,
+          "stubble": true,
+          "strawBundles": 1,
+          "gate": "drain",
+          "water": 0,
+          "revision": 4
+        }
+      ]
+    },
+    "seen": true
+  },
+  "errors": [],
+  "atlas": [
+    {
+      "phase": "available",
+      "size": 480,
+      "label": "매입할 곁논 터",
+      "pixels": 112
+    },
+    {
+      "phase": "available",
+      "size": 350,
+      "label": "매입할 곁논 터",
+      "pixels": 338
+    },
+    {
+      "phase": "owned",
+      "size": 480,
+      "label": "매입한 곁논 터",
+      "pixels": 112
+    },
+    {
+      "phase": "owned",
+      "size": 350,
+      "label": "매입한 곁논 터",
+      "pixels": 338
+    },
+    {
+      "phase": "ready",
+      "size": 480,
+      "label": "동쪽 곁논",
+      "pixels": 64
+    },
+    {
+      "phase": "ready",
+      "size": 350,
+      "label": "동쪽 곁논",
+      "pixels": 130
+    }
+  ]
+}

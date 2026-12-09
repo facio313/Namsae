@@ -1,0 +1,93 @@
+{
+  "conditions": "봄에 심은 한 포기. 제철 첫날 09:00 또는 마지막 날 23:00에 잘라 45 정원초 뒤 화병에 꽂았다. 물을 따로 주지 않고 같은 기상 조건의 미채취 포기를 대조했다. 정원 하루는 240초다.",
+  "trials": [
+    {
+      "species": "꽃창포",
+      "position": "낮은 물받이",
+      "cutOn": "1년 차 여름 1일",
+      "cutHour": "09:00",
+      "secondsToRegrow": 80,
+      "bloomAgain": "1년 차 여름 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "꽃창포",
+      "position": "낮은 물받이",
+      "cutOn": "1년 차 여름 8일",
+      "cutHour": "23:00",
+      "secondsToRegrow": 5770,
+      "bloomAgain": "2년 차 여름 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "꽃창포",
+      "position": "볕 드는 둑",
+      "cutOn": "1년 차 여름 1일",
+      "cutHour": "09:00",
+      "secondsToRegrow": 400,
+      "bloomAgain": "1년 차 여름 3일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "꽃창포",
+      "position": "볕 드는 둑",
+      "cutOn": "1년 차 여름 8일",
+      "cutHour": "23:00",
+      "secondsToRegrow": 5770,
+      "bloomAgain": "2년 차 여름 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "구절초",
+      "position": "낮은 물받이",
+      "cutOn": "1년 차 가을 1일",
+      "cutHour": "09:00",
+      "secondsToRegrow": 134,
+      "bloomAgain": "1년 차 가을 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "구절초",
+      "position": "낮은 물받이",
+      "cutOn": "1년 차 가을 8일",
+      "cutHour": "23:00",
+      "secondsToRegrow": 5770,
+      "bloomAgain": "2년 차 가을 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "구절초",
+      "position": "볕 드는 둑",
+      "cutOn": "1년 차 가을 1일",
+      "cutHour": "09:00",
+      "secondsToRegrow": 400,
+      "bloomAgain": "1년 차 가을 3일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    },
+    {
+      "species": "구절초",
+      "position": "볕 드는 둑",
+      "cutOn": "1년 차 가을 8일",
+      "cutHour": "23:00",
+      "secondsToRegrow": 5770,
+      "bloomAgain": "2년 차 가을 1일",
+      "hoursOfFreshnessOnArrival": 68,
+      "secondsFromCutToWilt": 720,
+      "originalRootStillInBed": true
+    }
+  ]
+}

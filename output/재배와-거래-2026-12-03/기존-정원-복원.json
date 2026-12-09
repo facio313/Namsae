@@ -1,0 +1,38 @@
+[
+  {
+    "file": "src/gardens/spring-harvest.json",
+    "wallet": 1212,
+    "existingBeds": 72,
+    "existingPaddies": 2,
+    "photos": 4,
+    "archivedVarieties": 18,
+    "exportBytes": 111234
+  },
+  {
+    "file": "output/이슬골-여섯-포기.json",
+    "wallet": 34,
+    "existingBeds": 72,
+    "existingPaddies": 2,
+    "photos": 0,
+    "archivedVarieties": 0,
+    "exportBytes": 37414
+  },
+  {
+    "file": "output/이슬골-사계절.json",
+    "wallet": 1212,
+    "existingBeds": 72,
+    "existingPaddies": 2,
+    "photos": 11,
+    "archivedVarieties": 18,
+    "exportBytes": 258034
+  },
+  {
+    "file": "output/성능-점검-2026-11-24/비교용-이슬골.json",
+    "wallet": 12,
+    "existingBeds": 72,
+    "existingPaddies": 2,
+    "photos": 0,
+    "archivedVarieties": 0,
+    "exportBytes": 12287
+  }
+]

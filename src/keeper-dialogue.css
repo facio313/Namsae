@@ -1,0 +1,66 @@
+#panel[data-page="keeper"]{width:min(900px,calc(100vw - 56px));}
+.keeper-dialogue{min-width:0;display:grid;gap:20px;}
+.keeper-conversation{
+  display:grid;grid-template-columns:clamp(150px,24vw,220px) minmax(0,1fr);
+  grid-template-rows:1fr auto;align-items:center;gap:8px clamp(18px,3vw,34px);
+}
+.keeper-portrait{
+  grid-column:1;grid-row:1/3;align-self:stretch;min-width:0;min-height:192px;
+  border:1px solid #babda9;border-radius:2px;background-repeat:no-repeat;
+  background-size:contain;background-position:center bottom;
+}
+/* These stills use the same createRegionKeeper models and conversation pose as the world. */
+.keeper-portrait[data-keeper="meadow"]{background-color:#eae2cf;background-image:url('/keepers/meadow.webp');}
+.keeper-portrait[data-keeper="coast"]{background-color:#dce6dd;background-image:url('/keepers/coast.webp');}
+.keeper-portrait[data-keeper="highland"]{background-color:#dfe2d1;background-image:url('/keepers/highland.webp');}
+.keeper-greeting{min-width:0;align-self:end;}
+#panel-body .keeper-role{margin:0 0 8px;color:var(--page-stamp);font:600 .83rem/1.35 var(--ui-sans);}
+.keeper-greeting blockquote{
+  margin:0;color:var(--page-ink);font:600 clamp(1.12rem,2vw,1.48rem)/1.6 var(--ui-serif);
+  letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;
+}
+.keeper-advice{align-self:start;margin-bottom:2px;border-top:1px solid var(--page-line);padding:10px 0 0;}
+#panel .keeper-advice h3{margin:0;color:var(--page-light);font:600 .8rem/1.35 var(--ui-sans);}
+#panel-body .keeper-advice p{margin:4px 0 0;color:var(--page-ink);font-size:.89rem;line-height:1.55;}
+.keeper-requests{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:16px clamp(18px,3vw,34px);min-width:0;padding-top:14px;border-top:1px solid var(--page-line);}
+.keeper-requests>.entry{grid-column:1/-1;margin:0;border:0;}
+#panel .keeper-requests>:is(.commission-slip,.seasonal-basket){margin:0;min-width:0;}
+#panel .keeper-requests>.seasonal-basket{
+  display:grid;gap:7px;padding:10px 0;border:0;border-top:1px solid var(--page-line);
+  border-radius:0;background:transparent;
+}
+#panel .keeper-requests>.seasonal-basket>*{margin:0;}
+#panel .keeper-requests>.commission-slip{border-bottom:0;}
+#panel .keeper-requests [data-cmd="basket-deliver"]:enabled{background:var(--page-ink);color:var(--page);border-color:var(--page-ink);}
+#panel .keeper-requests>:is(.commission-slip,.seasonal-basket) h3{font:700 clamp(1.2rem,2.1vw,1.56rem)/1.4 var(--ui-serif);letter-spacing:-.015em;}
+@media(pointer:coarse) and (min-width:680px){
+  #panel[data-page="keeper"]{width:min(960px,calc(100vw - 54px));}
+  .keeper-portrait{min-height:210px;}
+}
+@media(max-width:679px){
+  #panel[data-page="keeper"]{width:100%;}
+  .keeper-dialogue{gap:13px;}
+  .keeper-conversation{grid-template-columns:clamp(86px,29vw,134px) minmax(0,1fr);grid-template-rows:auto auto;gap:11px 13px;}
+  .keeper-portrait{grid-row:1;min-height:clamp(105px,32vw,150px);}
+  .keeper-greeting{align-self:center;}
+  #panel-body .keeper-role{margin-bottom:5px;font-size:.76rem;}
+  .keeper-greeting blockquote{font-size:clamp(1rem,3.8vw,1.14rem);line-height:1.48;}
+  .keeper-advice{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:9px;padding-top:8px;}
+  #panel .keeper-advice h3{font-size:.76rem;white-space:nowrap;}
+  #panel-body .keeper-advice p{margin:0;font-size:.82rem;}
+  .keeper-requests{grid-template-columns:minmax(0,1fr);gap:15px;padding-top:8px;}
+}
+@media(orientation:landscape) and (max-height:549px){
+  #panel[data-page="keeper"]{width:calc(100vw - 24px);}
+  .keeper-dialogue{gap:11px;}
+  .keeper-conversation{grid-template-columns:clamp(86px,16vw,129px) minmax(0,1fr);grid-template-rows:1fr auto;gap:5px 14px;}
+  .keeper-portrait{grid-row:1/3;min-height:110px;}
+  .keeper-greeting{align-self:end;}
+  .keeper-greeting blockquote{font-size:1.04rem;line-height:1.43;}
+  #panel-body .keeper-role{margin:0 0 3px;}
+  .keeper-advice{grid-column:2;display:block;padding-top:5px;}
+  #panel .keeper-advice h3,#panel-body .keeper-advice p{display:inline;font-size:.78rem;}
+  #panel .keeper-advice h3{margin-right:7px;}
+  .keeper-requests{grid-template-columns:1fr 1fr;gap:10px 15px;}
+}
+@media(forced-colors:active){.keeper-portrait{forced-color-adjust:none;}}

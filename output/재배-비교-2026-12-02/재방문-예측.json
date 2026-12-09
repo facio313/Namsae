@@ -1,0 +1,25 @@
+{
+  "worlds": 324,
+  "checked": 3888,
+  "places": {
+    "openBed": 972,
+    "dripBed": 972,
+    "greenhouse": 972,
+    "shadedPot": 324,
+    "openPot": 324,
+    "sunnyPot": 324
+  },
+  "reasons": {
+    "harvest": 2931,
+    "water": 957
+  },
+  "weather": [
+    "clear",
+    "cloudy",
+    "mist",
+    "rain",
+    "snow"
+  ],
+  "mismatches": 0,
+  "samples": []
+}

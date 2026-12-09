@@ -1,0 +1,26 @@
+.pot-yard {display:grid;gap:14px;min-width:0;}
+.pot-yard h3,.pot-yard p,.pot-yard dl,.pot-yard dd {margin:0;}
+.pot-yard p,.pot-yard small {line-height:1.48;word-break:keep-all;overflow-wrap:anywhere;}
+.pot-yard .pot-balance {color:#675c47;font-size:12px;}
+.pot-yard-head,.pot-yard-choice {display:flex;align-items:center;gap:11px;}
+.pot-yard-head img,.pot-yard-choice img {object-fit:contain;flex-shrink:0;}
+.pot-yard-head small {display:block;color:#625845;}
+.pot-yard-choice span {display:grid;gap:3px;}
+.pot-yard-choice small {font-size:12px;color:#655b48;}
+.pot-yard-tools {display:flex;flex-wrap:wrap;gap:7px;}
+.pot-yard button {min-height:44px;min-width:0;}
+.pot-yard-choice {width:100%;padding:9px 11px;border:1px solid #b8b297;border-radius:7px;background:#f5f1df;color:#354b3c;text-align:left;font:inherit;}
+.pot-yard-choice+.pot-yard-choice {margin-top:6px;}
+.pot-yard-choice:disabled {background:#e9e6d8;color:#666659;cursor:default;}
+.pot-yard button:focus-visible {outline:3px solid #785c32;outline-offset:2px;}
+.pot-yard .pot-balance {display:block;margin-top:5px;}
+.pot-yard .pot-move {border-top:1px solid #c5bfac;padding-top:11px;}
+.pot-walks {display:grid;gap:5px;margin:0;padding:0;list-style:none;}
+.pot-walks li {display:flex;gap:7px 12px;align-items:center;flex-wrap:wrap;}
+.pot-walks span {color:#625845;font-size:13px;}
+.pot-yard fieldset {border:0;padding:0;margin:0;min-width:0;}
+.pot-yard legend {margin-bottom:7px;padding:0;font-weight:700;}
+@media(max-width:400px){
+  .pot-yard {gap:11px;}
+  .pot-yard-head,.pot-yard-choice {gap:8px;}
+}

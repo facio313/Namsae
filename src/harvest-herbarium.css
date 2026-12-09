@@ -1,0 +1,38 @@
+.herbarium-page {container-type:inline-size;display:grid;gap:12px;color:var(--ui-ink)}
+.herbarium-page>p {margin:0}
+.herbarium-controls {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.herbarium-controls .action {text-decoration:none}
+.herbarium-controls [hidden],.herbarium-page>[role=status][hidden] {display:none}
+.herbarium-layout {display:grid;align-items:start;gap:22px}
+.herbarium-register {min-width:0;border-top:1px solid var(--ui-ink)}
+.herbarium-register details {border-bottom:1px solid var(--ui-rule)}
+.herbarium-page summary {display:flex;align-items:center;gap:9px;min-height:46px;cursor:pointer;list-style:none}
+.herbarium-page summary::-webkit-details-marker {display:none}
+.herbarium-page summary::after {content:'+';margin-inline-start:auto;font:400 1.25rem/1 var(--ui-numeric);color:var(--ui-muted)}
+.herbarium-page details[open]>summary::after {content:'−';color:var(--ui-accent)}
+.herbarium-register summary strong {font:700 1rem/1.45 var(--ui-serif)}
+.herbarium-register summary span,.herbarium-register details p {color:var(--ui-muted);font-size:0.8125rem}
+.herbarium-register ul {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 11px;margin:0;padding:0 0 10px;list-style:none}
+.herbarium-register li {display:flex;align-items:center;gap:5px;min-width:0;font-size:0.8125rem;line-height:1.4;word-break:keep-all}
+.herbarium-register img {flex:none;width:38px;height:42px;object-fit:contain}
+.herbarium-flowers {padding-block:13px}
+.herbarium-flowers h3 {margin:0 0 8px;font:700 1rem/1.45 var(--ui-serif)}
+.herbarium-flowers figure {display:flex;gap:10px;align-items:center;margin:0 0 8px}
+.herbarium-flowers img {width:58px;height:69px;background:#ede9da}
+.herbarium-flowers figcaption {display:grid;gap:2px;font-size:.8125rem;line-height:1.4}
+.herbarium-flowers figcaption span {color:var(--ui-muted)}
+.herbarium-print {min-width:0;border-block-start:1px solid var(--ui-rule)}
+.herbarium-print>summary {font-weight:600}
+.herbarium-print>button {margin-top:8px}
+.herbarium-paper {max-width:100%;overflow:auto;overscroll-behavior:contain;border:1px solid var(--ui-rule);background:var(--ui-paper)}
+.herbarium-paper:focus-visible {outline:2px solid var(--ui-accent)}
+.herbarium-paper canvas {display:block;width:100%;height:auto}
+.herbarium-paper.enlarged canvas {width:1000px;max-width:none}
+.herbarium-paper.enlarged {max-height:max(175px,59dvh)}
+.herbarium-page>[role=status] {color:var(--ui-muted);font-size:0.8125rem}
+@container(min-width:38rem) {
+ .herbarium-layout {grid-template-columns:minmax(210px,1fr) minmax(0,1.5fr)}
+ .herbarium-register ul {grid-template-columns:1fr}
+ .herbarium-layout:has(.herbarium-paper.enlarged) {grid-template-columns:1fr}
+ .herbarium-layout:has(.herbarium-paper.enlarged) .herbarium-print {grid-row:1}
+}

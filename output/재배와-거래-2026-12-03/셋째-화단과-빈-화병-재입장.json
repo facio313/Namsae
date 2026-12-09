@@ -1,0 +1,334 @@
+{
+  "before": {
+    "garden": {
+      "version": 3,
+      "elapsed": 9615,
+      "owned": true,
+      "irises": 0,
+      "revision": 5,
+      "divisions": 0,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": {
+        "species": "daisy",
+        "bed": 1,
+        "cutAt": 3870,
+        "cutRevision": 4
+      },
+      "beds": [
+        {
+          "moisture": 562,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 45,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        }
+      ]
+    },
+    "coins": 20,
+    "elapsed": 9615,
+    "rev": 1
+  },
+  "expanded": {
+    "garden": {
+      "version": 3,
+      "elapsed": 9615,
+      "owned": true,
+      "irises": 0,
+      "revision": 6,
+      "divisions": 0,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": {
+        "species": "daisy",
+        "bed": 1,
+        "cutAt": 3870,
+        "cutRevision": 4
+      },
+      "beds": [
+        {
+          "moisture": 562,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 45,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 520,
+          "plant": null
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 9615,
+    "rev": 2
+  },
+  "divided": {
+    "garden": {
+      "version": 3,
+      "elapsed": 9615,
+      "owned": true,
+      "irises": 0,
+      "revision": 8,
+      "divisions": 1,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": {
+        "species": "daisy",
+        "bed": 1,
+        "cutAt": 3870,
+        "cutRevision": 4
+      },
+      "beds": [
+        {
+          "moisture": 562,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 450,
+            "flowered": false
+          }
+        },
+        {
+          "moisture": 45,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 840,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 9615,
+            "growth": 0,
+            "flowered": false
+          }
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 9615,
+    "rev": 4
+  },
+  "cut": {
+    "garden": {
+      "version": 3,
+      "elapsed": 10323,
+      "owned": true,
+      "irises": 0,
+      "revision": 9,
+      "divisions": 1,
+      "bench": null,
+      "carriedStem": {
+        "species": "iris",
+        "bed": 2,
+        "cutAt": 10323,
+        "cutRevision": 9
+      },
+      "vaseStem": {
+        "species": "daisy",
+        "bed": 1,
+        "cutAt": 3870,
+        "cutRevision": 4
+      },
+      "beds": [
+        {
+          "moisture": 826,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 482,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 654,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 9615,
+            "growth": 600,
+            "flowered": false
+          }
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 10323,
+    "rev": 14
+  },
+  "shown": {
+    "garden": {
+      "version": 3,
+      "elapsed": 10333,
+      "owned": true,
+      "irises": 0,
+      "revision": 10,
+      "divisions": 1,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": {
+        "species": "iris",
+        "bed": 2,
+        "cutAt": 10323,
+        "cutRevision": 9
+      },
+      "beds": [
+        {
+          "moisture": 806,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 442,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 624,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 9615,
+            "growth": 640,
+            "flowered": false
+          }
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 10333,
+    "rev": 17
+  },
+  "cleared": {
+    "garden": {
+      "version": 3,
+      "elapsed": 10333,
+      "owned": true,
+      "irises": 0,
+      "revision": 11,
+      "divisions": 1,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": null,
+      "beds": [
+        {
+          "moisture": 806,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 442,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 624,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 9615,
+            "growth": 640,
+            "flowered": false
+          }
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 10333,
+    "rev": 18
+  },
+  "reloaded": {
+    "garden": {
+      "version": 3,
+      "elapsed": 10333,
+      "owned": true,
+      "irises": 0,
+      "revision": 11,
+      "divisions": 1,
+      "bench": null,
+      "carriedStem": null,
+      "vaseStem": null,
+      "beds": [
+        {
+          "moisture": 806,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 442,
+          "plant": {
+            "species": "daisy",
+            "plantedAt": 1980,
+            "growth": 1000,
+            "flowered": true
+          }
+        },
+        {
+          "moisture": 624,
+          "plant": {
+            "species": "iris",
+            "plantedAt": 9615,
+            "growth": 640,
+            "flowered": false
+          }
+        }
+      ]
+    },
+    "coins": 8,
+    "elapsed": 10333,
+    "rev": 20
+  },
+  "errors": []
+}

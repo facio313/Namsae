@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "start": 10333,
+  "target": 18013,
+  "startYear": 2,
+  "startedAt": "2026-12-02T21:09:43.226Z",
+  "events": {
+    "opened": {
+      "at": "2026-12-02T21:09:44.619Z",
+      "elapsed": 10333,
+      "day": 44,
+      "year": 2,
+      "season": "여름",
+      "seasonDay": 4,
+      "clock": [
+        9,
+        42
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 81,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 44,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "leaf",
+          "growth": 640,
+          "moisture": 62,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": null,
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1
+    },
+    "summer": {
+      "at": "2026-12-02T21:12:52.216Z",
+      "elapsed": 10519,
+      "day": 45,
+      "year": 2,
+      "season": "여름",
+      "seasonDay": 5,
+      "clock": [
+        4,
+        18
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 56,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 5,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "leaf",
+          "growth": 624,
+          "moisture": 24,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "iris",
+        "name": "꽃창포",
+        "source": "반그늘 돌단",
+        "day": 45,
+        "date": "2년 차 여름 5일",
+        "status": "fresh",
+        "hoursLeft": 70
+      },
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1,
+      "cutBed": 2,
+      "restoredInRoom": false
+    },
+    "autumn": {
+      "at": "2026-12-02T21:33:04.540Z",
+      "elapsed": 11468,
+      "day": 49,
+      "year": 2,
+      "season": "가을",
+      "seasonDay": 1,
+      "clock": [
+        3,
+        12
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 70,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "bud",
+          "growth": 730,
+          "moisture": 22,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 34,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "daisy",
+        "name": "구절초",
+        "source": "볕 드는 둑",
+        "day": 49,
+        "date": "2년 차 가을 1일",
+        "status": "fresh",
+        "hoursLeft": 70
+      },
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1,
+      "cutBed": 1,
+      "restoredInRoom": true
+    },
+    "winter": {
+      "at": "2026-12-02T22:04:45.006Z",
+      "elapsed": 13362,
+      "day": 57,
+      "year": 2,
+      "season": "겨울",
+      "seasonDay": 1,
+      "clock": [
+        0,
+        36
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "dormant",
+          "growth": 1000,
+          "moisture": 75,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "dormant",
+          "growth": 1000,
+          "moisture": 33,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "dormant",
+          "growth": 1000,
+          "moisture": 42,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "daisy",
+        "name": "구절초",
+        "source": "볕 드는 둑",
+        "day": 49,
+        "date": "2년 차 가을 1일",
+        "status": "wilted",
+        "hoursLeft": 0
+      },
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1,
+      "visibleStage": "겨울 휴면",
+      "verifiedBeds": [
+        "낮은 물받이",
+        "볕 드는 둑",
+        "반그늘 돌단"
+      ]
+    },
+    "spring": {
+      "at": "2026-12-02T22:36:42.663Z",
+      "elapsed": 15280,
+      "day": 65,
+      "year": 3,
+      "season": "봄",
+      "seasonDay": 1,
+      "clock": [
+        0,
+        24
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 75,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 33,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 42,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "daisy",
+        "name": "구절초",
+        "source": "볕 드는 둑",
+        "day": 49,
+        "date": "2년 차 가을 1일",
+        "status": "wilted",
+        "hoursLeft": 0
+      },
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1,
+      "visibleStage": "잎이 우거진 포기",
+      "verifiedBeds": [
+        "낮은 물받이",
+        "볕 드는 둑",
+        "반그늘 돌단"
+      ]
+    },
+    "nextSummer": {
+      "at": "2026-12-02T23:09:10.682Z",
+      "elapsed": 17225,
+      "day": 73,
+      "year": 3,
+      "season": "여름",
+      "seasonDay": 1,
+      "clock": [
+        2,
+        54
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 70,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 23,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "leaf",
+          "growth": 623,
+          "moisture": 35,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "iris",
+        "name": "꽃창포",
+        "source": "반그늘 돌단",
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "status": "fresh",
+        "hoursLeft": 70
+      },
+      "drying": null,
+      "specimens": [],
+      "coins": 8,
+      "photos": 1,
+      "cutBed": 2,
+      "restoredInRoom": false
+    },
+    "pressStarted": {
+      "at": "2026-12-02T23:09:31.816Z",
+      "elapsed": 17244,
+      "day": 73,
+      "year": 3,
+      "season": "여름",
+      "seasonDay": 1,
+      "clock": [
+        4,
+        48
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "leaf",
+          "growth": 650,
+          "moisture": 66,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 16,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "leaf",
+          "growth": 642,
+          "moisture": 29,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "iris",
+        "name": "꽃창포",
+        "source": "반그늘 돌단",
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "status": "fresh",
+        "hoursLeft": 68
+      },
+      "drying": {
+        "stem": {
+          "species": "iris",
+          "bed": 0,
+          "cutAt": 17234,
+          "cutRevision": 18
+        },
+        "pressedAt": 17244
+      },
+      "specimens": [],
+      "coins": 8,
+      "photos": 1
+    },
+    "pressed": {
+      "at": "2026-12-02T23:13:56.792Z",
+      "elapsed": 17501,
+      "day": 74,
+      "year": 3,
+      "season": "여름",
+      "seasonDay": 2,
+      "clock": [
+        6,
+        30
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 22,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 5,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "bud",
+          "growth": 899,
+          "moisture": 9,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "iris",
+        "name": "꽃창포",
+        "source": "반그늘 돌단",
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "status": "fresh",
+        "hoursLeft": 43
+      },
+      "drying": null,
+      "specimens": [
+        {
+          "species": "iris",
+          "name": "꽃창포",
+          "regionId": "meadow",
+          "bed": 0,
+          "source": "낮은 물받이",
+          "cutAt": 17234,
+          "day": 73,
+          "date": "3년 차 여름 1일",
+          "pressedAt": 17244,
+          "collectedAt": 17488
+        }
+      ],
+      "coins": 8,
+      "photos": 1,
+      "specimen": {
+        "species": "iris",
+        "name": "꽃창포",
+        "regionId": "meadow",
+        "bed": 0,
+        "source": "낮은 물받이",
+        "cutAt": 17234,
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "pressedAt": 17244,
+        "collectedAt": 17488
+      },
+      "walkedBackToGarden": true
+    },
+    "finished": {
+      "at": "2026-12-02T23:22:30.219Z",
+      "elapsed": 18014,
+      "day": 76,
+      "year": 3,
+      "season": "여름",
+      "seasonDay": 4,
+      "clock": [
+        9,
+        48
+      ],
+      "beds": [
+        {
+          "name": "낮은 물받이",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 80,
+          "plantedAt": 1980
+        },
+        {
+          "name": "볕 드는 둑",
+          "species": "daisy",
+          "stage": "clump",
+          "growth": 1000,
+          "moisture": 44,
+          "plantedAt": 1980
+        },
+        {
+          "name": "반그늘 돌단",
+          "species": "iris",
+          "stage": "bloom",
+          "growth": 1000,
+          "moisture": 62,
+          "plantedAt": 9615
+        }
+      ],
+      "held": null,
+      "vase": {
+        "species": "iris",
+        "name": "꽃창포",
+        "source": "반그늘 돌단",
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "status": "wilted",
+        "hoursLeft": 0
+      },
+      "drying": null,
+      "specimens": [
+        {
+          "species": "iris",
+          "name": "꽃창포",
+          "regionId": "meadow",
+          "bed": 0,
+          "source": "낮은 물받이",
+          "cutAt": 17234,
+          "day": 73,
+          "date": "3년 차 여름 1일",
+          "pressedAt": 17244,
+          "collectedAt": 17488
+        }
+      ],
+      "coins": 8,
+      "photos": 1
+    }
+  },
+  "elapsed": 18014,
+  "slot": 0,
+  "complete": true,
+  "buildIndex": "59e841eb935ef41d4e8255a45ca84aee3a0a54863b7066fef0304e13e407096a",
+  "photo": {
+    "id": 1,
+    "sha256": "2aa358b1d792f330baef548eae607d0a9b76456f6c4882302b3301d2806c325e"
+  },
+  "activeMs": 7729867.124875001,
+  "sha256": "7c5123484273503cfbe595f38e57403e51bdc39f145b730d17bede72ed0f42d2",
+  "savedAt": "2026-12-02T23:22:30.226Z"
+}

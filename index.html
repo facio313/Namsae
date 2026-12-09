@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#2e4a3d">
+  <meta name="description" content="작은 정원사 로봇과 온대 숲과 해안, 고원, 화산섬, 습한 골짜기를 오가며 품종을 골라 심고 가꾸는 3D 정원 게임, 남새.">
+  <style>html{background:#f8f4ea} @media(prefers-color-scheme:dark){html{background:#0b241b}} #botanical[hidden],#game[hidden]{display:none}</style>
+  <title>남새 · Namsae</title>
+  <link rel="icon" href="/leaf.svg" type="image/svg+xml">
+</head>
+<body>
+  <div id="botanical" hidden></div>
+  <main id="game" hidden aria-label="남새 3D 정원">
+    <canvas id="view" role="region" aria-label="정원사와 주변 밭을 보여 주는 3D 정원" tabindex="0"></canvas>
+    <div class="vignette"></div>
+    <div id="hud" class="hud">
+      <div class="hud-heading">
+        <div class="hud-register" data-folded>
+            <div class="location">
+              <h1 aria-labelledby="region-name"><button id="register-toggle" type="button" aria-expanded="false" aria-controls="garden-facts" aria-labelledby="region-name register-command" aria-describedby="register-glance" title="정원 정보 열기">
+                <span class="hud-imprint" aria-hidden="true"></span>
+                <span class="register-identity"><span id="region-name"></span><span id="register-glance"></span></span>
+                <span class="register-chevron" aria-hidden="true"><i data-lucide="chevron-right"></i></span>
+                <span id="register-command" hidden>정원 정보 열기</span>
+              </button></h1>
+            </div>
+          <div id="garden-facts" hidden>
+            <span class="climate" id="climate"></span>
+            <button id="wallet" class="wallet" data-panel="seeds" aria-label="씨앗 수첩과 보유 동전"><i data-lucide="coins" aria-hidden="true"></i><span id="balance"></span></button>
+          <button type="button" class="almanac" id="register-almanac" data-panel="local-weather" aria-labelledby="day clock weather temperature forecast-action" aria-haspopup="dialog">
+            <span class="hud-day"><span id="day"></span><strong id="clock"></strong></span>
+            <span class="hud-weather"><span id="weather-icon" aria-hidden="true"></span><span id="weather"></span><span id="temperature"></span><i data-lucide="chevron-right" aria-hidden="true"></i></span>
+            <span id="forecast-action" hidden>이곳의 날씨 예보 열기</span>
+          </button>
+          <button class="objective" id="objective" data-panel="tasks" aria-labelledby="objective-caption objective-title" aria-describedby="objective-hint"><span class="objective-copy"><small id="objective-caption">정원 일지</small><strong id="objective-title"></strong><span id="objective-hint"></span></span><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <header class="topbar">
+          <nav aria-label="정원 메뉴">
+            <button class="pocket-book" data-panel="book" aria-labelledby="hud-book-label" aria-keyshortcuts="J" title="정원 수첩"><i data-lucide="book-open" aria-hidden="true"></i><span id="hud-book-label">정원 수첩</span></button>
+          <details class="hud-utilities">
+            <summary aria-label="정원 메뉴 더보기" title="정원 메뉴 더보기"><span aria-hidden="true">···</span></summary>
+            <div class="top-actions">
+              <button data-panel="map" aria-keyshortcuts="M"><i data-lucide="map" aria-hidden="true"></i><span>세계 지도</span><kbd>M</kbd></button>
+              <button class="hud-atlas-shortcut" data-panel="atlas" aria-label="현재 지역 지도"><canvas id="mini" width="288" height="288" aria-hidden="true"></canvas></button>
+              <button type="button" data-cmd="photo-open" aria-label="풍경 카메라" aria-haspopup="dialog" aria-keyshortcuts="P"><i data-lucide="camera" aria-hidden="true"></i></button>
+              <button data-cmd="audio" aria-label="환경음 켜기" title="환경음 켜기"><i data-lucide="volume-x" aria-hidden="true"></i></button>
+              <button data-panel="options" aria-label="정원 설정"><i data-lucide="settings" aria-hidden="true"></i></button>
+              <button type="button" id="botanical-home" aria-label="남새 홈"><i data-lucide="house" aria-hidden="true"></i></button>
+              <button data-panel="help" aria-label="조작 안내"><i data-lucide="circle-help" aria-hidden="true"></i></button>
+            </div>
+          </details>
+          </nav>
+        </header>
+      </div>
+      <div class="bottom-center">
+        <div class="hud-field-work">
+          <button id="cottage-guide" class="trail-distance" data-panel="cottage-guide" hidden><i data-lucide="house"></i><span>실내 안내</span></button>
+          <button id="trail-tools" class="trail-distance" data-cmd="trail-map" hidden><i data-lucide="map-pin"></i><span id="trail-distance"></span></button>
+          <button id="order-pill" data-cmd="cancel-order" class="order-pill" hidden><span id="order-text"></span><span>멈추기 ×</span></button>
+          <div id="field-subject" class="field-subject" hidden></div>
+          <div class="field-actions">
+            <button id="world-care-select" class="inspect" type="button" hidden title="드래그로 관리할 모둠 선택"><kbd>G</kbd><span>모둠 선택</span></button>
+            <button id="quick-work" class="inspect quick-work" hidden><kbd>Space</kbd><span></span></button>
+            <button id="speak" class="inspect" hidden><kbd>T</kbd><span>대화</span></button>
+            <button id="inspect" class="inspect" aria-keyshortcuts="F" hidden><span>살펴보기</span></button>
+            <button id="interact" class="interact" aria-keyshortcuts="E" hidden><span id="interact-text"></span></button>
+          </div>
+          <span class="pocket-detail" id="pocket-seed" hidden><b></b><small></small></span>
+          <span class="pocket-detail" id="pocket-basket" hidden></span>
+        </div>
+        <div class="hud-tool-roll">
+          <div class="hotbar" role="toolbar" aria-label="정원 도구">
+            <button data-tool="plant" aria-label="심기 · 씨앗 봉투" aria-keyshortcuts="1" title="씨앗 봉투 (1)" aria-describedby="pocket-seed"><i class="pocket-icon" aria-hidden="true"></i><span class="tool-caption">심기</span></button>
+            <button data-tool="water" aria-label="물주기 · 물뿌리개" aria-keyshortcuts="2" title="물뿌리개 (2)"><i class="pocket-icon" aria-hidden="true"></i><span class="tool-caption">물주기</span></button>
+            <button data-tool="harvest" aria-label="수확 바구니" aria-keyshortcuts="3" title="수확 바구니 (3)" aria-describedby="pocket-basket"><i class="pocket-icon" aria-hidden="true"></i><span class="tool-caption">수확</span></button>
+            <button data-tool="inspect" aria-label="관찰 렌즈" aria-keyshortcuts="4" title="관찰 렌즈 (4)"><i class="pocket-icon" aria-hidden="true"></i><span class="tool-caption">관찰</span></button>
+            <button data-panel="seeds" aria-label="씨앗 수첩" aria-keyshortcuts="B" title="씨앗 수첩 (B)"><i class="pocket-icon" aria-hidden="true"></i><span class="tool-caption">씨앗</span></button>
+          </div>
+          <div class="pocket-announcement" id="carried" role="status"></div>
+        </div>
+      </div>
+      <div class="touchpad" aria-label="이동"><div></div></div>
+    </div>
+    <dialog id="panel" aria-labelledby="panel-title"><div class="sheet"><header class="sheet-heading"><button type="button" class="fieldbook-back" data-cmd="fieldbook-back" aria-label="이전 화면으로 돌아가기" hidden><i data-lucide="chevron-right" aria-hidden="true"></i></button><span class="sheet-symbol" aria-hidden="true"><i data-lucide="book-open"></i><i data-lucide="sprout"></i></span><div><span class="eyebrow" id="panel-eyebrow"></span><h2 id="panel-title" tabindex="-1"></h2></div><button class="paper-btn" data-cmd="close" aria-label="닫기"><i data-lucide="x"></i></button></header><div id="panel-body"></div></div></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="graphics-recovery" aria-labelledby="graphics-title" aria-describedby="graphics-message"><h2 id="graphics-title" tabindex="-1">정원 화면을 다시 연결하고 있어요</h2><p id="graphics-message">연결되는 동안 정원 시간이 멈춥니다.</p><button id="graphics-reload" type="button" hidden>정원 다시 열기</button></dialog>
+    <div id="loading"><div class="loading-mark" aria-hidden="true">남새</div><span id="loading-message" role="status">정원을 불러오고 있어요</span></div>
+  </main>
+  <script type="module" src="/src/entry.js"></script>
+</body>
+</html>

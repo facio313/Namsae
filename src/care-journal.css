@@ -1,0 +1,61 @@
+.care-log,.care-log-tabs {
+  --log-rule:var(--ui-rule,#c8cdba); --log-ink:var(--ui-ink,#25372f);
+  --log-quiet:var(--ui-muted,#59675b); --log-accent:var(--ui-accent,#a24f2e);
+}
+.care-log {
+  container:carejournal / inline-size; display:grid; gap:0; min-width:0; margin:.7rem 0 1rem;
+  border-top:1px solid var(--log-rule); color:var(--log-ink); line-height:1.55; overflow-wrap:anywhere;
+}
+.care-log-entry { min-width:0; border-bottom:1px solid var(--log-rule); }
+.care-log-heading {
+  display:grid; grid-auto-flow:column; grid-template-columns:minmax(0,1fr); grid-auto-columns:auto;
+  align-items:center; gap:.55rem .9rem; min-height:52px; width:100%; padding:.65rem .25rem;
+  text-align:left; background:transparent; color:var(--log-ink); border:0; font:inherit; cursor:pointer;
+}
+.care-log-heading>span:first-child { display:grid; gap:.18rem; }
+.care-log-heading :is(strong,b) { font-size:1rem; }
+.care-log-heading :is(b,strong),.care-log-entry h3,.care-log-entry h4 { line-height:1.45; font-weight:600; }
+.care-log-heading small,.care-log-plant small,.care-log-plant dt,.care-yield-plant dt { color:var(--log-quiet); font-size:.81rem; }
+.care-log-value { font-variant-numeric:tabular-nums; }
+.care-log-toggle-mark {
+  width:8px; height:8px; margin-inline-end:.25rem; border:solid currentColor; border-width:0 1px 1px 0;
+  transform:translateY(-2px) rotate(45deg); color:var(--log-quiet);
+}
+.care-log-heading[aria-expanded=true] .care-log-toggle-mark { transform:translateY(2px) rotate(225deg); color:var(--log-accent); }
+.care-log-heading:is(:hover,:focus-visible) { background:#e9e9de; }
+.care-log-heading:focus-visible,.care-log summary:focus-visible { outline:2px solid var(--log-accent); outline-offset:-2px; }
+.care-log-entry section { padding:.65rem .25rem 1rem .85rem; margin:0 0 .55rem; border-inline-start:2px solid var(--log-rule); }
+.care-log-entry section>p { margin:0 0 .55rem; }
+.care-log-entry :is(h3,h4) { margin:.45rem 0 .12rem; font-size:1rem; color:var(--log-ink); }
+.care-log-plant { padding:.55rem 0; }
+.care-log-plant+article,.care-yield-plant { border-top:1px solid var(--log-rule); }
+.care-log-plant dl { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:.45rem 0 0; gap:.4rem; }
+.care-log-plant dl>div,.care-yield-plant dl>div { min-width:0; }
+.care-log-plant dd,.care-yield-plant dd { margin:.13rem 0; font-variant-numeric:tabular-nums; color:var(--log-ink); }
+.care-log-shared { margin:0 0 .6rem; font-size:.9rem; }
+.care-log-shared summary,.care-yield-plant summary { min-height:44px; padding:.65rem 0; cursor:pointer; color:var(--log-ink); }
+.care-log-shared ul { margin:.2rem 0 .65rem; padding-left:1.2rem; }
+.care-log-shared li+li { margin-block-start:.18rem; }
+.care-log-tabs { display:flex; flex-wrap:wrap; gap:2px 12px; margin:.5rem 0; border-bottom:1px solid var(--log-rule); }
+.care-log-tabs button.chip {
+  padding:.45rem .2rem; min-height:44px; border:0; border-bottom:2px solid transparent; border-radius:0;
+  background:transparent; color:var(--log-quiet); font-size:.88rem; line-height:1.35;
+}
+.care-log-tabs button.chip[aria-pressed=true] { border-color:var(--log-accent); background:transparent; color:var(--log-ink); font-weight:700; }
+.care-yield-plant summary { font-weight:600; }
+.care-yield-plant p { margin:.25rem 0 .55rem; color:var(--log-quiet); font-size:.88rem; }
+.care-yield-plant dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr)); gap:.45rem; margin:.45rem 0 .8rem; }
+@container carejournal (min-width:520px) {
+  .care-log-entry section { padding-inline:1.15rem .65rem; }
+  .care-log-plant { display:grid; grid-template-columns:minmax(8rem,1fr) minmax(0,1.45fr); column-gap:.85rem; align-items:center; }
+  .care-log-plant h4 { grid-column:1; grid-row:1; margin-top:0; }
+  .care-log-plant>small { grid-column:1; }
+  .care-log-plant dl { grid-column:2; grid-row:1 / span 2; margin:0; }
+}
+@container carejournal (max-width:280px) {
+  .care-log-heading { gap:.25rem .55rem; }
+  .care-log-heading:has(.care-log-value) { grid-template-columns:minmax(0,1fr) auto; }
+  .care-log-heading:has(.care-log-value)>span:first-child { grid-column:1; grid-row:1; }
+  .care-log-heading .care-log-value { grid-column:1; grid-row:2; }
+  .care-log-heading:has(.care-log-value) .care-log-toggle-mark { grid-column:2; grid-row:1 / 3; }
+}

@@ -1,0 +1,188 @@
+{
+  "시작정원": "바질-모주나눔-왕복정원.json",
+  "events": [
+    {
+      "action": "기존 나눔 정원의 창가",
+      "elapsed": 1197,
+      "coins": 28,
+      "basilVersion": 1,
+      "mode": "sell",
+      "stock": 0,
+      "jar": null,
+      "mother": {
+        "shoot": 45,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 4,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    },
+    {
+      "action": "모주에서 두 번째 아침까지 뿌리내림",
+      "elapsed": 1676,
+      "coins": 28,
+      "basilVersion": 1,
+      "mode": "sell",
+      "stock": 0,
+      "jar": {
+        "rooted": 90
+      },
+      "mother": {
+        "shoot": 50,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 4,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    },
+    {
+      "action": "뚜껑 구입",
+      "elapsed": 1677,
+      "coins": 20,
+      "basilVersion": 2,
+      "mode": "sell",
+      "stock": 0,
+      "jar": null,
+      "tank": {
+        "waterMl": 240,
+        "feed": 165,
+        "plant": {
+          "shoot": 24
+        }
+      },
+      "mother": {
+        "shoot": 50,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 4,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    },
+    {
+      "action": "물재배 첫 잎 수확",
+      "elapsed": 1918,
+      "coins": 24,
+      "basilVersion": 2,
+      "mode": "sell",
+      "stock": 0,
+      "jar": null,
+      "tank": {
+        "waterMl": 0,
+        "feed": 89,
+        "plant": {
+          "shoot": 45
+        }
+      },
+      "mother": {
+        "shoot": 50,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 5,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    },
+    {
+      "action": "물과 양분 보충",
+      "elapsed": 1918,
+      "coins": 23,
+      "basilVersion": 2,
+      "mode": "sell",
+      "stock": 0,
+      "jar": null,
+      "tank": {
+        "waterMl": 240,
+        "feed": 165,
+        "plant": {
+          "shoot": 45
+        }
+      },
+      "mother": {
+        "shoot": 50,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 5,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    },
+    {
+      "action": "같은 물재배 병과 모주 나눔 기록 재개",
+      "elapsed": 1918,
+      "coins": 23,
+      "basilVersion": 2,
+      "mode": "sell",
+      "stock": 0,
+      "jar": null,
+      "tank": {
+        "waterMl": 240,
+        "feed": 165,
+        "plant": {
+          "shoot": 45
+        }
+      },
+      "mother": {
+        "shoot": 50,
+        "waterMl": 0,
+        "source": "gift",
+        "originRegion": "meadow",
+        "firstGiftHarvestDay": 5
+      },
+      "harvests": 5,
+      "oldFirst": [
+        {
+          "slot": 0,
+          "originRegion": "meadow",
+          "day": 2
+        }
+      ],
+      "post": 1
+    }
+  ],
+  "errors": [],
+  "환경": "WebKit, 900×750. 실제 기존 왕복 정원에서 창가 돌봄·침대에서 다음 아침까지 쉬기·판매·보충·재로드·나눔 포장 버튼을 확인했다.",
+  "마지막화면": "바질-물재배-다시-연-병과-뿌리.png"
+}

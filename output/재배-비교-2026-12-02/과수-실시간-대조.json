@@ -1,0 +1,842 @@
+{
+  "mode": "real time · native Node game simulation",
+  "initialPopulation": "자두·해안 밀감·사과 성목을 준비한 후 과종별로 이른 품종을 일반 품종에 실제 접목",
+  "gameDaySeconds": 240,
+  "gameYearDays": 32,
+  "tolerance": 1e-08,
+  "started": "2026-12-01T16:55:49.308Z",
+  "finished": "2026-12-01T23:15:00.018Z",
+  "deadline": "2026-12-01T23:15:00.000Z",
+  "elapsed": 22750,
+  "dailyN": 95,
+  "seasonN": 11,
+  "yearN": 2,
+  "roundTrips": 282,
+  "comparisons": 685,
+  "numberReads": 441351,
+  "maxDiff": 1.2789769243681803e-13,
+  "counts": {
+    "meadow": {
+      "trunkStages": {
+        "fruit": 8423,
+        "ripe": 3620,
+        "leaf": 1300,
+        "bloom": 4335,
+        "dormant": 5072
+      },
+      "branchStages": {
+        "union": 276,
+        "leaf": 1259,
+        "bloom": 4206,
+        "fruit": 8060,
+        "ripe": 3397,
+        "dormant": 5552
+      },
+      "trunkHarvests": 27,
+      "branchHarvests": 30,
+      "prunes": 27,
+      "rootPours": 44,
+      "appliedMl": 206469,
+      "sprinkles": 39,
+      "surfaceMl": 77092,
+      "sharedReads": 22750,
+      "pendingSaves": 39
+    },
+    "coast": {
+      "trunkStages": {
+        "fruit": 11538,
+        "ripe": 3214,
+        "leaf": 1893,
+        "bloom": 6105
+      },
+      "branchStages": {
+        "union": 253,
+        "leaf": 1834,
+        "bloom": 5916,
+        "fruit": 11062,
+        "ripe": 3685
+      },
+      "trunkHarvests": 30,
+      "branchHarvests": 33,
+      "prunes": 30,
+      "rootPours": 55,
+      "appliedMl": 224932,
+      "sprinkles": 39,
+      "surfaceMl": 77212,
+      "sharedReads": 22750,
+      "pendingSaves": 39
+    },
+    "highland": {
+      "trunkStages": {
+        "fruit": 10040,
+        "ripe": 3199,
+        "leaf": 1447,
+        "bloom": 4672,
+        "dormant": 3392
+      },
+      "branchStages": {
+        "union": 261,
+        "leaf": 1387,
+        "bloom": 4509,
+        "fruit": 8342,
+        "ripe": 3179,
+        "dormant": 5072
+      },
+      "trunkHarvests": 24,
+      "branchHarvests": 25,
+      "prunes": 24,
+      "rootPours": 45,
+      "appliedMl": 196282,
+      "sprinkles": 39,
+      "surfaceMl": 68772,
+      "sharedReads": 22750,
+      "pendingSaves": 39
+    }
+  },
+  "seasons": [
+    {
+      "observedAt": "2026-12-01T17:26:25.334Z",
+      "gameSecond": 1836,
+      "day": 9,
+      "season": "summer",
+      "maxDiff": 3.552713678800501e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:58:25.394Z",
+      "gameSecond": 3756,
+      "day": 17,
+      "season": "autumn",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T18:30:25.390Z",
+      "gameSecond": 5676,
+      "day": 25,
+      "season": "winter",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T19:02:25.375Z",
+      "gameSecond": 7596,
+      "day": 33,
+      "season": "spring",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T19:34:25.323Z",
+      "gameSecond": 9516,
+      "day": 41,
+      "season": "summer",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T20:06:25.335Z",
+      "gameSecond": 11436,
+      "day": 49,
+      "season": "autumn",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T20:38:25.329Z",
+      "gameSecond": 13356,
+      "day": 57,
+      "season": "winter",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T21:10:25.341Z",
+      "gameSecond": 15276,
+      "day": 65,
+      "season": "spring",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T21:42:25.324Z",
+      "gameSecond": 17196,
+      "day": 73,
+      "season": "summer",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T22:14:25.338Z",
+      "gameSecond": 19116,
+      "day": 81,
+      "season": "autumn",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T22:46:25.328Z",
+      "gameSecond": 21036,
+      "day": 89,
+      "season": "winter",
+      "maxDiff": 1.2789769243681803e-13
+    }
+  ],
+  "days": [
+    {
+      "observedAt": "2026-12-01T16:58:25.531Z",
+      "gameSecond": 156,
+      "day": 2,
+      "season": "spring",
+      "maxDiff": 6.050715484207103e-15
+    },
+    {
+      "observedAt": "2026-12-01T17:02:25.360Z",
+      "gameSecond": 396,
+      "day": 3,
+      "season": "spring",
+      "maxDiff": 6.217248937900877e-15
+    },
+    {
+      "observedAt": "2026-12-01T17:06:25.335Z",
+      "gameSecond": 636,
+      "day": 4,
+      "season": "spring",
+      "maxDiff": 8.548717289613705e-15
+    },
+    {
+      "observedAt": "2026-12-01T17:10:25.377Z",
+      "gameSecond": 876,
+      "day": 5,
+      "season": "spring",
+      "maxDiff": 3.552713678800501e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:14:25.325Z",
+      "gameSecond": 1116,
+      "day": 6,
+      "season": "spring",
+      "maxDiff": 3.552713678800501e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:18:25.336Z",
+      "gameSecond": 1356,
+      "day": 7,
+      "season": "spring",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:22:25.345Z",
+      "gameSecond": 1596,
+      "day": 8,
+      "season": "spring",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:26:25.328Z",
+      "gameSecond": 1836,
+      "day": 9,
+      "season": "summer",
+      "maxDiff": 1.7763568394002505e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:30:25.350Z",
+      "gameSecond": 2076,
+      "day": 10,
+      "season": "summer",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T17:34:25.323Z",
+      "gameSecond": 2316,
+      "day": 11,
+      "season": "summer",
+      "maxDiff": 1.1723955140041653e-13
+    },
+    {
+      "observedAt": "2026-12-01T17:38:25.367Z",
+      "gameSecond": 2556,
+      "day": 12,
+      "season": "summer",
+      "maxDiff": 9.237055564881302e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:42:25.338Z",
+      "gameSecond": 2796,
+      "day": 13,
+      "season": "summer",
+      "maxDiff": 7.460698725481052e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:46:25.399Z",
+      "gameSecond": 3036,
+      "day": 14,
+      "season": "summer",
+      "maxDiff": 7.460698725481052e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:50:25.345Z",
+      "gameSecond": 3276,
+      "day": 15,
+      "season": "summer",
+      "maxDiff": 4.263256414560601e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:54:25.374Z",
+      "gameSecond": 3516,
+      "day": 16,
+      "season": "summer",
+      "maxDiff": 3.552713678800501e-14
+    },
+    {
+      "observedAt": "2026-12-01T17:58:25.391Z",
+      "gameSecond": 3756,
+      "day": 17,
+      "season": "autumn",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:02:25.354Z",
+      "gameSecond": 3996,
+      "day": 18,
+      "season": "autumn",
+      "maxDiff": 7.105427357601002e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:06:25.446Z",
+      "gameSecond": 4236,
+      "day": 19,
+      "season": "autumn",
+      "maxDiff": 5.684341886080802e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:10:25.377Z",
+      "gameSecond": 4476,
+      "day": 20,
+      "season": "autumn",
+      "maxDiff": 4.618527782440651e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:14:25.401Z",
+      "gameSecond": 4716,
+      "day": 21,
+      "season": "autumn",
+      "maxDiff": 4.263256414560601e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:18:25.384Z",
+      "gameSecond": 4956,
+      "day": 22,
+      "season": "autumn",
+      "maxDiff": 4.263256414560601e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:22:25.389Z",
+      "gameSecond": 5196,
+      "day": 23,
+      "season": "autumn",
+      "maxDiff": 3.197442310920451e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:26:25.368Z",
+      "gameSecond": 5436,
+      "day": 24,
+      "season": "autumn",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:30:25.382Z",
+      "gameSecond": 5676,
+      "day": 25,
+      "season": "winter",
+      "maxDiff": 2.1316282072803006e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:34:25.362Z",
+      "gameSecond": 5916,
+      "day": 26,
+      "season": "winter",
+      "maxDiff": 1.1013412404281553e-13
+    },
+    {
+      "observedAt": "2026-12-01T18:38:25.363Z",
+      "gameSecond": 6156,
+      "day": 27,
+      "season": "winter",
+      "maxDiff": 9.947598300641403e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:42:25.338Z",
+      "gameSecond": 6396,
+      "day": 28,
+      "season": "winter",
+      "maxDiff": 7.815970093361102e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:46:25.333Z",
+      "gameSecond": 6636,
+      "day": 29,
+      "season": "winter",
+      "maxDiff": 6.394884621840902e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:50:25.413Z",
+      "gameSecond": 6876,
+      "day": 30,
+      "season": "winter",
+      "maxDiff": 6.394884621840902e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:54:25.368Z",
+      "gameSecond": 7116,
+      "day": 31,
+      "season": "winter",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T18:58:25.356Z",
+      "gameSecond": 7356,
+      "day": 32,
+      "season": "winter",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:02:25.372Z",
+      "gameSecond": 7596,
+      "day": 33,
+      "season": "spring",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:06:25.330Z",
+      "gameSecond": 7836,
+      "day": 34,
+      "season": "spring",
+      "maxDiff": 1.7763568394002505e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:10:25.342Z",
+      "gameSecond": 8076,
+      "day": 35,
+      "season": "spring",
+      "maxDiff": 1.7763568394002505e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:14:25.464Z",
+      "gameSecond": 8316,
+      "day": 36,
+      "season": "spring",
+      "maxDiff": 1.4377388168895777e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:18:25.336Z",
+      "gameSecond": 8556,
+      "day": 37,
+      "season": "spring",
+      "maxDiff": 1.4210854715202004e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:22:25.333Z",
+      "gameSecond": 8796,
+      "day": 38,
+      "season": "spring",
+      "maxDiff": 1.4210854715202004e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:26:25.327Z",
+      "gameSecond": 9036,
+      "day": 39,
+      "season": "spring",
+      "maxDiff": 1.3378187446733136e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:30:25.332Z",
+      "gameSecond": 9276,
+      "day": 40,
+      "season": "spring",
+      "maxDiff": 8.548717289613705e-15
+    },
+    {
+      "observedAt": "2026-12-01T19:34:25.321Z",
+      "gameSecond": 9516,
+      "day": 41,
+      "season": "summer",
+      "maxDiff": 1.099120794378905e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:38:25.323Z",
+      "gameSecond": 9756,
+      "day": 42,
+      "season": "summer",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T19:42:25.339Z",
+      "gameSecond": 9996,
+      "day": 43,
+      "season": "summer",
+      "maxDiff": 1.2789769243681803e-13
+    },
+    {
+      "observedAt": "2026-12-01T19:46:25.358Z",
+      "gameSecond": 10236,
+      "day": 44,
+      "season": "summer",
+      "maxDiff": 1.0302869668521453e-13
+    },
+    {
+      "observedAt": "2026-12-01T19:50:25.340Z",
+      "gameSecond": 10476,
+      "day": 45,
+      "season": "summer",
+      "maxDiff": 8.171241461241152e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:54:25.637Z",
+      "gameSecond": 10716,
+      "day": 46,
+      "season": "summer",
+      "maxDiff": 6.394884621840902e-14
+    },
+    {
+      "observedAt": "2026-12-01T19:58:26.290Z",
+      "gameSecond": 10956,
+      "day": 47,
+      "season": "summer",
+      "maxDiff": 4.973799150320701e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:02:25.319Z",
+      "gameSecond": 11196,
+      "day": 48,
+      "season": "summer",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:06:25.331Z",
+      "gameSecond": 11436,
+      "day": 49,
+      "season": "autumn",
+      "maxDiff": 2.842170943040401e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:10:27.031Z",
+      "gameSecond": 11676,
+      "day": 50,
+      "season": "autumn",
+      "maxDiff": 8.171241461241152e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:14:25.399Z",
+      "gameSecond": 11916,
+      "day": 51,
+      "season": "autumn",
+      "maxDiff": 6.394884621840902e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:18:27.293Z",
+      "gameSecond": 12156,
+      "day": 52,
+      "season": "autumn",
+      "maxDiff": 4.973799150320701e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:22:25.392Z",
+      "gameSecond": 12396,
+      "day": 53,
+      "season": "autumn",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:26:25.345Z",
+      "gameSecond": 12636,
+      "day": 54,
+      "season": "autumn",
+      "maxDiff": 3.197442310920451e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:30:25.357Z",
+      "gameSecond": 12876,
+      "day": 55,
+      "season": "autumn",
+      "maxDiff": 2.842170943040401e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:34:25.782Z",
+      "gameSecond": 13116,
+      "day": 56,
+      "season": "autumn",
+      "maxDiff": 2.842170943040401e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:38:25.324Z",
+      "gameSecond": 13356,
+      "day": 57,
+      "season": "winter",
+      "maxDiff": 2.1316282072803006e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:42:25.367Z",
+      "gameSecond": 13596,
+      "day": 58,
+      "season": "winter",
+      "maxDiff": 1.0658141036401503e-13
+    },
+    {
+      "observedAt": "2026-12-01T20:46:25.331Z",
+      "gameSecond": 13836,
+      "day": 59,
+      "season": "winter",
+      "maxDiff": 9.592326932761353e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:50:25.330Z",
+      "gameSecond": 14076,
+      "day": 60,
+      "season": "winter",
+      "maxDiff": 7.460698725481052e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:54:25.333Z",
+      "gameSecond": 14316,
+      "day": 61,
+      "season": "winter",
+      "maxDiff": 6.039613253960852e-14
+    },
+    {
+      "observedAt": "2026-12-01T20:58:25.541Z",
+      "gameSecond": 14556,
+      "day": 62,
+      "season": "winter",
+      "maxDiff": 6.039613253960852e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:02:25.430Z",
+      "gameSecond": 14796,
+      "day": 63,
+      "season": "winter",
+      "maxDiff": 6.039613253960852e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:06:25.544Z",
+      "gameSecond": 15036,
+      "day": 64,
+      "season": "winter",
+      "maxDiff": 3.197442310920451e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:10:25.335Z",
+      "gameSecond": 15276,
+      "day": 65,
+      "season": "spring",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:14:25.319Z",
+      "gameSecond": 15516,
+      "day": 66,
+      "season": "spring",
+      "maxDiff": 7.460698725481052e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:18:25.331Z",
+      "gameSecond": 15756,
+      "day": 67,
+      "season": "spring",
+      "maxDiff": 6.039613253960852e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:22:25.334Z",
+      "gameSecond": 15996,
+      "day": 68,
+      "season": "spring",
+      "maxDiff": 4.618527782440651e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:26:25.328Z",
+      "gameSecond": 16236,
+      "day": 69,
+      "season": "spring",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:30:25.344Z",
+      "gameSecond": 16476,
+      "day": 70,
+      "season": "spring",
+      "maxDiff": 3.197442310920451e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:34:25.366Z",
+      "gameSecond": 16716,
+      "day": 71,
+      "season": "spring",
+      "maxDiff": 2.4868995751603507e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:38:25.353Z",
+      "gameSecond": 16956,
+      "day": 72,
+      "season": "spring",
+      "maxDiff": 2.1316282072803006e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:42:25.320Z",
+      "gameSecond": 17196,
+      "day": 73,
+      "season": "summer",
+      "maxDiff": 1.7763568394002505e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:46:25.427Z",
+      "gameSecond": 17436,
+      "day": 74,
+      "season": "summer",
+      "maxDiff": 1.2079226507921703e-13
+    },
+    {
+      "observedAt": "2026-12-01T21:50:25.388Z",
+      "gameSecond": 17676,
+      "day": 75,
+      "season": "summer",
+      "maxDiff": 1.1013412404281553e-13
+    },
+    {
+      "observedAt": "2026-12-01T21:54:25.340Z",
+      "gameSecond": 17916,
+      "day": 76,
+      "season": "summer",
+      "maxDiff": 8.881784197001252e-14
+    },
+    {
+      "observedAt": "2026-12-01T21:58:25.355Z",
+      "gameSecond": 18156,
+      "day": 77,
+      "season": "summer",
+      "maxDiff": 7.105427357601002e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:02:25.325Z",
+      "gameSecond": 18396,
+      "day": 78,
+      "season": "summer",
+      "maxDiff": 5.3290705182007514e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:06:25.450Z",
+      "gameSecond": 18636,
+      "day": 79,
+      "season": "summer",
+      "maxDiff": 4.263256414560601e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:10:25.352Z",
+      "gameSecond": 18876,
+      "day": 80,
+      "season": "summer",
+      "maxDiff": 3.197442310920451e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:14:25.334Z",
+      "gameSecond": 19116,
+      "day": 81,
+      "season": "autumn",
+      "maxDiff": 2.1316282072803006e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:18:25.339Z",
+      "gameSecond": 19356,
+      "day": 82,
+      "season": "autumn",
+      "maxDiff": 6.750155989720952e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:22:25.424Z",
+      "gameSecond": 19596,
+      "day": 83,
+      "season": "autumn",
+      "maxDiff": 5.3290705182007514e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:26:25.323Z",
+      "gameSecond": 19836,
+      "day": 84,
+      "season": "autumn",
+      "maxDiff": 4.263256414560601e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:30:25.339Z",
+      "gameSecond": 20076,
+      "day": 85,
+      "season": "autumn",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:34:25.337Z",
+      "gameSecond": 20316,
+      "day": 86,
+      "season": "autumn",
+      "maxDiff": 3.907985046680551e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:38:25.317Z",
+      "gameSecond": 20556,
+      "day": 87,
+      "season": "autumn",
+      "maxDiff": 2.842170943040401e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:42:25.336Z",
+      "gameSecond": 20796,
+      "day": 88,
+      "season": "autumn",
+      "maxDiff": 2.1316282072803006e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:46:25.326Z",
+      "gameSecond": 21036,
+      "day": 89,
+      "season": "winter",
+      "maxDiff": 1.7763568394002505e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:50:25.328Z",
+      "gameSecond": 21276,
+      "day": 90,
+      "season": "winter",
+      "maxDiff": 1.0658141036401503e-13
+    },
+    {
+      "observedAt": "2026-12-01T22:54:25.334Z",
+      "gameSecond": 21516,
+      "day": 91,
+      "season": "winter",
+      "maxDiff": 9.592326932761353e-14
+    },
+    {
+      "observedAt": "2026-12-01T22:58:25.333Z",
+      "gameSecond": 21756,
+      "day": 92,
+      "season": "winter",
+      "maxDiff": 9.592326932761353e-14
+    },
+    {
+      "observedAt": "2026-12-01T23:02:25.325Z",
+      "gameSecond": 21996,
+      "day": 93,
+      "season": "winter",
+      "maxDiff": 6.394884621840902e-14
+    },
+    {
+      "observedAt": "2026-12-01T23:06:25.334Z",
+      "gameSecond": 22236,
+      "day": 94,
+      "season": "winter",
+      "maxDiff": 4.973799150320701e-14
+    },
+    {
+      "observedAt": "2026-12-01T23:10:25.334Z",
+      "gameSecond": 22476,
+      "day": 95,
+      "season": "winter",
+      "maxDiff": 4.973799150320701e-14
+    },
+    {
+      "observedAt": "2026-12-01T23:14:25.323Z",
+      "gameSecond": 22716,
+      "day": 96,
+      "season": "winter",
+      "maxDiff": 4.973799150320701e-14
+    }
+  ]
+}

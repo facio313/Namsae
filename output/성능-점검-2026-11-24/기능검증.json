@@ -1,0 +1,5187 @@
+{
+  "title": "남새 게임 기능 검증",
+  "date": "2026-11-24",
+  "formatVersion": 1,
+  "scope": "같은 날의 원본과 변경본에서 수집한 브라우저·Node 검증 결과다. 각 묶음에 실제 입력, 복원·직접 호출, 측정 범위를 기록했다. 원본의 주요 숫자와 결과를 파일에 포함했다.",
+  "worlds": {
+    "scripts": [
+      "matrix.cjs",
+      "qa-build.mjs"
+    ],
+    "fixture": "src/gardens/spring-harvest.json",
+    "method": [
+      "같은 Chrome 페이지에서 12개 장소를 순서대로 연다. QA 빌드는 Vite로 묶은 앱에 실제 게임 함수와 계측 훅을 노출한다. 1280×800, 장치 픽셀비 1이다.",
+      "ready는 호출부터 두 번째 requestAnimationFrame까지 외부 시계로 잰 밀리초다. 전환 중 앞선 장소를 나가고 본토를 재생성하는 시간도 포함할 수 있다. 필드 2회차의 우회 지역 방문은 타이머 밖이다.",
+      "각 진입 직후 W 250ms와 오른쪽 마우스 드래그를 입력한다. 약 1.25초 동안 WebGL 그리기가 관측된 프레임 간격의 표본 수(n), 95백분위수(p95), 최댓값(max), 100.5ms 초과 횟수(over100)를 기록했다. 시간은 밀리초다.",
+      "gl과 transitions의 Texture, Framebuffer, Buffer, Program은 API 생성-삭제 개수 차이며 heap은 자바스크립트 힙(MiB)이다. 메모리 바이트 총량·누수 분석에는 별도 측정이 필요하다."
+    ],
+    "limitations": [
+      "이슬골 첫 방문은 이미 불러온 시작 화면이다. 나머지 첫 방문과 12곳의 두 번째 방문은 장면을 실제로 교체했다.",
+      "오두막·식물원은 입구까지 걷기를 복원 좌표로, 숲·섬은 입구·승선 검사를 복원 인자로 건너뛰었다. 산책길도 복원 좌표에서 시작해 이 표에서는 출발 본토로 되돌아왔다. 슬롯을 새로 읽는 재접속 시험과 전체 길을 걷는 시험은 이 행렬 밖이다.",
+      "장소·방문 순서당 전후 표본은 한 개씩이다. 같은 열에 출발 지역, 재생성 범위, 이미 불러온 상태가 다른 표본이 함께 있어 ready의 단일 측정값은 장소 고유의 로딩 시간으로 해석할 수 없다."
+    ],
+    "summary": {
+      "before": {
+        "locations": 12,
+        "observations": 24,
+        "failedLocations": 0,
+        "pageErrors": 0,
+        "readyMedianMsByVisit": [
+          1818.5,
+          887.0
+        ],
+        "totalIntervalsOver100_5ms": 4,
+        "liveBuffersAtTrailCreation": [
+          1798,
+          1059,
+          1047,
+          1031,
+          1596,
+          1143
+        ]
+      },
+      "after": {
+        "locations": 12,
+        "observations": 24,
+        "failedLocations": 0,
+        "pageErrors": 0,
+        "readyMedianMsByVisit": [
+          2443.5,
+          1063.5
+        ],
+        "totalIntervalsOver100_5ms": 3,
+        "liveBuffersAtTrailCreation": [
+          306,
+          306,
+          306,
+          306,
+          306,
+          306
+        ]
+      },
+      "afterSlowerReadyCountByVisit": [
+        11,
+        10
+      ]
+    },
+    "locations": [
+      {
+        "scene": "meadow/field",
+        "title": "이슬골 봄텃밭",
+        "expectedRegion": "meadow",
+        "expectedPlace": "field",
+        "entryCall": "changeRegion(region)",
+        "firstVisit": "이미 로드한 이슬골에서 첫 표본을 측정했다.",
+        "firstWasAlreadyThere": true,
+        "secondVisit": "다른 본토로 갔다가 같은 정원으로 돌아왔다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 83,
+            "status": {
+              "region": "meadow",
+              "place": "field",
+              "title": "이슬골 봄텃밭"
+            },
+            "frames": {
+              "n": 64,
+              "p95": 50,
+              "max": 83,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 116,
+              "Framebuffer": 49,
+              "Buffer": 1160,
+              "Program": 144
+            },
+            "transitions": []
+          },
+          {
+            "ready": 1523,
+            "status": {
+              "region": "meadow",
+              "place": "field",
+              "title": "이슬골 봄텃밭"
+            },
+            "frames": {
+              "n": 46,
+              "p95": 101,
+              "max": 200,
+              "over100": 3
+            },
+            "gl": {
+              "Texture": 124,
+              "Framebuffer": 49,
+              "Buffer": 1815,
+              "Program": 110
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 341,
+                "Texture": 117,
+                "Framebuffer": 49,
+                "Buffer": 1063,
+                "Program": 95
+              },
+              {
+                "event": "afterRelease",
+                "heap": 344,
+                "Texture": 88,
+                "Framebuffer": 49,
+                "Buffer": 279,
+                "Program": 47
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 70,
+            "status": {
+              "region": "meadow",
+              "place": "field",
+              "title": "이슬골 봄텃밭"
+            },
+            "frames": {
+              "n": 53,
+              "p95": 34,
+              "max": 134,
+              "over100": 1
+            },
+            "gl": {
+              "Texture": 119,
+              "Framebuffer": 49,
+              "Buffer": 1160,
+              "Program": 156
+            },
+            "transitions": []
+          },
+          {
+            "ready": 3029,
+            "status": {
+              "region": "meadow",
+              "place": "field",
+              "title": "이슬골 봄텃밭"
+            },
+            "frames": {
+              "n": 49,
+              "p95": 67,
+              "max": 133,
+              "over100": 1
+            },
+            "gl": {
+              "Texture": 123,
+              "Framebuffer": 49,
+              "Buffer": 1519,
+              "Program": 110
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 291,
+                "Texture": 117,
+                "Framebuffer": 49,
+                "Buffer": 1063,
+                "Program": 97
+              },
+              {
+                "event": "afterRelease",
+                "heap": 294,
+                "Texture": 88,
+                "Framebuffer": 49,
+                "Buffer": 279,
+                "Program": 49
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "coast/field",
+        "title": "바닷바람 채소원",
+        "expectedRegion": "coast",
+        "expectedPlace": "field",
+        "entryCall": "changeRegion(region)",
+        "firstVisit": "이전 지역에서 정원을 바꾸었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "다른 본토로 갔다가 같은 정원으로 돌아왔다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1790,
+            "status": {
+              "region": "coast",
+              "place": "field",
+              "title": "바닷바람 채소원"
+            },
+            "frames": {
+              "n": 76,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 132,
+              "Framebuffer": 85,
+              "Buffer": 1144,
+              "Program": 110
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 325,
+                "Texture": 123,
+                "Framebuffer": 49,
+                "Buffer": 1811,
+                "Program": 109
+              },
+              {
+                "event": "afterRelease",
+                "heap": 327,
+                "Texture": 90,
+                "Framebuffer": 49,
+                "Buffer": 285,
+                "Program": 47
+              }
+            ]
+          },
+          {
+            "ready": 1322,
+            "status": {
+              "region": "coast",
+              "place": "field",
+              "title": "바닷바람 채소원"
+            },
+            "frames": {
+              "n": 72,
+              "p95": 18,
+              "max": 66,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1692,
+              "Program": 102
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 283,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1073,
+                "Program": 98
+              },
+              {
+                "event": "afterRelease",
+                "heap": 284,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 289,
+                "Program": 50
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 3891,
+            "status": {
+              "region": "coast",
+              "place": "field",
+              "title": "바닷바람 채소원"
+            },
+            "frames": {
+              "n": 53,
+              "p95": 34,
+              "max": 67,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 130,
+              "Framebuffer": 85,
+              "Buffer": 1144,
+              "Program": 112
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 320,
+                "Texture": 122,
+                "Framebuffer": 49,
+                "Buffer": 1762,
+                "Program": 109
+              },
+              {
+                "event": "afterRelease",
+                "heap": 322,
+                "Texture": 89,
+                "Framebuffer": 49,
+                "Buffer": 285,
+                "Program": 49
+              }
+            ]
+          },
+          {
+            "ready": 1824,
+            "status": {
+              "region": "coast",
+              "place": "field",
+              "title": "바닷바람 채소원"
+            },
+            "frames": {
+              "n": 56,
+              "p95": 51,
+              "max": 100,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1663,
+              "Program": 102
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 312,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1080,
+                "Program": 100
+              },
+              {
+                "event": "afterRelease",
+                "heap": 314,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 289,
+                "Program": 52
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "highland/field",
+        "title": "구름재 고원정원",
+        "expectedRegion": "highland",
+        "expectedPlace": "field",
+        "entryCall": "changeRegion(region)",
+        "firstVisit": "이전 지역에서 정원을 바꾸었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "다른 본토로 갔다가 같은 정원으로 돌아왔다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1270,
+            "status": {
+              "region": "highland",
+              "place": "field",
+              "title": "구름재 고원정원"
+            },
+            "frames": {
+              "n": 62,
+              "p95": 33,
+              "max": 83,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1098,
+              "Program": 100
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 283,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1688,
+                "Program": 101
+              },
+              {
+                "event": "afterRelease",
+                "heap": 284,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 295,
+                "Program": 50
+              }
+            ]
+          },
+          {
+            "ready": 1310,
+            "status": {
+              "region": "highland",
+              "place": "field",
+              "title": "구름재 고원정원"
+            },
+            "frames": {
+              "n": 62,
+              "p95": 18,
+              "max": 134,
+              "over100": 1
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1431,
+              "Program": 99
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 314,
+                "Texture": 139,
+                "Framebuffer": 121,
+                "Buffer": 1767,
+                "Program": 110
+              },
+              {
+                "event": "afterRelease",
+                "heap": 315,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 295,
+                "Program": 50
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 2176,
+            "status": {
+              "region": "highland",
+              "place": "field",
+              "title": "구름재 고원정원"
+            },
+            "frames": {
+              "n": 61,
+              "p95": 33,
+              "max": 100,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1105,
+              "Program": 102
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 266,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1659,
+                "Program": 101
+              },
+              {
+                "event": "afterRelease",
+                "heap": 267,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 295,
+                "Program": 52
+              }
+            ]
+          },
+          {
+            "ready": 1586,
+            "status": {
+              "region": "highland",
+              "place": "field",
+              "title": "구름재 고원정원"
+            },
+            "frames": {
+              "n": 61,
+              "p95": 33,
+              "max": 133,
+              "over100": 1
+            },
+            "gl": {
+              "Texture": 139,
+              "Framebuffer": 121,
+              "Buffer": 1346,
+              "Program": 98
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 292,
+                "Texture": 141,
+                "Framebuffer": 121,
+                "Buffer": 1170,
+                "Program": 109
+              },
+              {
+                "event": "afterRelease",
+                "heap": 293,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 295,
+                "Program": 52
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "meadow/cottage",
+        "title": "정원사의 오두막",
+        "expectedRegion": "meadow",
+        "expectedPlace": "cottage",
+        "entryCall": "enterBuilding(\"cottage\", pose)",
+        "firstVisit": "이전 장소에서 해당 지역으로 이동해 오두막을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 2282,
+            "status": {
+              "region": "meadow",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 74,
+              "p95": 18,
+              "max": 34,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1446,
+              "Program": 138
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 290,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1427,
+                "Program": 98
+              },
+              {
+                "event": "afterRelease",
+                "heap": 291,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 289,
+                "Program": 50
+              }
+            ]
+          },
+          {
+            "ready": 458,
+            "status": {
+              "region": "meadow",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1446,
+              "Program": 138
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 2671,
+            "status": {
+              "region": "meadow",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 74,
+              "p95": 17,
+              "max": 33,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1446,
+              "Program": 140
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 296,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 1342,
+                "Program": 97
+              },
+              {
+                "event": "afterRelease",
+                "heap": 297,
+                "Texture": 109,
+                "Framebuffer": 121,
+                "Buffer": 289,
+                "Program": 52
+              }
+            ]
+          },
+          {
+            "ready": 270,
+            "status": {
+              "region": "meadow",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1446,
+              "Program": 140
+            },
+            "transitions": []
+          }
+        ]
+      },
+      {
+        "scene": "coast/cottage",
+        "title": "정원사의 오두막",
+        "expectedRegion": "coast",
+        "expectedPlace": "cottage",
+        "entryCall": "enterBuilding(\"cottage\", pose)",
+        "firstVisit": "이전 장소에서 해당 지역으로 이동해 오두막을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1819,
+            "status": {
+              "region": "coast",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1364,
+              "Program": 132
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 320,
+                "Texture": 162,
+                "Framebuffer": 121,
+                "Buffer": 1228,
+                "Program": 121
+              },
+              {
+                "event": "afterRelease",
+                "heap": 321,
+                "Texture": 130,
+                "Framebuffer": 121,
+                "Buffer": 304,
+                "Program": 64
+              }
+            ]
+          },
+          {
+            "ready": 364,
+            "status": {
+              "region": "coast",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1364,
+              "Program": 132
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 2151,
+            "status": {
+              "region": "coast",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1364,
+              "Program": 134
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 260,
+                "Texture": 162,
+                "Framebuffer": 121,
+                "Buffer": 1228,
+                "Program": 123
+              },
+              {
+                "event": "afterRelease",
+                "heap": 262,
+                "Texture": 130,
+                "Framebuffer": 121,
+                "Buffer": 304,
+                "Program": 66
+              }
+            ]
+          },
+          {
+            "ready": 388,
+            "status": {
+              "region": "coast",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 69,
+              "p95": 18,
+              "max": 66,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 166,
+              "Framebuffer": 124,
+              "Buffer": 1364,
+              "Program": 134
+            },
+            "transitions": []
+          }
+        ]
+      },
+      {
+        "scene": "highland/cottage",
+        "title": "정원사의 오두막",
+        "expectedRegion": "highland",
+        "expectedPlace": "cottage",
+        "entryCall": "enterBuilding(\"cottage\", pose)",
+        "firstVisit": "이전 장소에서 해당 지역으로 이동해 오두막을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1911,
+            "status": {
+              "region": "highland",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 168,
+              "Framebuffer": 124,
+              "Buffer": 1345,
+              "Program": 132
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 365,
+                "Texture": 162,
+                "Framebuffer": 121,
+                "Buffer": 1146,
+                "Program": 115
+              },
+              {
+                "event": "afterRelease",
+                "heap": 366,
+                "Texture": 130,
+                "Framebuffer": 121,
+                "Buffer": 304,
+                "Program": 64
+              }
+            ]
+          },
+          {
+            "ready": 464,
+            "status": {
+              "region": "highland",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 168,
+              "Framebuffer": 124,
+              "Buffer": 1352,
+              "Program": 132
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 2478,
+            "status": {
+              "region": "highland",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 168,
+              "Framebuffer": 124,
+              "Buffer": 1352,
+              "Program": 134
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 296,
+                "Texture": 162,
+                "Framebuffer": 121,
+                "Buffer": 1146,
+                "Program": 117
+              },
+              {
+                "event": "afterRelease",
+                "heap": 297,
+                "Texture": 130,
+                "Framebuffer": 121,
+                "Buffer": 304,
+                "Program": 66
+              }
+            ]
+          },
+          {
+            "ready": 297,
+            "status": {
+              "region": "highland",
+              "place": "cottage",
+              "title": "정원사의 오두막"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 168,
+              "Framebuffer": 124,
+              "Buffer": 1352,
+              "Program": 134
+            },
+            "transitions": []
+          }
+        ]
+      },
+      {
+        "scene": "highland/hall",
+        "title": "세 바람 식물원",
+        "expectedRegion": "highland",
+        "expectedPlace": "conservatory",
+        "entryCall": "enterBuilding(\"conservatory\", pose)",
+        "firstVisit": "구름재 오두막을 나와 같은 지역의 식물원을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 574,
+            "status": {
+              "region": "highland",
+              "place": "conservatory",
+              "title": "세 바람 식물원"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 177,
+              "Framebuffer": 128,
+              "Buffer": 1487,
+              "Program": 144
+            },
+            "transitions": []
+          },
+          {
+            "ready": 457,
+            "status": {
+              "region": "highland",
+              "place": "conservatory",
+              "title": "세 바람 식물원"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 177,
+              "Framebuffer": 128,
+              "Buffer": 1487,
+              "Program": 144
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 788,
+            "status": {
+              "region": "highland",
+              "place": "conservatory",
+              "title": "세 바람 식물원"
+            },
+            "frames": {
+              "n": 76,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 177,
+              "Framebuffer": 128,
+              "Buffer": 1487,
+              "Program": 146
+            },
+            "transitions": []
+          },
+          {
+            "ready": 481,
+            "status": {
+              "region": "highland",
+              "place": "conservatory",
+              "title": "세 바람 식물원"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 177,
+              "Framebuffer": 128,
+              "Buffer": 1487,
+              "Program": 146
+            },
+            "transitions": []
+          }
+        ]
+      },
+      {
+        "scene": "meadow/trail/coast",
+        "title": "갈대나루길",
+        "expectedRegion": "meadow",
+        "expectedPlace": "estuary",
+        "entryCall": "departOnFoot(to, pose)",
+        "firstVisit": "앞선 실내나 산책길을 종료하고 출발 본토에서 경로를 생성했다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "기존 길을 finishTrail(출발 지역)로 종료해 본토 정원을 복원한 뒤 같은 길을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 2286,
+            "status": {
+              "region": "meadow",
+              "place": "estuary",
+              "title": "갈대나루길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 138,
+              "Framebuffer": 121,
+              "Buffer": 598,
+              "Program": 102
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 486,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1167,
+                "Program": 126
+              },
+              {
+                "event": "afterRelease",
+                "heap": 487,
+                "Texture": 133,
+                "Framebuffer": 121,
+                "Buffer": 300,
+                "Program": 74
+              },
+              {
+                "event": "createTrail",
+                "heap": 403,
+                "Texture": 164,
+                "Framebuffer": 121,
+                "Buffer": 1798,
+                "Program": 135
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 541,
+                "Texture": 163,
+                "Framebuffer": 121,
+                "Buffer": 1794,
+                "Program": 134
+              },
+              {
+                "event": "afterRelease",
+                "heap": 318,
+                "Texture": 133,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 74
+              }
+            ]
+          },
+          {
+            "ready": 1680,
+            "status": {
+              "region": "meadow",
+              "place": "estuary",
+              "title": "갈대나루길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 138,
+              "Framebuffer": 121,
+              "Buffer": 598,
+              "Program": 104
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 310,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 80
+              },
+              {
+                "event": "afterRelease",
+                "heap": 310,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 80
+              },
+              {
+                "event": "createTrail",
+                "heap": 598,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1059,
+                "Program": 120
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 381,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1059,
+                "Program": 120
+              },
+              {
+                "event": "afterRelease",
+                "heap": 322,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 2871,
+            "status": {
+              "region": "meadow",
+              "place": "estuary",
+              "title": "갈대나루길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 138,
+              "Framebuffer": 121,
+              "Buffer": 598,
+              "Program": 104
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 397,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1167,
+                "Program": 128
+              },
+              {
+                "event": "afterRelease",
+                "heap": 398,
+                "Texture": 133,
+                "Framebuffer": 121,
+                "Buffer": 300,
+                "Program": 76
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 371,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1170,
+                "Program": 133
+              },
+              {
+                "event": "afterRelease",
+                "heap": 372,
+                "Texture": 133,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 76
+              },
+              {
+                "event": "createTrail",
+                "heap": 372,
+                "Texture": 133,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 76
+              }
+            ]
+          },
+          {
+            "ready": 2326,
+            "status": {
+              "region": "meadow",
+              "place": "estuary",
+              "title": "갈대나루길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 138,
+              "Framebuffer": 121,
+              "Buffer": 591,
+              "Program": 107
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 262,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              },
+              {
+                "event": "afterRelease",
+                "heap": 262,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 247,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1045,
+                "Program": 123
+              },
+              {
+                "event": "afterRelease",
+                "heap": 248,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              },
+              {
+                "event": "createTrail",
+                "heap": 248,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "meadow/trail/highland",
+        "title": "물소리 고갯길",
+        "expectedRegion": "meadow",
+        "expectedPlace": "pass",
+        "entryCall": "departOnFoot(to, pose)",
+        "firstVisit": "앞선 실내나 산책길을 종료하고 출발 본토에서 경로를 생성했다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "기존 길을 finishTrail(출발 지역)로 종료해 본토 정원을 복원한 뒤 같은 길을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1818,
+            "status": {
+              "region": "meadow",
+              "place": "pass",
+              "title": "물소리 고갯길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 614,
+              "Program": 105
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 337,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              },
+              {
+                "event": "afterRelease",
+                "heap": 337,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              },
+              {
+                "event": "createTrail",
+                "heap": 609,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1047,
+                "Program": 120
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 387,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1047,
+                "Program": 120
+              },
+              {
+                "event": "afterRelease",
+                "heap": 387,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 82
+              }
+            ]
+          },
+          {
+            "ready": 1778,
+            "status": {
+              "region": "meadow",
+              "place": "pass",
+              "title": "물소리 고갯길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 614,
+              "Program": 106
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 359,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 83
+              },
+              {
+                "event": "afterRelease",
+                "heap": 359,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 83
+              },
+              {
+                "event": "createTrail",
+                "heap": 259,
+                "Texture": 168,
+                "Framebuffer": 121,
+                "Buffer": 1031,
+                "Program": 121
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 429,
+                "Texture": 168,
+                "Framebuffer": 121,
+                "Buffer": 1031,
+                "Program": 121
+              },
+              {
+                "event": "afterRelease",
+                "heap": 429,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 2409,
+            "status": {
+              "region": "meadow",
+              "place": "pass",
+              "title": "물소리 고갯길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 614,
+              "Program": 108
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 347,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              },
+              {
+                "event": "afterRelease",
+                "heap": 347,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 296,
+                "Texture": 166,
+                "Framebuffer": 121,
+                "Buffer": 1063,
+                "Program": 122
+              },
+              {
+                "event": "afterRelease",
+                "heap": 297,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              },
+              {
+                "event": "createTrail",
+                "heap": 297,
+                "Texture": 135,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 85
+              }
+            ]
+          },
+          {
+            "ready": 2379,
+            "status": {
+              "region": "meadow",
+              "place": "pass",
+              "title": "물소리 고갯길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 607,
+              "Program": 108
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 420,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 420,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 298,
+                "Texture": 169,
+                "Framebuffer": 121,
+                "Buffer": 1071,
+                "Program": 123
+              },
+              {
+                "event": "afterRelease",
+                "heap": 299,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "createTrail",
+                "heap": 299,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "coast/trail/highland",
+        "title": "바람곶 벼룻길",
+        "expectedRegion": "coast",
+        "expectedPlace": "headland",
+        "entryCall": "departOnFoot(to, pose)",
+        "firstVisit": "앞선 실내나 산책길을 종료하고 출발 본토에서 경로를 생성했다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "기존 길을 finishTrail(출발 지역)로 종료해 본토 정원을 복원한 뒤 같은 길을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 2581,
+            "status": {
+              "region": "coast",
+              "place": "headland",
+              "title": "바람곶 벼룻길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 668,
+              "Program": 109
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 383,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "afterRelease",
+                "heap": 383,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 359,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 84
+              },
+              {
+                "event": "afterRelease",
+                "heap": 359,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 84
+              },
+              {
+                "event": "createTrail",
+                "heap": 338,
+                "Texture": 166,
+                "Framebuffer": 121,
+                "Buffer": 1596,
+                "Program": 126
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 418,
+                "Texture": 165,
+                "Framebuffer": 121,
+                "Buffer": 1592,
+                "Program": 125
+              },
+              {
+                "event": "afterRelease",
+                "heap": 418,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              }
+            ]
+          },
+          {
+            "ready": 1733,
+            "status": {
+              "region": "coast",
+              "place": "headland",
+              "title": "바람곶 벼룻길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 668,
+              "Program": 109
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 440,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "afterRelease",
+                "heap": 440,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "createTrail",
+                "heap": 319,
+                "Texture": 169,
+                "Framebuffer": 121,
+                "Buffer": 1143,
+                "Program": 135
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 445,
+                "Texture": 169,
+                "Framebuffer": 121,
+                "Buffer": 1143,
+                "Program": 135
+              },
+              {
+                "event": "afterRelease",
+                "heap": 446,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "ready": 3455,
+            "status": {
+              "region": "coast",
+              "place": "headland",
+              "title": "바람곶 벼룻길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 17,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 668,
+              "Program": 111
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 184,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 184,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 427,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 427,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 86
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 320,
+                "Texture": 167,
+                "Framebuffer": 121,
+                "Buffer": 1043,
+                "Program": 124
+              },
+              {
+                "event": "afterRelease",
+                "heap": 290,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "createTrail",
+                "heap": 290,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              }
+            ]
+          },
+          {
+            "ready": 2350,
+            "status": {
+              "region": "coast",
+              "place": "headland",
+              "title": "바람곶 벼룻길"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 17,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 141,
+              "Framebuffer": 121,
+              "Buffer": 668,
+              "Program": 111
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 424,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 424,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 271,
+                "Texture": 169,
+                "Framebuffer": 121,
+                "Buffer": 1143,
+                "Program": 137
+              },
+              {
+                "event": "afterRelease",
+                "heap": 271,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "createTrail",
+                "heap": 271,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scene": "meadow/mist",
+        "title": "비안개숲",
+        "expectedRegion": "meadow",
+        "expectedPlace": "mist",
+        "entryCall": "enterMist(true)",
+        "firstVisit": "앞선 산책길을 종료하고 이슬골에서 숲을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 2149,
+            "status": {
+              "region": "meadow",
+              "place": "mist",
+              "title": "비안개숲"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 176,
+              "Framebuffer": 122,
+              "Buffer": 1213,
+              "Program": 148
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 412,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "afterRelease",
+                "heap": 412,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 84
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 311,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 84
+              },
+              {
+                "event": "afterRelease",
+                "heap": 311,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 84
+              }
+            ]
+          },
+          {
+            "ready": 265,
+            "status": {
+              "region": "meadow",
+              "place": "mist",
+              "title": "비안개숲"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 176,
+              "Framebuffer": 122,
+              "Buffer": 1213,
+              "Program": 148
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 3543,
+            "status": {
+              "region": "meadow",
+              "place": "mist",
+              "title": "비안개숲"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 176,
+              "Framebuffer": 122,
+              "Buffer": 1193,
+              "Program": 150
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 363,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 363,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 86
+              },
+              {
+                "event": "beforeRelease",
+                "heap": 304,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 86
+              },
+              {
+                "event": "afterRelease",
+                "heap": 304,
+                "Texture": 138,
+                "Framebuffer": 121,
+                "Buffer": 294,
+                "Program": 86
+              }
+            ]
+          },
+          {
+            "ready": 344,
+            "status": {
+              "region": "meadow",
+              "place": "mist",
+              "title": "비안개숲"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 176,
+              "Framebuffer": 122,
+              "Buffer": 1198,
+              "Program": 152
+            },
+            "transitions": []
+          }
+        ]
+      },
+      {
+        "scene": "coast/island",
+        "title": "검은모래섬",
+        "expectedRegion": "coast",
+        "expectedPlace": "island",
+        "entryCall": "sailToIsland(true)",
+        "firstVisit": "숲을 나와 바닷바람 채소원으로 이동하고 섬을 열었다.",
+        "firstWasAlreadyThere": false,
+        "secondVisit": "leaveRoom()으로 해당 장면을 폐기한 뒤 같은 지역에서 같은 장면을 다시 생성했다.",
+        "secondWasExitAndReentry": true,
+        "before": [
+          {
+            "ready": 1733,
+            "status": {
+              "region": "coast",
+              "place": "island",
+              "title": "검은모래섬"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 180,
+              "Framebuffer": 122,
+              "Buffer": 1306,
+              "Program": 164
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 361,
+                "Texture": 171,
+                "Framebuffer": 121,
+                "Buffer": 1078,
+                "Program": 124
+              },
+              {
+                "event": "afterRelease",
+                "heap": 362,
+                "Texture": 140,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 87
+              }
+            ]
+          },
+          {
+            "ready": 347,
+            "status": {
+              "region": "coast",
+              "place": "island",
+              "title": "검은모래섬"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 180,
+              "Framebuffer": 122,
+              "Buffer": 1306,
+              "Program": 164
+            },
+            "transitions": []
+          }
+        ],
+        "after": [
+          {
+            "ready": 2196,
+            "status": {
+              "region": "coast",
+              "place": "island",
+              "title": "검은모래섬"
+            },
+            "frames": {
+              "n": 75,
+              "p95": 18,
+              "max": 18,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 180,
+              "Framebuffer": 122,
+              "Buffer": 1299,
+              "Program": 166
+            },
+            "transitions": [
+              {
+                "event": "beforeRelease",
+                "heap": 339,
+                "Texture": 171,
+                "Framebuffer": 121,
+                "Buffer": 1063,
+                "Program": 128
+              },
+              {
+                "event": "afterRelease",
+                "heap": 340,
+                "Texture": 140,
+                "Framebuffer": 121,
+                "Buffer": 306,
+                "Program": 89
+              }
+            ]
+          },
+          {
+            "ready": 541,
+            "status": {
+              "region": "coast",
+              "place": "island",
+              "title": "검은모래섬"
+            },
+            "frames": {
+              "n": 74,
+              "p95": 17,
+              "max": 32,
+              "over100": 0
+            },
+            "gl": {
+              "Texture": 180,
+              "Framebuffer": 122,
+              "Buffer": 1299,
+              "Program": 166
+            },
+            "transitions": []
+          }
+        ]
+      }
+    ]
+  },
+  "ferryAndTrailFailure": {
+    "script": "ferry.cjs",
+    "fixture": "src/gardens/spring-harvest.json",
+    "method": "Chrome 1100×720. 본토 선착장과 섬 선창에서 실제 게임의 출항·귀항 함수를 불렀고 항해 상태를 기다렸다. 첫 왕복은 끝까지, 두 번째 왕복은 양방향 모두 Space로 건너뛰었다. 각 ms는 도착 뒤 350ms 대기도 포함한다.",
+    "failureCase": "변경본 해안에서 beginTrail의 제작 함수가 예외를 내도록 했다. 거짓 반환, 산책길 종료 상태, 원래 지역, 좌표·카메라 방위의 차이를 확인하고 W 320ms 후 위치를 별도 기록했다. 여기서 주입한 오류는 산책길 생성 실패다.",
+    "results": {
+      "before": {
+        "tag": "before",
+        "out1": {
+          "ms": 4669,
+          "ok": true,
+          "site": "island",
+          "gl": {
+            "calls": 62,
+            "triangles": 270646,
+            "geometries": 186
+          }
+        },
+        "home1": {
+          "ms": 4321,
+          "ok": true,
+          "site": "coast",
+          "gl": {
+            "calls": 184,
+            "triangles": 982121,
+            "geometries": 158
+          }
+        },
+        "out2": {
+          "ms": 686,
+          "ok": true,
+          "site": "island",
+          "gl": {
+            "calls": 63,
+            "triangles": 271726,
+            "geometries": 190
+          }
+        },
+        "home2": {
+          "ms": 472,
+          "ok": true,
+          "site": "coast",
+          "gl": {
+            "calls": 180,
+            "triangles": 970068,
+            "geometries": 159
+          }
+        },
+        "errors": []
+      },
+      "after": {
+        "tag": "after",
+        "out1": {
+          "ms": 4723,
+          "ok": true,
+          "site": "island",
+          "gl": {
+            "calls": 62,
+            "triangles": 270646,
+            "geometries": 186
+          }
+        },
+        "home1": {
+          "ms": 4307,
+          "ok": true,
+          "site": "coast",
+          "gl": {
+            "calls": 188,
+            "triangles": 1004194,
+            "geometries": 158
+          }
+        },
+        "out2": {
+          "ms": 658,
+          "ok": true,
+          "site": "island",
+          "gl": {
+            "calls": 62,
+            "triangles": 270646,
+            "geometries": 190
+          }
+        },
+        "home2": {
+          "ms": 516,
+          "ok": true,
+          "site": "coast",
+          "gl": {
+            "calls": 185,
+            "triangles": 983167,
+            "geometries": 158
+          }
+        },
+        "failure": {
+          "called": 1,
+          "accepted": false,
+          "region": "coast",
+          "trail": false,
+          "positionDrift": 0,
+          "yawDrift": 0
+        },
+        "input": {
+          "x": 6.25,
+          "z": -14.55,
+          "angle": -1.6192799999999956,
+          "yaw": 0.4,
+          "pitch": 0.35,
+          "distance": 8
+        },
+        "errors": []
+      }
+    }
+  },
+  "cultivation": {
+    "scripts": [
+      "matrix.cjs",
+      "cultivation.cjs",
+      "cultivation-follow.cjs",
+      "qa-build.mjs"
+    ],
+    "method": [
+      "13종은 식물 종이 아니라 재배 위치의 유형이다. 각 유형은 개별 저장에서 시작해 게임의 확대 렌즈를 열었다. 변경본은 화면에서 대상을 찾고 실제 마우스 클릭의 신뢰된 pointerup과 맞은 부위를 기록했다. 논은 구획 아래 개별 포기를 맞혔다.",
+      "토양 수분 측정, 급수 및 절단은 실제 게임 처리 함수를 직접 호출했다. 다시 연 렌즈에서 동일한 포기와 절단 비율을 확인했다. 후속 과수는 별도 세션의 절단과 재방문을 대조했다.",
+      "일반 밭은 화면의 수확·심기·물주기 후 대상 칸 상태까지 검증했다. 나머지는 작업대 명령과 표시된 결과 안내를 기록했다. 각 유형의 전체 메뉴·품종 검사는 이 범위 밖이다."
+    ],
+    "timingLimit": "원본/변경본 기능 측정 스크립트와 실행 시점이 다르고 유형별 각 1회다. 열기 시간과 보행·렌즈 프레임은 해당 세션 관측값이다.",
+    "baselineReadings": {
+      "depthCm": 5,
+      "okCount": 9,
+      "failedSites": [
+        "rice",
+        "runner",
+        "tray",
+        "border"
+      ]
+    },
+    "afterReadings": {
+      "depth": "대상 수분층의 중앙값(cm)",
+      "okCount": 13
+    },
+    "readingComparison": "원본은 5cm 고정, 변경본은 대상에 맞는 깊이를 사용했다. 판독 성공 개수 차이는 입력 조건이 다르다.",
+    "lensOpenMedianMs": {
+      "before": 734,
+      "after": 2571
+    },
+    "sites": [
+      {
+        "site": "bed",
+        "label": "밭",
+        "key": "bed/meadow/0/0",
+        "before": {
+          "lensOpenMs": 1066,
+          "walkingFrames": {
+            "n": 75,
+            "p95": 18,
+            "max": 33,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "bed/meadow/0/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 2571,
+          "walkingFrames": {
+            "n": 24,
+            "p95": 350,
+            "max": 451,
+            "over100": 3
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "bed/meadow/0/0",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "bed/meadow/0/0",
+            "model": true,
+            "read": true,
+            "depth": 8.5,
+            "value": 0,
+            "selectedHit": "bed/meadow/0/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 3054509613,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "bed/meadow/0/0",
+            "seed": 3054509613,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "canvasClicks": [
+              {
+                "tool": "harvest",
+                "x": 563.6526802213535,
+                "y": 497.7377529329538,
+                "before": {
+                  "cropId": "tomato",
+                  "varietyId": "standard",
+                  "growth": 1,
+                  "moisture": 0,
+                  "trained": true,
+                  "lastCropId": "lettuce"
+                },
+                "after": {
+                  "cropId": null,
+                  "varietyId": "standard",
+                  "growth": 0,
+                  "moisture": 0,
+                  "lastCropId": "tomato"
+                }
+              },
+              {
+                "tool": "plant",
+                "x": 564.6012553767098,
+                "y": 513.0674331697445,
+                "before": {
+                  "cropId": null,
+                  "varietyId": "standard",
+                  "growth": 0,
+                  "moisture": 0,
+                  "lastCropId": "tomato"
+                },
+                "after": {
+                  "cropId": "tomato",
+                  "varietyId": "standard",
+                  "growth": 0,
+                  "moisture": 0,
+                  "lastCropId": "tomato"
+                }
+              },
+              {
+                "tool": "water",
+                "x": 564.6012553767098,
+                "y": 513.0674331697445,
+                "before": {
+                  "cropId": "tomato",
+                  "varietyId": "standard",
+                  "growth": 0,
+                  "moisture": 0,
+                  "lastCropId": "tomato"
+                },
+                "after": {
+                  "cropId": "tomato",
+                  "varietyId": "standard",
+                  "growth": 0,
+                  "moisture": 1,
+                  "lastCropId": "tomato"
+                }
+              }
+            ]
+          },
+          "followup": "최초 수확 이후 상태 대기가 만료되어 새 세션에서 밭의 실제 클릭 3개와 상태 변화를 다시 확인했다."
+        }
+      },
+      {
+        "site": "tree",
+        "label": "과수",
+        "key": "tree/meadow/0",
+        "before": {
+          "lensOpenMs": 626,
+          "walkingFrames": {
+            "n": 76,
+            "p95": 18,
+            "max": 18,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "tree/meadow/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 9409,
+          "walkingFrames": {
+            "n": 10,
+            "p95": 500,
+            "max": 500,
+            "over100": 4
+          },
+          "lensFrames": {
+            "n": 38,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "tree/meadow/0",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "tree/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 14.5,
+            "value": 0,
+            "selectedHit": "tree/meadow/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1부위 과수원 1번 · 접가지에도 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 5473784,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "tree/meadow/0",
+            "seed": 1224650983,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "orchard-harvest",
+            "label": "열매 3개 수확해 판매 · 9동전",
+            "notice": "반달자두 3개 수확 · 동전 +9"
+          },
+          "followup": "최초 닫기 버튼 대기가 만료되어 별도 세션에서 절단·다시 열기·과수 수확을 확인했다."
+        }
+      },
+      {
+        "site": "graft",
+        "label": "접가지",
+        "key": "graft/meadow/0",
+        "before": {
+          "lensOpenMs": 546,
+          "walkingFrames": {
+            "n": 76,
+            "p95": 18,
+            "max": 18,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 33,
+            "p95": 49,
+            "max": 168,
+            "over100": 1
+          },
+          "care": {
+            "key": "graft/meadow/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 14318,
+          "walkingFrames": {
+            "n": 7,
+            "p95": 1018,
+            "max": 1018,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 31,
+            "p95": 83,
+            "max": 133,
+            "over100": 1
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "graft/meadow/0",
+            "part": "stem"
+          },
+          "care": {
+            "key": "graft/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 14.5,
+            "value": 0,
+            "selectedHit": "graft/meadow/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1부위 과수원 1번 · 원줄기에도 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2036617664,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "graft/meadow/0",
+            "seed": 2036617664,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "graft-harvest",
+            "label": "아침자두 1개 접가지에서 따기",
+            "notice": "아침자두 접가지에서 열매 1개를 땄어요. 동전 +3"
+          },
+          "followup": "최초 수확 버튼 클릭 대기가 만료되어 후속 세션에서 작업대 명령과 수확 안내를 확인했다."
+        }
+      },
+      {
+        "site": "rice",
+        "label": "논",
+        "key": "rice/meadow/0",
+        "before": {
+          "lensOpenMs": 1552,
+          "walkingFrames": {
+            "n": 75,
+            "p95": 18,
+            "max": 33,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "rice/meadow/0",
+            "model": true,
+            "read": false,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 4057,
+          "walkingFrames": {
+            "n": 13,
+            "p95": 1567,
+            "max": 1567,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 36,
+            "p95": 34,
+            "max": 66,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "rice/meadow/0/7",
+            "part": "stem"
+          },
+          "care": {
+            "key": "rice/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 1,
+            "value": 0,
+            "selectedHit": null,
+            "water": true,
+            "waterNote": "논물 대기 · 1구획(벼 28포기) 같은 논의 다른 벼 28포기에도 논 수위가 함께 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2082425693,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "rice/meadow/0",
+            "seed": 2082425693,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "rice-harvest",
+            "label": "여울벼 베어 팔기 · 8동전",
+            "notice": "여울벼 수확 · 동전 +8 · 씨나락 +2 · 논둑에 볏짚 한 단을 놓았어요. · 수첩의 돌봄 기록에 수확 결과를 남겼어요."
+          }
+        }
+      },
+      {
+        "site": "pot",
+        "label": "토분",
+        "key": "pot/meadow/0",
+        "before": {
+          "lensOpenMs": 491,
+          "walkingFrames": {
+            "n": 69,
+            "p95": 17,
+            "max": 83,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 36,
+            "p95": 50,
+            "max": 50,
+            "over100": 0
+          },
+          "care": {
+            "key": "pot/meadow/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 3341,
+          "walkingFrames": {
+            "n": 27,
+            "p95": 118,
+            "max": 683,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 14,
+            "p95": 417,
+            "max": 417,
+            "over100": 3
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "pot/meadow/0",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "pot/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 6.5,
+            "value": 26.9024,
+            "selectedHit": "pot/meadow/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2212316524,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "pot/meadow/0",
+            "seed": 2212316524,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "pot-water",
+            "label": "물 주기",
+            "notice": "흙에 물을 듬뿍 주었어요."
+          }
+        }
+      },
+      {
+        "site": "runner",
+        "label": "기는줄기 번식 화분",
+        "key": "runner/meadow/3/0",
+        "before": {
+          "lensOpenMs": 740,
+          "walkingFrames": {
+            "n": 76,
+            "p95": 17,
+            "max": 17,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 33,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "runner/meadow/3/0",
+            "model": true,
+            "read": false,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 2654,
+          "walkingFrames": {
+            "n": 41,
+            "p95": 116,
+            "max": 233,
+            "over100": 3
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 66,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "runner/meadow/3/0",
+            "part": "soil"
+          },
+          "care": {
+            "key": "runner/meadow/3/0",
+            "model": true,
+            "read": true,
+            "depth": 2.5,
+            "value": 0,
+            "selectedHit": "runner/meadow/3/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 384862464,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "runner/meadow/3/0",
+            "seed": 384862464,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "runner-water",
+            "label": "번식 화분에 물 주기",
+            "notice": "작은 번식 화분에 물을 주었어요."
+          }
+        }
+      },
+      {
+        "site": "mist",
+        "label": "비안개숲 두둑",
+        "key": "mist/mist/0",
+        "before": {
+          "lensOpenMs": 290,
+          "walkingFrames": {
+            "n": 75,
+            "p95": 17,
+            "max": 17,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "mist/mist/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 1044,
+          "walkingFrames": {
+            "n": 70,
+            "p95": 18,
+            "max": 67,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "mist/mist/0",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "mist/mist/0",
+            "model": true,
+            "read": true,
+            "depth": 9,
+            "value": 98.22139241852824,
+            "selectedHit": "mist/mist/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2315475332,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "mist/mist/0",
+            "seed": 2315475332,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "mist-shade",
+            "label": "갈대발 걷기",
+            "notice": "갈대발을 걷었어요. 두둑 사이로 비와 바람이 들어와요."
+          },
+          "followup": "최초 작업 후보에 갈대발 명령이 없어 후속 세션에서 갈대발 걷기 명령과 안내를 확인했다."
+        }
+      },
+      {
+        "site": "island",
+        "label": "검은모래섬 재배지",
+        "key": "island/island/0",
+        "before": {
+          "lensOpenMs": 448,
+          "walkingFrames": {
+            "n": 76,
+            "p95": 17,
+            "max": 18,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "island/island/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "줄기 마디 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 1420,
+          "walkingFrames": {
+            "n": 72,
+            "p95": 18,
+            "max": 51,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 377,
+            "y": 399,
+            "key": "island/island/0",
+            "part": "stem"
+          },
+          "care": {
+            "key": "island/island/0",
+            "model": true,
+            "read": true,
+            "depth": 9.5,
+            "value": 0,
+            "selectedHit": "island/island/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 안개물 1바가지 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 21590789,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "줄기 마디 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "island/island/0",
+            "seed": 21590789,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "island-harvest",
+            "label": "열매 2개 따서 팔기 · 6동전",
+            "notice": "새벽백년초 2개를 땄어요. · 동전 +6 · 수첩의 돌봄 기록에 수확 결과를 남겼어요."
+          }
+        }
+      },
+      {
+        "site": "tray",
+        "label": "창가 육묘상자",
+        "key": "tray/meadow/0",
+        "before": {
+          "lensOpenMs": 1474,
+          "walkingFrames": {
+            "n": 56,
+            "p95": 34,
+            "max": 233,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 25,
+            "p95": 50,
+            "max": 416,
+            "over100": 1
+          },
+          "care": {
+            "key": "tray/meadow/0",
+            "model": true,
+            "read": false,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 1174,
+          "walkingFrames": {
+            "n": 8,
+            "p95": 717,
+            "max": 717,
+            "over100": 4
+          },
+          "lensFrames": {
+            "n": 31,
+            "p95": 100,
+            "max": 133,
+            "over100": 1
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 494,
+            "y": 399,
+            "key": "tray/meadow/0",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "tray/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 2,
+            "value": 41.99999999999999,
+            "selectedHit": "tray/meadow/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 창가 육묘상자 2번 칸, 창가 육묘상자 3번 칸에도 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 1963130859,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "tray/meadow/0",
+            "seed": 1963130859,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "tray-lift",
+            "label": "화분에 담기",
+            "notice": "비취완두 모종을 운반 화분에 담았어요."
+          }
+        }
+      },
+      {
+        "site": "case",
+        "label": "여행 식물 유리상자",
+        "key": "case/meadow",
+        "before": {
+          "lensOpenMs": 501,
+          "walkingFrames": {
+            "n": 72,
+            "p95": 18,
+            "max": 83,
+            "over100": 0
+          },
+          "lensFrames": {
+            "n": 37,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "care": {
+            "key": "case/meadow",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 1324,
+          "walkingFrames": {
+            "n": 75,
+            "p95": 18,
+            "max": 116,
+            "over100": 1
+          },
+          "lensFrames": {
+            "n": 36,
+            "p95": 34,
+            "max": 34,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 552,
+            "y": 399,
+            "key": "case/meadow",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "case/meadow",
+            "model": true,
+            "read": true,
+            "depth": 4,
+            "value": 0,
+            "selectedHit": "case/meadow",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2366407756,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "case/meadow",
+            "seed": 2366407756,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "case-water",
+            "label": "물 주기",
+            "notice": "상자 안의 흙에 물을 나누어 주었어요."
+          }
+        }
+      },
+      {
+        "site": "hall",
+        "label": "식물원 전시 재배지",
+        "key": "hall/highland/meadow/0",
+        "before": {
+          "lensOpenMs": 734,
+          "walkingFrames": {
+            "n": 49,
+            "p95": 83,
+            "max": 284,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 27,
+            "p95": 100,
+            "max": 333,
+            "over100": 1
+          },
+          "care": {
+            "key": "hall/highland/meadow/0",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 2223,
+          "walkingFrames": {
+            "n": 14,
+            "p95": 800,
+            "max": 800,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 27,
+            "p95": 133,
+            "max": 283,
+            "over100": 2
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 494,
+            "y": 399,
+            "key": "hall/highland/meadow/0",
+            "part": "soil"
+          },
+          "care": {
+            "key": "hall/highland/meadow/0",
+            "model": true,
+            "read": true,
+            "depth": 10.5,
+            "value": 9.498880000000018,
+            "selectedHit": "hall/highland/meadow/0",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 샘가 화단 · 2번 자리에도 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 996797134,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "hall/highland/meadow/0",
+            "seed": 996797134,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "hall-record",
+            "label": "이 화단의 도감에 남기기",
+            "notice": "노을당근의 출신과 걸어온 길을 식물원 도감에 남겼어요."
+          }
+        }
+      },
+      {
+        "site": "border",
+        "label": "화단",
+        "key": "border/meadow/0/3",
+        "before": {
+          "lensOpenMs": 2995,
+          "walkingFrames": {
+            "n": 1,
+            "p95": 3618,
+            "max": 3618,
+            "over100": 1
+          },
+          "lensFrames": {
+            "n": 22,
+            "p95": 82,
+            "max": 151,
+            "over100": 1
+          },
+          "care": {
+            "key": "border/meadow/0/3",
+            "model": true,
+            "read": false,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 6288,
+          "walkingFrames": {
+            "n": 1,
+            "p95": 7801,
+            "max": 7801,
+            "over100": 1
+          },
+          "lensFrames": {
+            "n": 24,
+            "p95": 51,
+            "max": 51,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "border/meadow/0/3",
+            "part": "leaf"
+          },
+          "care": {
+            "key": "border/meadow/0/3",
+            "model": true,
+            "read": true,
+            "depth": 2,
+            "value": 63.62000000000003,
+            "selectedHit": "border/meadow/0/3",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 같은 꽃화단의 다른 6포기에도 공동 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 3505987653,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "border/meadow/0/3",
+            "seed": 3505987653,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "flower-lift",
+            "label": "모종 회수",
+            "notice": "화단에서 구절초 모종 한 포기를 회수했어요."
+          }
+        }
+      },
+      {
+        "site": "cover",
+        "label": "풋거름밭",
+        "key": "cover/meadow/0/26",
+        "before": {
+          "lensOpenMs": 2733,
+          "walkingFrames": {
+            "n": 19,
+            "p95": 434,
+            "max": 434,
+            "over100": 2
+          },
+          "lensFrames": {
+            "n": 25,
+            "p95": 50,
+            "max": 51,
+            "over100": 0
+          },
+          "care": {
+            "key": "cover/meadow/0/26",
+            "model": true,
+            "read": true,
+            "water": [
+              [
+                "water",
+                true
+              ]
+            ],
+            "cut": true,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "returned": true,
+          "pageErrors": []
+        },
+        "after": {
+          "lensOpenMs": 2348,
+          "walkingFrames": {
+            "n": 1,
+            "p95": 2885,
+            "max": 2885,
+            "over100": 1
+          },
+          "lensFrames": {
+            "n": 25,
+            "p95": 51,
+            "max": 51,
+            "over100": 0
+          },
+          "pointer": {
+            "trusted": true,
+            "x": 435,
+            "y": 399,
+            "key": "cover/meadow/0/26",
+            "part": "soil"
+          },
+          "care": {
+            "key": "cover/meadow/0/26",
+            "model": true,
+            "read": true,
+            "depth": 8.5,
+            "value": 67.85999999999999,
+            "selectedHit": "cover/meadow/0/26",
+            "water": true,
+            "waterNote": "뿌리에 물 주기 · 1포기 같은 풋거름 밭의 다른 26포기에도 공동 수분이 바뀝니다. · 숙련 +1",
+            "beforeRevision": 0,
+            "afterRevision": 1,
+            "seed": 2649136221,
+            "organ": "l1",
+            "cut": true,
+            "retained": 0.68,
+            "cutNote": "잎 1번을 길이의 68%를 남기고 잘랐어요."
+          },
+          "reopen": {
+            "key": "cover/meadow/0/26",
+            "seed": 2649136221,
+            "retained": 0.68
+          },
+          "reopenedSameSeed": true,
+          "pageErrors": [],
+          "action": {
+            "command": "cover-turn",
+            "label": "갈아넣기 · 퇴비 2회",
+            "notice": "토끼풀 줄기를 베어 흙에 섞었어요. 이 밭은 앞으로 2번 수확할 때까지 작물이 25% 빨리 자랍니다."
+          }
+        }
+      }
+    ]
+  },
+  "fixedOrganShapes": {
+    "script": "compare-organs.mjs",
+    "method": "밭 작물의 동일한 종자값 72481, 생장 0.82, 수분 0.73으로 원본·변경본 월드 메시를 생성했다. 정점 위치와 법선, UV, 인덱스, 기타 속성, 선별한 재질 속성과 장면 계층별 자세의 SHA-256 및 도형 수를 대조했다. 세 번째 사례는 당근 l3를 64% 남기고 자른 상태다.",
+    "scope": "세 사례의 수치·자료 배열 비교다. 장면 전체 픽셀, 광원, 모든 성장단계와 모든 품종의 동일성까지 검사하지 않았다.",
+    "results": [
+      {
+        "before": {
+          "crop": "carrot",
+          "seed": 72481,
+          "count": {
+            "mesh": 30,
+            "vertices": 80381,
+            "triangles": 135360,
+            "geometries": 30,
+            "materials": 30
+          },
+          "hashes": {
+            "position": "4466d630a2f0af416f7120b573e1b122e0c74754dc0733537c24dce154997c05",
+            "normal": "95aa1cc0febf59fe69282ba538f36f6f9ca91491458c257ef6c4a5f24ce1ea60",
+            "uv": "86627a8d8799591dc20a2372d2cfeed970dded9618db76d98dcc486777c47ffb",
+            "index": "1b04e24aedab047fe05d3b329758cd8691c9aa0f3dd48d0efcf307cdf2dcdd08",
+            "otherAttributes": "9b3dae0e0d3d2fcdea3c306aa220f2716a76a016e6a5182f12e69075191276d8",
+            "materialProperties": "065ef52fc0ad752b27e86a44ceb29b9b103a63c8e30ecd0de991b17c341d1eb4",
+            "pose": "224963d8665323813127dcf68945b930cc9e4d79d41763060cc0a806dd3b4f29"
+          }
+        },
+        "after": {
+          "crop": "carrot",
+          "seed": 72481,
+          "count": {
+            "mesh": 30,
+            "vertices": 80381,
+            "triangles": 135360,
+            "geometries": 30,
+            "materials": 30
+          },
+          "hashes": {
+            "position": "4466d630a2f0af416f7120b573e1b122e0c74754dc0733537c24dce154997c05",
+            "normal": "95aa1cc0febf59fe69282ba538f36f6f9ca91491458c257ef6c4a5f24ce1ea60",
+            "uv": "86627a8d8799591dc20a2372d2cfeed970dded9618db76d98dcc486777c47ffb",
+            "index": "1b04e24aedab047fe05d3b329758cd8691c9aa0f3dd48d0efcf307cdf2dcdd08",
+            "otherAttributes": "9b3dae0e0d3d2fcdea3c306aa220f2716a76a016e6a5182f12e69075191276d8",
+            "materialProperties": "065ef52fc0ad752b27e86a44ceb29b9b103a63c8e30ecd0de991b17c341d1eb4",
+            "pose": "224963d8665323813127dcf68945b930cc9e4d79d41763060cc0a806dd3b4f29"
+          }
+        },
+        "equal": true
+      },
+      {
+        "before": {
+          "crop": "tomato",
+          "seed": 72481,
+          "count": {
+            "mesh": 60,
+            "vertices": 36448,
+            "triangles": 61012,
+            "geometries": 60,
+            "materials": 60
+          },
+          "hashes": {
+            "position": "5c310fa1b067f60cfe47cb1bec509e3ff438682e00271a2a10717ab914836b02",
+            "normal": "ba29f3eacd891714d325ea093855e0fa2717ee2f2a85a2fe172e91ba21d1416d",
+            "uv": "dbd7ccd5e2e94b1cbfdfaeeb7c533deed59673b301d77e988408c2e98c8a8c52",
+            "index": "57f72573b3ccbd491e80ee3a40eb0e2669d37a04a488050c52cbc0206c14da57",
+            "otherAttributes": "a2f86d9e0374fb71ded12c1c34a47a9b9899e07e24c14bef9d64c598f9efa38d",
+            "materialProperties": "fbba327b5df8fe985c6d9b5ff685982b3fab7ed37c6e82f2f39345b8779ce3f9",
+            "pose": "41bbda0b47fb202f4a6f2dc7b7c560dca7412a552ed617fede15a04b1f28f708"
+          }
+        },
+        "after": {
+          "crop": "tomato",
+          "seed": 72481,
+          "count": {
+            "mesh": 60,
+            "vertices": 36448,
+            "triangles": 61012,
+            "geometries": 60,
+            "materials": 60
+          },
+          "hashes": {
+            "position": "5c310fa1b067f60cfe47cb1bec509e3ff438682e00271a2a10717ab914836b02",
+            "normal": "ba29f3eacd891714d325ea093855e0fa2717ee2f2a85a2fe172e91ba21d1416d",
+            "uv": "dbd7ccd5e2e94b1cbfdfaeeb7c533deed59673b301d77e988408c2e98c8a8c52",
+            "index": "57f72573b3ccbd491e80ee3a40eb0e2669d37a04a488050c52cbc0206c14da57",
+            "otherAttributes": "a2f86d9e0374fb71ded12c1c34a47a9b9899e07e24c14bef9d64c598f9efa38d",
+            "materialProperties": "fbba327b5df8fe985c6d9b5ff685982b3fab7ed37c6e82f2f39345b8779ce3f9",
+            "pose": "41bbda0b47fb202f4a6f2dc7b7c560dca7412a552ed617fede15a04b1f28f708"
+          }
+        },
+        "equal": true
+      },
+      {
+        "before": {
+          "crop": "carrot",
+          "cutId": "l3",
+          "seed": 72481,
+          "count": {
+            "mesh": 32,
+            "vertices": 81212,
+            "triangles": 135094,
+            "geometries": 32,
+            "materials": 32
+          },
+          "hashes": {
+            "position": "52943b2f28026f4fb3833289b10313626660243afc1142df87c16266025baf19",
+            "normal": "6e8c777c39130918de98b5bfbc776034a709b5321f9ec9aaa4abab3db72d18a7",
+            "uv": "09f3711f19f4aa9587ef5110fd783eaf93102e76d889be74731c2fe1301bf41e",
+            "index": "b79d4a913007222ee1ea82a0b67d923cdaf711a20800423bf2843e69c9f9040a",
+            "otherAttributes": "6563323d0bcfdbb26c196f22596607c9be3f31bc30d18c0caf24596d469d32d3",
+            "materialProperties": "fb9eb2fdc6cc58d4ddd784e06490335be420993063b047725c56a42c59b73a13",
+            "pose": "ab228b1e17d5ec5f2e5e12c2bc98744c886bc3b42713f83b578810ab6b87a0ef"
+          }
+        },
+        "after": {
+          "crop": "carrot",
+          "cutId": "l3",
+          "seed": 72481,
+          "count": {
+            "mesh": 32,
+            "vertices": 81212,
+            "triangles": 135094,
+            "geometries": 32,
+            "materials": 32
+          },
+          "hashes": {
+            "position": "52943b2f28026f4fb3833289b10313626660243afc1142df87c16266025baf19",
+            "normal": "6e8c777c39130918de98b5bfbc776034a709b5321f9ec9aaa4abab3db72d18a7",
+            "uv": "09f3711f19f4aa9587ef5110fd783eaf93102e76d889be74731c2fe1301bf41e",
+            "index": "b79d4a913007222ee1ea82a0b67d923cdaf711a20800423bf2843e69c9f9040a",
+            "otherAttributes": "6563323d0bcfdbb26c196f22596607c9be3f31bc30d18c0caf24596d469d32d3",
+            "materialProperties": "fb9eb2fdc6cc58d4ddd784e06490335be420993063b047725c56a42c59b73a13",
+            "pose": "ab228b1e17d5ec5f2e5e12c2bc98744c886bc3b42713f83b578810ab6b87a0ef"
+          }
+        },
+        "equal": true
+      }
+    ]
+  },
+  "uiAndPersistence": {
+    "script": "peripheral.cjs",
+    "method": "각 환경에서 터치 입력을 모사했다. 포털·식물도감 4개·3D 표본·정원, 가상 표준 게임패드 수첩, 지도 2종, 환경음 켜기, 야생동물 관찰, 터치 도구 저장, 사진 3장과 앨범 이미지 해독·PNG 다운로드, 실제 포털 퇴장과 정원 재진입 후 사진 3장을 확인했다.",
+    "coverage": "원본은 Chrome 웹 1024×768 한 조합이다. 변경본은 Chrome·WebKit의 웹 1024×768, 로컬 파일 390×844 조합 네 가지다. 표준 패드는 입력 모사이며 소리는 AudioContext 상태를 확인했다. 외부 요청은 도구가 기록한 HTTP(S) 요청을 뜻한다.",
+    "results": {
+      "before": {
+        "chrome-web": {
+          "name": "chrome-web",
+          "viewport": [
+            1024,
+            768
+          ],
+          "delivery": "web",
+          "engine": "chrome",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [],
+          "checks": {
+            "pngBytes": 4225075,
+            "beforeLeaving": {
+              "starts": 0,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [
+                149.5,
+                79,
+                85.29999995231628
+              ],
+              "revision": 7,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 0,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 7,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        }
+      },
+      "after": {
+        "chrome-web": {
+          "name": "chrome-web",
+          "viewport": [
+            1024,
+            768
+          ],
+          "delivery": "web",
+          "engine": "chrome",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 12,
+              "sends": 12,
+              "replies": 12
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 12,
+              "sends": 12,
+              "replies": 12
+            }
+          ],
+          "checks": {
+            "pngBytes": 4188108,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 11,
+              "replies": 11,
+              "photoMs": [
+                197.79999995231628,
+                272.1999999284744,
+                672.0999999046326
+              ],
+              "revision": 11,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 1,
+              "replies": 1,
+              "photoMs": [],
+              "revision": 13,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "webkit-file": {
+          "name": "webkit-file",
+          "viewport": [
+            390,
+            844
+          ],
+          "delivery": "file",
+          "engine": "webkit",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            }
+          ],
+          "checks": {
+            "pngBytes": 4167326,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 6,
+              "replies": 6,
+              "photoMs": [
+                763,
+                229,
+                140
+              ],
+              "revision": 6,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 0,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 6,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "webkit-web": {
+          "name": "webkit-web",
+          "viewport": [
+            1024,
+            768
+          ],
+          "delivery": "web",
+          "engine": "webkit",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            }
+          ],
+          "checks": {
+            "pngBytes": 4371375,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 6,
+              "replies": 6,
+              "photoMs": [
+                379,
+                135,
+                126
+              ],
+              "revision": 6,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 1,
+              "replies": 1,
+              "photoMs": [],
+              "revision": 7,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "chrome-file": {
+          "name": "chrome-file",
+          "viewport": [
+            390,
+            844
+          ],
+          "delivery": "file",
+          "engine": "chrome",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            }
+          ],
+          "checks": {
+            "pngBytes": 4064548,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 6,
+              "replies": 6,
+              "photoMs": [
+                164.30000007152557,
+                230.90000009536743,
+                170.39999997615814
+              ],
+              "revision": 6,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 0,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 6,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        }
+      }
+    },
+    "finalBuildRecheck": {
+      "script": "release-peripheral.cjs",
+      "results": {
+        "chrome-web": {
+          "name": "chrome-web",
+          "viewport": [
+            1024,
+            768
+          ],
+          "delivery": "web",
+          "engine": "chrome",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            }
+          ],
+          "checks": {
+            "pngBytes": 4171546,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 5,
+              "replies": 5,
+              "photoMs": [
+                93.10000002384186,
+                72.20000004768372,
+                79.10000002384186
+              ],
+              "revision": 5,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 6,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "webkit-file": {
+          "name": "webkit-file",
+          "viewport": [
+            390,
+            844
+          ],
+          "delivery": "file",
+          "engine": "webkit",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 5,
+              "sends": 5,
+              "replies": 5
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 5,
+              "sends": 5,
+              "replies": 5
+            }
+          ],
+          "checks": {
+            "pngBytes": 4042296,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 5,
+              "replies": 5,
+              "photoMs": [
+                150,
+                116,
+                105
+              ],
+              "revision": 5,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 5,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "webkit-web": {
+          "name": "webkit-web",
+          "viewport": [
+            1024,
+            768
+          ],
+          "delivery": "web",
+          "engine": "webkit",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 6,
+              "sends": 6,
+              "replies": 6
+            }
+          ],
+          "checks": {
+            "pngBytes": 4224640,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 5,
+              "replies": 5,
+              "photoMs": [
+                240,
+                131,
+                112
+              ],
+              "revision": 5,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 6,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        },
+        "chrome-file": {
+          "name": "chrome-file",
+          "viewport": [
+            390,
+            844
+          ],
+          "delivery": "file",
+          "engine": "chrome",
+          "done": [
+            "portal, four catalog entries, 3D specimen open/close, playable garden",
+            "emulated standard gamepad notebook, world map and regional map",
+            "audio toggled, wildlife lens open/close, touch tool committed",
+            "three photos, readable album photo, PNG download",
+            "real page exit, portal return, reopened garden and all album photographs"
+          ],
+          "errors": [],
+          "external": [],
+          "events": [
+            {
+              "type": "pagehide",
+              "hidden": false,
+              "revision": 5,
+              "sends": 5,
+              "replies": 5
+            },
+            {
+              "type": "visibilitychange",
+              "hidden": true,
+              "revision": 5,
+              "sends": 5,
+              "replies": 5
+            }
+          ],
+          "checks": {
+            "pngBytes": 4010505,
+            "beforeLeaving": {
+              "starts": 1,
+              "sends": 5,
+              "replies": 5,
+              "photoMs": [
+                141.79999995231628,
+                87.39999997615814,
+                86
+              ],
+              "revision": 5,
+              "album": 3,
+              "sounds": [
+                "running"
+              ]
+            },
+            "afterReturn": {
+              "starts": 1,
+              "sends": 0,
+              "replies": 0,
+              "photoMs": [],
+              "revision": 5,
+              "album": 3,
+              "sounds": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "saveTimings": {
+    "source": "save-worker-timings.json",
+    "unit": "ms",
+    "environment": "Node 계측. 브라우저 전체 프레임 시간과 구분한다.",
+    "node": "v26.8.1",
+    "snapshotBytes": 621735,
+    "warmups": 5,
+    "pairs": 30,
+    "summary": {
+      "before": {
+        "capture": {
+          "median": 35.25,
+          "p95": 77.28,
+          "max": 78.91
+        },
+        "commit": {
+          "median": 7.61,
+          "p95": 19.33,
+          "max": 35.35
+        },
+        "elapsed": {
+          "median": 43.29,
+          "p95": 89.69,
+          "max": 114.28
+        }
+      },
+      "after": {
+        "capture": {
+          "median": 4.25,
+          "p95": 11.81,
+          "max": 13.44
+        },
+        "commit": {
+          "median": 1.27,
+          "p95": 2.71,
+          "max": 3.6
+        },
+        "elapsed": {
+          "median": 42.24,
+          "p95": 75.21,
+          "max": 89.45
+        }
+      }
+    }
+  },
+  "photoTimings": {
+    "script": "photo-paired.cjs",
+    "unit": "ms",
+    "method": "Chrome 웹 1024×768, 가벼운 화질, 원본→변경→변경→원본 순서. 세션마다 앨범에 6회 추가해 각 첫 회를 제외한 전후 10회씩의 중앙을 비교했다. ms는 화면의 앨범 버튼을 누른 때부터 다시 사용할 수 있을 때까지다.",
+    "median": {
+      "before": {
+        "count": 10,
+        "ms": 68.15,
+        "drawImage": 1.05,
+        "jpeg": 6.45,
+        "write": 0.1,
+        "worker": 0
+      },
+      "after": {
+        "count": 10,
+        "ms": 64.15,
+        "drawImage": 0.85,
+        "jpeg": 5.6,
+        "write": 0.1,
+        "worker": 3.2
+      }
+    },
+    "finalBuildMedian": {
+      "before": {
+        "count": 10,
+        "ms": 75.1,
+        "drawImage": 0.95,
+        "jpeg": 5.9,
+        "write": 0.1,
+        "worker": 0
+      },
+      "after": {
+        "count": 10,
+        "ms": 72.25,
+        "drawImage": 0.8,
+        "jpeg": 5.3,
+        "write": 0.1,
+        "worker": 2.7
+      }
+    }
+  },
+  "saveRegressionTests": {
+    "testFile": "tests/save-game.test.js",
+    "log": "release-suite.log",
+    "suite": {
+      "tests": 838,
+      "pass": 838,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passedNames": [
+      "one current slot round-trips all components atomically and rotates the last valid revision",
+      "clearing a tracked cultivar or choosing a different project survives a fresh save slot",
+      "legacy saves gain explicit cultivars, care and field notes while retaining original data and raw backup",
+      "a truncated primary recovers the last valid backup without promoting the damaged file into the backup slot",
+      "newer and unknown schemas stay untouched despite compatible backups and attempted imports",
+      "portable file rejects structural corruption and limits UTF-8 bytes before editing storage",
+      "import preserves the live pre-import garden for undo even after additional autosaves",
+      "simultaneous tabs preserve the winner, let the stale tab export, and resume only after reloading",
+      "queued writes freeze payloads, maintain order, and cannot overwrite a just-imported garden",
+      "storage failures keep the previous current record and allow retry or offline export",
+      "background saves capture each request, commit in order and discard work from before an import",
+      "warming the writer starts it once without acquiring a lock or creating a save revision",
+      "a page exit or a failed worker finishes captured gardens without waiting for a worker reply",
+      "worker startup or dispatch failure falls back while a concurrent tab still wins the write lock",
+      "later saves preserve additional preferences and opaque extensions from the loaded file",
+      "pre-supply field notes migrate and a failed import retains the prior undo point",
+      "the old six-species file gains only empty discovery slots and preserves its existing garden",
+      "pre-greenhouse regions restore as open beds and malformed greenhouse indices cannot import",
+      "an existing garden opens the newly mapped orchard without losing visits",
+      "images stay immutable across autosaves, duplicate photos and note edits, while exported files hydrate every byte",
+      "one damaged image restores from its twin, and a missing new image in both copies recovers the earlier full garden",
+      "quota failure and racing writers leave both committed heads, the import undo point and their image bytes untouched",
+      "garbage collection retains current, backup and undo originals, tolerates interrupted staging, and protects future schemes",
+      "a truncated archived primary pins its existing assets while photos made and removed after recovery can still be collected",
+      "interrupted creation of an image twin never publishes a missing asset, and a retry can finish"
+    ],
+    "method": "기존 저장의 변환·복구, 원본/백업/가져오기 되돌리기, 다중 탭, 워커 실패·종료, 저장 공간 소진, 이미지 복구 등에 관해 최종 전체 테스트 로그에서 실제 통과 행을 대조했다."
+  },
+  "trailEndpointChecks": {
+    "summary": {
+      "before": {
+        "arrivalsAtBridge": 12,
+        "pageErrors": 0,
+        "medianMs": {
+          "enterMs": 922.5,
+          "exitMs": 2126.5,
+          "beginTrail": 539.5,
+          "switchRegion": 1166.0
+        }
+      },
+      "after": {
+        "arrivalsAtBridge": 12,
+        "pageErrors": 0,
+        "medianMs": {
+          "enterMs": 954.5,
+          "exitMs": 2130.5,
+          "beginTrail": 511.0,
+          "switchRegion": 1104.0
+        }
+      }
+    },
+    "timing": "enterMs는 출발 본토 준비 후 departOnFoot부터 두 프레임까지, exitMs는 E 입력부터 목적지 본토와 두 프레임까지 외부에서 측정한 시간이다. beginTrail과 switchRegion은 해당 함수의 동기 실행 시간이다.",
+    "script": "endpoint.cjs",
+    "method": "원본→변경→변경→원본 순서로 각 빌드의 왕복 방향 6개를 두 번씩 측정했다. 각 방향에서 목적지 직전 마지막 구간의 중간 위치를 복원했다. 실제 경로 추적을 시작한 뒤 도착 표지에서 E를 눌러 본토에 도착하고 원래 목적지 지역과 산책길 종료를 확인했다. 전체 경로의 완전 보행 시험은 아니다.",
+    "results": {
+      "before1": {
+        "rows": [
+          {
+            "from": "meadow",
+            "to": "coast",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": 3.715,
+              "z": -28,
+              "angle": 2.930772507083376,
+              "yaw": 6.072365160673169,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 2879,
+            "exitMs": 3065,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 585
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1202
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 253,
+                "triangles": 1265943,
+                "geometries": 217
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "meadow",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": -3.75,
+              "z": 27.6,
+              "angle": -0.376909270324821,
+              "yaw": 2.764683383264972,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 694,
+            "exitMs": 2481,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 422
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1272
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 202,
+                "triangles": 1065868,
+                "geometries": 197
+              }
+            }
+          },
+          {
+            "from": "meadow",
+            "to": "highland",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -1.1,
+              "z": -27.35,
+              "angle": -2.655560724249697,
+              "yaw": 0.4860319293400961,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 907,
+            "exitMs": 2939,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 555
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1484
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 219,
+                "triangles": 1095183,
+                "geometries": 197
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "meadow",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -4.5,
+              "z": 27.45,
+              "angle": 0.7509290623979402,
+              "yaw": 3.8925217159877334,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1016,
+            "exitMs": 1964,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 556
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1153
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 202,
+                "triangles": 1058432,
+                "geometries": 196
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "highland",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 5.05,
+              "z": -28.25,
+              "angle": 2.8794728123243205,
+              "yaw": 6.021065465914114,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 722,
+            "exitMs": 1888,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 442
+              },
+              {
+                "key": "switchRegion",
+                "ms": 960
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 218,
+                "triangles": 1085947,
+                "geometries": 194
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "coast",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 6.3,
+              "z": 27.700000000000003,
+              "angle": -0.18998828791871575,
+              "yaw": 2.9516043656710775,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1088,
+            "exitMs": 2127,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 643
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1043
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 250,
+                "triangles": 1264003,
+                "geometries": 215
+              }
+            }
+          }
+        ],
+        "errors": []
+      },
+      "after1": {
+        "rows": [
+          {
+            "from": "meadow",
+            "to": "coast",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": 3.715,
+              "z": -28,
+              "angle": 2.930772507083376,
+              "yaw": 6.072365160673169,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1251,
+            "exitMs": 3382,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 460
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1438
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 254,
+                "triangles": 1266879,
+                "geometries": 217
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "meadow",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": -3.75,
+              "z": 27.6,
+              "angle": -0.376909270324821,
+              "yaw": 2.764683383264972,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 820,
+            "exitMs": 1802,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 493
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1076
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 204,
+                "triangles": 1085090,
+                "geometries": 204
+              }
+            }
+          },
+          {
+            "from": "meadow",
+            "to": "highland",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -1.1,
+              "z": -27.35,
+              "angle": -2.655560724249697,
+              "yaw": 0.4860319293400961,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1027,
+            "exitMs": 1961,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 513
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1063
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 222,
+                "triangles": 1121083,
+                "geometries": 199
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "meadow",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -4.5,
+              "z": 27.45,
+              "angle": 0.7509290623979402,
+              "yaw": 3.8925217159877334,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1009,
+            "exitMs": 2219,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 509
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1069
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 201,
+                "triangles": 1057852,
+                "geometries": 196
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "highland",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 5.05,
+              "z": -28.25,
+              "angle": 2.8794728123243205,
+              "yaw": 6.021065465914114,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 781,
+            "exitMs": 2518,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 435
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1342
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 219,
+                "triangles": 1095183,
+                "geometries": 195
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "coast",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 6.3,
+              "z": 27.700000000000003,
+              "angle": -0.18998828791871575,
+              "yaw": 2.9516043656710775,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 691,
+            "exitMs": 2159,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 387
+              },
+              {
+                "key": "switchRegion",
+                "ms": 991
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 252,
+                "triangles": 1264349,
+                "geometries": 216
+              }
+            }
+          }
+        ],
+        "errors": []
+      },
+      "after2": {
+        "rows": [
+          {
+            "from": "meadow",
+            "to": "coast",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": 3.715,
+              "z": -28,
+              "angle": 2.930772507083376,
+              "yaw": 6.072365160673169,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1173,
+            "exitMs": 2406,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 469
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1137
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 254,
+                "triangles": 1266879,
+                "geometries": 217
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "meadow",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": -3.75,
+              "z": 27.6,
+              "angle": -0.376909270324821,
+              "yaw": 2.764683383264972,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1029,
+            "exitMs": 1991,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 619
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1132
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 204,
+                "triangles": 1085090,
+                "geometries": 203
+              }
+            }
+          },
+          {
+            "from": "meadow",
+            "to": "highland",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -1.1,
+              "z": -27.35,
+              "angle": -2.655560724249697,
+              "yaw": 0.4860319293400961,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 767,
+            "exitMs": 2102,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 517
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1154
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 221,
+                "triangles": 1097535,
+                "geometries": 198
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "meadow",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -4.5,
+              "z": 27.45,
+              "angle": 0.7509290623979402,
+              "yaw": 3.8925217159877334,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 900,
+            "exitMs": 2276,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 580
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1270
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 201,
+                "triangles": 1057852,
+                "geometries": 195
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "highland",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 5.05,
+              "z": -28.25,
+              "angle": 2.8794728123243205,
+              "yaw": 6.021065465914114,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 833,
+            "exitMs": 1739,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 539
+              },
+              {
+                "key": "switchRegion",
+                "ms": 880
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 219,
+                "triangles": 1095183,
+                "geometries": 195
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "coast",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 6.3,
+              "z": 27.700000000000003,
+              "angle": -0.18998828791871575,
+              "yaw": 2.9516043656710775,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 1117,
+            "exitMs": 1801,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 584
+              },
+              {
+                "key": "switchRegion",
+                "ms": 975
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 252,
+                "triangles": 1264349,
+                "geometries": 216
+              }
+            }
+          }
+        ],
+        "errors": []
+      },
+      "before2": {
+        "rows": [
+          {
+            "from": "meadow",
+            "to": "coast",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": 3.715,
+              "z": -28,
+              "angle": 2.930772507083376,
+              "yaw": 6.072365160673169,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 981,
+            "exitMs": 2547,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 497
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1141
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 254,
+                "triangles": 1266879,
+                "geometries": 217
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "meadow",
+            "path": "estuary",
+            "nearEndStart": {
+              "x": -3.75,
+              "z": 27.6,
+              "angle": -0.376909270324821,
+              "yaw": 2.764683383264972,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 652,
+            "exitMs": 2091,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 369
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1179
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 203,
+                "triangles": 1066046,
+                "geometries": 201
+              }
+            }
+          },
+          {
+            "from": "meadow",
+            "to": "highland",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -1.1,
+              "z": -27.35,
+              "angle": -2.655560724249697,
+              "yaw": 0.4860319293400961,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 987,
+            "exitMs": 2975,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 599
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1492
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 219,
+                "triangles": 1095183,
+                "geometries": 198
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "meadow",
+            "path": "pass",
+            "nearEndStart": {
+              "x": -4.5,
+              "z": 27.45,
+              "angle": 0.7509290623979402,
+              "yaw": 3.8925217159877334,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 791,
+            "exitMs": 2126,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 524
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1235
+              }
+            ],
+            "arrived": {
+              "region": "meadow",
+              "place": "bridge",
+              "gl": {
+                "calls": 202,
+                "triangles": 1058432,
+                "geometries": 196
+              }
+            }
+          },
+          {
+            "from": "coast",
+            "to": "highland",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 5.05,
+              "z": -28.25,
+              "angle": 2.8794728123243205,
+              "yaw": 6.021065465914114,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 858,
+            "exitMs": 1917,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 453
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1057
+              }
+            ],
+            "arrived": {
+              "region": "highland",
+              "place": "bridge",
+              "gl": {
+                "calls": 218,
+                "triangles": 1085947,
+                "geometries": 194
+              }
+            }
+          },
+          {
+            "from": "highland",
+            "to": "coast",
+            "path": "headland",
+            "nearEndStart": {
+              "x": 6.3,
+              "z": 27.700000000000003,
+              "angle": -0.18998828791871575,
+              "yaw": 2.9516043656710775,
+              "pitch": 0.35,
+              "distance": 8
+            },
+            "enterMs": 938,
+            "exitMs": 1977,
+            "transitions": [
+              {
+                "key": "beginTrail",
+                "ms": 561
+              },
+              {
+                "key": "switchRegion",
+                "ms": 1012
+              }
+            ],
+            "arrived": {
+              "region": "coast",
+              "place": "bridge",
+              "gl": {
+                "calls": 251,
+                "triangles": 1260423,
+                "geometries": 216
+              }
+            }
+          }
+        ],
+        "errors": []
+      }
+    }
+  },
+  "sourceSha256": {
+    "worlds-before.json": "ee2743264f9deaa1bf0230c2ba1867902f1ea741cf92b2f2a50c3640d2e89fc1",
+    "worlds-after.json": "61ab9702b141ca0ab65c8a4b3f2f5369c98a019beec987dc3cf8fa434c1fe984",
+    "ferry-before.json": "1f5961396e144110d95469ecd7609f0301c71d421de1f580fde0289475fdc521",
+    "ferry-after.json": "2a855f135955b8f1736879addcf89b93905fe626fa24ad331399784c681cbb6a",
+    "crops-before.json": "3d8e001b359fcf8a76fad4735ec5bc81780c3e949cca4e19c93d8f1f268aaf2f",
+    "cultivation-after.json": "e01084e40506adec96463a67da44ceb1f515c23013092d26e9b37109f5c7010e",
+    "crop-action-after.json": "e645581eb3db933b893badbb16da24ab410323a7615ec10a18ee235d023615f3",
+    "cultivation-summary.json": "b1027755409343be6f21b03dcae59e4bfae597f5e12c787ab157adfefb4b26ab",
+    "fixed-seed-organ-comparison.json": "a2de1c030369a5b06feba808007ef8b55349062b85f9642485c446abb12c66ca",
+    "peripheral-before.json": "bfb6ef1aff9de5b7ecf40bdb28c206ca269010a3a0fbcaf4f361915343365b60",
+    "peripheral-after.json": "a5f0899247d98c244781bcfcf3b7a303582827f5b12cfab6747432fbb1c52ac9",
+    "photo-paired.json": "8f3969b63da1778854574870efb2b979e418b6d30eaafcdf2f2744be69b7c631",
+    "save-worker-timings.json": "90cfd3785e348200bcad6c07ccb3ff1f00a001ac7f17ea8cfbb65d6d78a593df",
+    "release-suite.log": "0548cc40e249880b8dd342311d069fa725dbf5c380de885ecd367950bad806be",
+    "matrix.cjs": "4c4e874c07135a4d29377d7ecdc71a25a9783ecbb2e0b921f59881a77b550113",
+    "qa-build.mjs": "991607927262c6c63fa7b67872d33373e0f81cb7aa5844df692b7166f5052b1d",
+    "ferry.cjs": "2f621500911c92b22181fa48d6761cc36fea05630793abead6ec2bfe4a60db8b",
+    "cultivation.cjs": "d402e08dc71b977fb782a9b188c7248e4afa64459d06a388211348d7aee59e35",
+    "cultivation-follow.cjs": "315cfc5b0b42dad3ba4243b662cdbe2c9ca100d7d488d539bc7cc0b6774bd346",
+    "compare-organs.mjs": "d44accc456a4d9f0c63505ff33a64d3d0d6fc0a3bd3b39259bbaffb7c7325a93",
+    "photo-paired.cjs": "a8c5deb9b8a9859113762fc21d8e7ca9ff93939ff57bd17ef2a9f40a66dd2b38",
+    "peripheral.cjs": "dace0f9e0daf4114c67fdff41a42c9a0dd24a280a6b8f0bc6104698e4b1f281e",
+    "endpoint.cjs": "7b01e9cb463d8fa7adf9a5c404a202be616b7bdbf84741c019c6ff0796934e38",
+    "trail-endpoints.json": "68a274039d1bb867a362d20c7667f5233112c8312276f2a6d092eb86a153dfe7",
+    "release-peripheral.cjs": "7cf0a73829a90f1702665b460801eecfc75580f4ccae3ae277c1d4dfddffac07",
+    "release-peripheral-after.json": "ad0b89e2d10bdd0b781130c0c7218b3b4f611640c0263de29bc93ad0624aa8d8",
+    "photo-paired-warm.json": "2c6d2cbe7930fe422d6315d01e2741d0ae2b4a5d30859ffb41c87f5d4578774a"
+  }
+}

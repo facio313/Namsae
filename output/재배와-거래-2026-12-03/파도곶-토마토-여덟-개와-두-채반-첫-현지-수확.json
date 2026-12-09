@@ -1,0 +1,241 @@
+{
+  "started": "2026-12-03T17:00:10.439Z",
+  "crop": "홍등토마토",
+  "bed": 0,
+  "cell": 4,
+  "observations": [
+    {
+      "when": "2026-12-03T17:00:10.703Z",
+      "elapsed": 2952,
+      "growth": 0,
+      "moisture": 0,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:00:20.095Z",
+      "elapsed": 2960,
+      "growth": 0.11325283018867925,
+      "moisture": 0.5247840000000003,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:00:29.182Z",
+      "elapsed": 2968,
+      "growth": 0.2265056603773585,
+      "moisture": 0.46956800000000026,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:00:38.302Z",
+      "elapsed": 2976,
+      "growth": 0.33975849056603774,
+      "moisture": 0.4143520000000001,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:00:47.816Z",
+      "elapsed": 2984,
+      "growth": 0.453011320754717,
+      "moisture": 0.5524693333333335,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:00:56.988Z",
+      "elapsed": 2992,
+      "growth": 0.566264150943396,
+      "moisture": 0.4972533333333337,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:01:06.091Z",
+      "elapsed": 3000,
+      "growth": 0.6795169811320748,
+      "moisture": 0.44203733333333356,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:01:15.169Z",
+      "elapsed": 3008,
+      "growth": 0.7927698113207536,
+      "moisture": 0.3868213333333334,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:01:24.569Z",
+      "elapsed": 3024,
+      "growth": 1,
+      "moisture": 0.5247226666666669,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "when": "2026-12-03T17:01:24.814Z",
+      "elapsed": 3025,
+      "growth": 0,
+      "moisture": 0.5178206666666669,
+      "wallet": 16,
+      "basket": 1,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 10,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    }
+  ],
+  "waterActions": [
+    {
+      "elapsed": 2952,
+      "recommendedMl": 3480
+    },
+    {
+      "elapsed": 2976,
+      "recommendedMl": 994
+    },
+    {
+      "elapsed": 3008,
+      "recommendedMl": 1159
+    }
+  ],
+  "finished": true,
+  "harvest": {
+    "elapsed": 3025,
+    "wallet": 16,
+    "basket": 1,
+    "meadow": 4,
+    "coast": 6,
+    "level": 1,
+    "trays": [],
+    "tomatoSeeds": 10,
+    "carrotSeeds": 7,
+    "carrot": "carrot",
+    "tomato": null,
+    "olives": {
+      "green": 3,
+      "ripe": 3
+    }
+  },
+  "finishedAt": "2026-12-03T17:01:25.316Z"
+}

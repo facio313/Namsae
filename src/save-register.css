@@ -1,0 +1,31 @@
+#panel:is([data-page="garden-save"],[data-page="island-save"],[data-page="mist-save"]) {width:min(57rem,calc(100vw - 3rem))}
+.save-register-shell {container:save-sheet / inline-size;min-width:0}
+.save-register {display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;color:var(--ui-ink)}
+#panel-body :is(.save-register,.save-preview) h3 {font:700 clamp(1.4rem,3vw,1.85rem)/1.35 var(--ui-serif);letter-spacing:-.015em;margin:0}
+#panel-body :is(.save-register,.save-preview) p {margin:.48rem 0;font-size:.875rem;line-height:1.65;color:var(--ui-muted)}
+#panel-body :is(.save-register,.save-preview) .save-place {color:var(--ui-ink);font-size:1rem}
+.save-counts {display:flex;flex-wrap:wrap;gap:.9rem 2rem;margin:.9rem 0 .55rem;padding:.7rem 0;border-block:1px solid var(--ui-rule)}
+.save-counts>div {display:grid;gap:.15rem}
+.save-counts dt {font-size:.8125rem;color:var(--ui-muted)}
+.save-counts dd {margin:0;font:700 1.25rem/1.3 var(--ui-serif);font-variant-numeric:tabular-nums}
+.save-section {margin-top:1.15rem;padding-top:.85rem;border-top:1px solid var(--ui-rule)}
+#panel-body .save-section h4 {margin:0 0 .3rem;color:var(--ui-ink);font:700 1.02rem/1.4 var(--ui-sans)}
+#panel-body .save-section .actions,#panel-body .save-preview .actions {margin:.65rem 0 0}
+.save-section .file-label input {height:100%;font-size:1rem}
+.save-spring {display:grid;grid-template-columns:minmax(70px,.6fr) minmax(0,1fr);align-items:center;gap:1rem;padding-top:1.05rem;border-top:1px solid var(--ui-ink)}
+.save-spring img {display:block;width:100%;height:auto;max-height:12rem;object-fit:cover;aspect-ratio:4/5}
+.save-preview {max-width:46rem;margin:auto;color:var(--ui-ink)}
+.save-preview-title:focus-visible {outline:2px solid var(--ui-accent);outline-offset:3px}
+.save-photos {display:grid;grid-template-columns:1fr 1.45fr;grid-template-rows:1fr 1fr;gap:3px;height:clamp(9.5rem,32dvh,20rem);margin:.75rem 0}
+.save-photos img {width:100%;height:100%;min-height:0;object-fit:cover}
+.save-photos img:first-child {grid-row:1/-1}
+#panel-body .save-preview .save-note {margin:.8rem 0;padding:.6rem 0;border-block:1px solid var(--ui-rule);color:var(--ui-ink)}
+@container save-sheet (min-width:34rem) {
+  .save-register {grid-template-columns:minmax(0,1.1fr) minmax(0,.85fr);gap:clamp(1rem,3.5vw,2.5rem)}
+  .save-spring {display:block;align-self:start;padding:0 0 0 1.1rem;border-top:0;border-left:1px solid var(--ui-rule)}
+  .save-spring img {max-height:13rem;aspect-ratio:3/2;margin-bottom:.75rem}
+}
+@media (max-width:42rem) {#panel:is([data-page="garden-save"],[data-page="island-save"],[data-page="mist-save"]) {width:100%}}
+@media (max-width:23rem) {.save-spring {grid-template-columns:minmax(65px,.52fr) minmax(0,1fr);gap:.6rem}}
+
+.book-page[data-chapter="save"]>.book-page-title {display:none}

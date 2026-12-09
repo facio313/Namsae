@@ -1,0 +1,179 @@
+{
+  "initial": "지역별 종자·지갑 0, 가까운 1번 재배상자의 비어 있는 6번 칸만 사용, 일반 게임 시계 30초마다 돌봄. 지역 발견 씨앗은 실제 모델 지급분을 보존.",
+  "results": [
+    {
+      "region": "meadow",
+      "steps": [
+        {
+          "species": "carrot",
+          "variety": "standard",
+          "day": 1,
+          "seconds": 60,
+          "waters": 0,
+          "coins": 3
+        },
+        {
+          "species": "carrot",
+          "variety": "early",
+          "day": 1,
+          "seconds": 120,
+          "waters": 1,
+          "coins": 5
+        },
+        {
+          "species": "pea",
+          "variety": "standard",
+          "day": 2,
+          "seconds": 180,
+          "waters": 0,
+          "coins": 9
+        },
+        {
+          "species": "pea",
+          "variety": "early",
+          "day": 2,
+          "seconds": 240,
+          "waters": 1,
+          "coins": 12
+        },
+        {
+          "species": "lettuce",
+          "variety": "standard",
+          "day": 2,
+          "seconds": 300,
+          "waters": 0,
+          "coins": 17
+        },
+        {
+          "species": "lettuce",
+          "variety": "early",
+          "day": 2,
+          "seconds": 360,
+          "waters": 0,
+          "coins": 21
+        }
+      ],
+      "restores": 13,
+      "greenhouseBed": 0,
+      "samples": 6,
+      "balance": 21,
+      "returned": 6
+    },
+    {
+      "region": "coast",
+      "steps": [
+        {
+          "species": "tomato",
+          "variety": "standard",
+          "day": 1,
+          "seconds": 120,
+          "waters": 1,
+          "coins": 6
+        },
+        {
+          "species": "tomato",
+          "variety": "early",
+          "day": 2,
+          "seconds": 210,
+          "waters": 0,
+          "coins": 11
+        },
+        {
+          "species": "strawberry",
+          "variety": "standard",
+          "day": 2,
+          "seconds": 300,
+          "waters": 0,
+          "coins": 16
+        },
+        {
+          "species": "strawberry",
+          "variety": "early",
+          "day": 2,
+          "seconds": 360,
+          "waters": 0,
+          "coins": 20
+        },
+        {
+          "species": "eggplant",
+          "variety": "standard",
+          "day": 3,
+          "seconds": 450,
+          "waters": 0,
+          "coins": 28
+        },
+        {
+          "species": "eggplant",
+          "variety": "early",
+          "day": 3,
+          "seconds": 540,
+          "waters": 1,
+          "coins": 35
+        }
+      ],
+      "restores": 13,
+      "greenhouseBed": 0,
+      "samples": 6,
+      "balance": 35,
+      "returned": 6
+    },
+    {
+      "region": "highland",
+      "steps": [
+        {
+          "species": "pumpkin",
+          "variety": "standard",
+          "day": 1,
+          "seconds": 120,
+          "waters": 1,
+          "coins": 8
+        },
+        {
+          "species": "pumpkin",
+          "variety": "early",
+          "day": 2,
+          "seconds": 210,
+          "waters": 0,
+          "coins": 15
+        },
+        {
+          "species": "lavender",
+          "variety": "standard",
+          "day": 2,
+          "seconds": 300,
+          "waters": 0,
+          "coins": 20
+        },
+        {
+          "species": "lavender",
+          "variety": "early",
+          "day": 2,
+          "seconds": 390,
+          "waters": 1,
+          "coins": 24
+        },
+        {
+          "species": "corn",
+          "variety": "standard",
+          "day": 3,
+          "seconds": 510,
+          "waters": 0,
+          "coins": 33
+        },
+        {
+          "species": "corn",
+          "variety": "early",
+          "day": 3,
+          "seconds": 600,
+          "waters": 1,
+          "coins": 41
+        }
+      ],
+      "restores": 13,
+      "greenhouseBed": 0,
+      "samples": 6,
+      "balance": 41,
+      "returned": 6
+    }
+  ]
+}

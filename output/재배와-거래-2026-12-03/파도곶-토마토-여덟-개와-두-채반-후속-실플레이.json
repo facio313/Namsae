@@ -1,0 +1,217 @@
+{
+  "started": "2026-12-03T16:55:46.665Z",
+  "source": "토마토-세-개로-파도곶-첫-올리브-완숙과로-넓힌-파도곶-선반-정원.json",
+  "sourceSHA256": "73cb7962024083c46c7210e9d7396d620336f4d2cacbf602cb21a3395dc2e1bd",
+  "htmlSHA256": "8d6730b8d5eea6f6343c1ce6ff67fc8823e84c6e27efe22f5ae1d405a827e898",
+  "stages": [
+    {
+      "name": "파도곶 12칸 선반 재개",
+      "at": "2026-12-03T16:55:53.355Z",
+      "elapsed": 2700,
+      "wallet": 16,
+      "basket": 8,
+      "meadow": 4,
+      "coast": 0,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 4,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "토마토 8개를 한 번에 선반으로",
+      "at": "2026-12-03T16:55:53.902Z",
+      "elapsed": 2701,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 8,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 4,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "선반 6개와 채반 2개",
+      "at": "2026-12-03T16:55:54.103Z",
+      "elapsed": 2701,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [
+        {
+          "cropId": "tomato",
+          "varietyId": "standard",
+          "readyAt": 2941
+        },
+        {
+          "cropId": "tomato",
+          "varietyId": "standard",
+          "readyAt": 2941
+        }
+      ],
+      "tomatoSeeds": 4,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "진행 중 채반 정원 파일",
+      "at": "2026-12-03T16:55:54.545Z",
+      "elapsed": 2701,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [
+        {
+          "cropId": "tomato",
+          "varietyId": "standard",
+          "readyAt": 2941
+        },
+        {
+          "cropId": "tomato",
+          "varietyId": "standard",
+          "readyAt": 2941
+        }
+      ],
+      "tomatoSeeds": 4,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "첫 채반 씨 세 알",
+      "at": "2026-12-03T16:59:56.008Z",
+      "elapsed": 2942,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [
+        {
+          "cropId": "tomato",
+          "varietyId": "standard",
+          "readyAt": 2941
+        }
+      ],
+      "tomatoSeeds": 7,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "둘째 채반 씨 세 알",
+      "at": "2026-12-03T16:59:56.054Z",
+      "elapsed": 2942,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 10,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": null,
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "파도곶 당근 옆에 홍등토마토 파종",
+      "at": "2026-12-03T17:00:06.683Z",
+      "elapsed": 2952,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "최종 정원 내보내기",
+      "at": "2026-12-03T17:00:06.968Z",
+      "elapsed": 2952,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    },
+    {
+      "name": "새로고침 후",
+      "at": "2026-12-03T17:00:10.432Z",
+      "elapsed": 2952,
+      "wallet": 16,
+      "basket": 0,
+      "meadow": 4,
+      "coast": 6,
+      "level": 1,
+      "trays": [],
+      "tomatoSeeds": 9,
+      "carrotSeeds": 7,
+      "carrot": "carrot",
+      "tomato": "tomato",
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      }
+    }
+  ],
+  "captures": [
+    "파도곶-토마토-여덟-개와-두-채반-01-기본용량-넘겨-8개-보관.png",
+    "파도곶-토마토-여덟-개와-두-채반-02-두-채반-말리기.png",
+    "파도곶-토마토-여덟-개와-두-채반-03-두-채반-회수.png",
+    "파도곶-토마토-여덟-개와-두-채반-04-당근-옆-홍등토마토.png",
+    "파도곶-토마토-여덟-개와-두-채반-05-파도곶-첫-토마토-수확.png"
+  ],
+  "errors": [],
+  "http": [],
+  "finished": "2026-12-03T17:00:10.432Z"
+}

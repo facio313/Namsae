@@ -1,0 +1,654 @@
+{
+  "html": "남새.html",
+  "sha256": "8d6730b8d5eea6f6343c1ce6ff67fc8823e84c6e27efe22f5ae1d405a827e898",
+  "engine": "webkit",
+  "offline": true,
+  "started": "2026-12-03T16:38:29.001Z",
+  "stages": [
+    {
+      "stage": "15개 수확한 이슬골 정원",
+      "at": "2026-12-03T16:38:36.663Z",
+      "elapsed": 1960,
+      "region": "meadow",
+      "wallet": 12,
+      "held": 15,
+      "shelf": 0,
+      "owned": false,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "오두막 선반에 4개 남김",
+      "at": "2026-12-03T16:38:47.283Z",
+      "elapsed": 1969,
+      "region": "meadow",
+      "wallet": 12,
+      "held": 11,
+      "shelf": 4,
+      "owned": false,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "3개만 확정 판매",
+      "at": "2026-12-03T16:38:48.431Z",
+      "elapsed": 1969,
+      "region": "meadow",
+      "wallet": 30,
+      "held": 8,
+      "shelf": 4,
+      "owned": false,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "파도곶 올리브밭 도착",
+      "at": "2026-12-03T16:40:12.488Z",
+      "elapsed": 2028,
+      "region": "coast",
+      "wallet": 30,
+      "held": 8,
+      "shelf": 4,
+      "owned": false,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "올리브밭과 첫 나무 매입",
+      "at": "2026-12-03T16:40:12.906Z",
+      "elapsed": 2028,
+      "region": "coast",
+      "wallet": 0,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "다시 연 정원",
+      "at": "2026-12-03T16:40:17.162Z",
+      "elapsed": 2028,
+      "region": "coast",
+      "wallet": 0,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "매입-직후 전체 정원 파일",
+      "at": "2026-12-03T16:40:18.427Z",
+      "elapsed": 2029,
+      "region": "coast",
+      "wallet": 0,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "자동저장으로 같은 나무 재개",
+      "at": "2026-12-03T16:45:06.154Z",
+      "elapsed": 2244,
+      "region": "coast",
+      "wallet": 0,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 0,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "첫 청과 3알 직접 판매",
+      "at": "2026-12-03T16:45:51.228Z",
+      "elapsed": 2289,
+      "region": "coast",
+      "wallet": 12,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 3,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "첫-청과-판매 전체 정원 파일",
+      "at": "2026-12-03T16:45:51.531Z",
+      "elapsed": 2289,
+      "region": "coast",
+      "wallet": 12,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 3,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "올리브 대금으로 산 당근 파종",
+      "at": "2026-12-03T16:46:02.093Z",
+      "elapsed": 2299,
+      "region": "coast",
+      "wallet": 8,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 3,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    },
+    {
+      "stage": "다음-작물-파종 전체 정원 파일",
+      "at": "2026-12-03T16:46:02.460Z",
+      "elapsed": 2300,
+      "region": "coast",
+      "wallet": 8,
+      "held": 8,
+      "shelf": 4,
+      "owned": true,
+      "harvests": {
+        "green": 3,
+        "ripe": 0
+      },
+      "tomatoSeeds": 4
+    }
+  ],
+  "route": [
+    {
+      "wallSeconds": 0,
+      "hud": "정원사의 오두막",
+      "field": "meadow",
+      "travel": null,
+      "room": {
+        "regionId": "meadow",
+        "position": {
+          "x": -0.36,
+          "z": -1.73,
+          "angle": 3.2561054462650536,
+          "yaw": 0.25,
+          "pitch": 0.49,
+          "distance": 8.5
+        }
+      },
+      "surface": [
+        "파도곶 정원까지 걷는 중"
+      ]
+    },
+    {
+      "wallSeconds": 8,
+      "hud": "이슬골 정원",
+      "field": "meadow",
+      "travel": null,
+      "room": null,
+      "surface": [
+        "파도곶 정원까지 걷는 중"
+      ]
+    },
+    {
+      "wallSeconds": 36,
+      "hud": "갈대나루길",
+      "field": "meadow",
+      "travel": {
+        "from": "meadow",
+        "to": "coast",
+        "position": {
+          "x": -4.7,
+          "z": 30,
+          "angle": 2.7646833832649724,
+          "yaw": 5.9062760368547655,
+          "pitch": 0.19,
+          "distance": 7.7
+        }
+      },
+      "room": null,
+      "surface": [
+        "파도곶 정원까지 69m",
+        "파도곶 정원까지 걷는 중"
+      ]
+    },
+    {
+      "wallSeconds": 44,
+      "hud": "갈대나루길",
+      "field": "meadow",
+      "travel": {
+        "from": "meadow",
+        "to": "coast",
+        "position": {
+          "x": -4.611668371758229,
+          "z": 29.776846412862895,
+          "angle": 2.764683383264972,
+          "yaw": 5.9062760368547655,
+          "pitch": 0.19,
+          "distance": 7.7
+        }
+      },
+      "room": null,
+      "surface": [
+        "파도곶 정원까지 52m",
+        "파도곶 정원까지 걷는 중",
+        "도착 표지까지 걷기"
+      ]
+    },
+    {
+      "wallSeconds": 51,
+      "hud": "갈대나루길",
+      "field": "meadow",
+      "travel": {
+        "from": "meadow",
+        "to": "coast",
+        "position": {
+          "x": 3.5511211257157407,
+          "z": 14.250448818106658,
+          "angle": 3.268565443203871,
+          "yaw": 5.9062760368547655,
+          "pitch": 0.19,
+          "distance": 7.7
+        }
+      },
+      "room": null,
+      "surface": [
+        "파도곶 정원까지 32m",
+        "파도곶 정원까지 걷는 중",
+        "도착 표지까지 걷기"
+      ]
+    },
+    {
+      "wallSeconds": 59,
+      "hud": "갈대나루길",
+      "field": "meadow",
+      "travel": {
+        "from": "meadow",
+        "to": "coast",
+        "position": {
+          "x": 0.6,
+          "z": -4.687989244156898,
+          "angle": 3.141592653589793,
+          "yaw": 5.9062760368547655,
+          "pitch": 0.19,
+          "distance": 7.7
+        }
+      },
+      "room": null,
+      "surface": [
+        "파도곶 정원까지 12m",
+        "파도곶 정원까지 걷는 중",
+        "도착 표지까지 걷기"
+      ]
+    },
+    {
+      "wallSeconds": 69,
+      "hud": "파도곶 정원",
+      "field": "coast",
+      "travel": null,
+      "room": null,
+      "surface": [
+        "파도곶 정원 개울 건널목에 도착했어요.",
+        "파도곶 정원까지 걷는 중"
+      ]
+    },
+    {
+      "wallSeconds": 76,
+      "hud": "파도곶 정원",
+      "field": "coast",
+      "travel": null,
+      "room": null,
+      "surface": [
+        "파도곶 정원 개울 건널목에 도착했어요.",
+        "파도곶 정원까지 걷는 중",
+        "텃밭으로 걷기"
+      ]
+    }
+  ],
+  "screens": [
+    "토마토-세-개로-파도곶-첫-올리브-01-세-개-판매-견적.png",
+    "토마토-세-개로-파도곶-첫-올리브-02-갈대나루길.png",
+    "토마토-세-개로-파도곶-첫-올리브-03-밭-매입.png",
+    "토마토-세-개로-파도곶-첫-올리브-04-첫-나무.png",
+    "토마토-세-개로-파도곶-첫-올리브-05-청과-세-알-판매.png",
+    "토마토-세-개로-파도곶-첫-올리브-06-다음-작물-당근.png",
+    "토마토-세-개로-파도곶-첫-올리브-07-가지에-남긴-완숙과.png",
+    "토마토-세-개로-파도곶-첫-올리브-08-파도곶-빈-선반-12칸.png"
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "preview": "3개를 팔면 18동전을 받아요. 바구니에 이 품종 8개, 지갑에 30동전. 구입 뒤 0동전이 남아요.",
+  "growth": [
+    {
+      "when": "2026-12-03T16:40:18.597Z",
+      "elapsed": 2029,
+      "age": 1,
+      "watered": false,
+      "weather": "새 꽃눈"
+    },
+    {
+      "when": "2026-12-03T16:40:41.098Z",
+      "elapsed": 2051,
+      "age": 23,
+      "watered": false,
+      "weather": "새 꽃눈"
+    },
+    {
+      "when": "2026-12-03T16:41:03.549Z",
+      "elapsed": 2073,
+      "age": 45,
+      "watered": false,
+      "weather": "새 꽃눈"
+    },
+    {
+      "when": "2026-12-03T16:41:26.463Z",
+      "elapsed": 2096,
+      "age": 68,
+      "watered": false,
+      "weather": "새 꽃눈"
+    },
+    {
+      "when": "2026-12-03T16:41:49.059Z",
+      "elapsed": 2118,
+      "age": 90,
+      "watered": false,
+      "weather": "새 꽃눈"
+    },
+    {
+      "when": "2026-12-03T16:42:11.500Z",
+      "elapsed": 2140,
+      "age": 112,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:42:34.204Z",
+      "elapsed": 2163,
+      "age": 135,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:42:57.040Z",
+      "elapsed": 2185,
+      "age": 157,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:43:19.511Z",
+      "elapsed": 2207,
+      "age": 179,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:45:06.515Z",
+      "elapsed": 2245,
+      "age": 217,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:45:28.759Z",
+      "elapsed": 2267,
+      "age": 239,
+      "watered": false,
+      "weather": "연한 크림색 꽃"
+    },
+    {
+      "when": "2026-12-03T16:45:50.949Z",
+      "elapsed": 2289,
+      "age": 261,
+      "watered": false,
+      "weather": "청과를 딸 때"
+    }
+  ],
+  "driverResume": {
+    "at": "2026-12-03T16:44:59.493Z",
+    "elapsed": 2244,
+    "reason": "나무 옆 첫 상호작용 뒤 패널이 열리지 않아 동일 정원의 자동저장 파일로 재개"
+  },
+  "nextCrop": {
+    "crop": "carrot",
+    "variety": "standard",
+    "label": "노을당근",
+    "packetCost": 4,
+    "packetSeeds": 3,
+    "startingSeeds": 5,
+    "afterPurchase": 8,
+    "afterSow": 7,
+    "bed": 0,
+    "cell": 5
+  },
+  "finished": "2026-12-03T16:52:49.143Z",
+  "secondSeason": {
+    "start": {
+      "region": "coast",
+      "coins": 8,
+      "basket": 8,
+      "meadow": {
+        "level": 0,
+        "kept": 4
+      },
+      "coast": {
+        "level": 0,
+        "kept": 0
+      },
+      "olives": {
+        "green": 3,
+        "ripe": 0
+      },
+      "carrots": 7,
+      "crop": "carrot",
+      "age": 10
+    },
+    "greenFruitLeftOnBranch": true,
+    "visits": [
+      {
+        "wall": "2026-12-03T16:46:10.490Z",
+        "elapsed": 2308,
+        "age": 19,
+        "heading": "새 꽃눈",
+        "weathered": false
+      },
+      {
+        "wall": "2026-12-03T16:46:36.057Z",
+        "elapsed": 2333,
+        "age": 44,
+        "heading": "새 꽃눈",
+        "weathered": false
+      },
+      {
+        "wall": "2026-12-03T16:47:01.577Z",
+        "elapsed": 2358,
+        "age": 69,
+        "heading": "새 꽃눈",
+        "weathered": false,
+        "wateredHere": true
+      },
+      {
+        "wall": "2026-12-03T16:47:28.835Z",
+        "elapsed": 2385,
+        "age": 156,
+        "heading": "연한 크림색 꽃",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:47:54.192Z",
+        "elapsed": 2410,
+        "age": 181,
+        "heading": "연한 크림색 꽃",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:48:19.329Z",
+        "elapsed": 2435,
+        "age": 206,
+        "heading": "연한 크림색 꽃",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:48:44.421Z",
+        "elapsed": 2460,
+        "age": 231,
+        "heading": "연한 크림색 꽃",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:49:09.533Z",
+        "elapsed": 2485,
+        "age": 256,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:49:34.665Z",
+        "elapsed": 2510,
+        "age": 281,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:49:59.790Z",
+        "elapsed": 2535,
+        "age": 306,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:50:25.016Z",
+        "elapsed": 2561,
+        "age": 332,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:50:50.157Z",
+        "elapsed": 2586,
+        "age": 357,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:51:15.355Z",
+        "elapsed": 2611,
+        "age": 382,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:51:40.474Z",
+        "elapsed": 2636,
+        "age": 407,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:52:05.572Z",
+        "elapsed": 2661,
+        "age": 432,
+        "heading": "청과를 딸 때",
+        "weathered": true
+      },
+      {
+        "wall": "2026-12-03T16:52:30.727Z",
+        "elapsed": 2686,
+        "age": 450,
+        "heading": "완숙과를 딸 때",
+        "weathered": true
+      }
+    ],
+    "afterRipeSale": {
+      "region": "coast",
+      "coins": 32,
+      "basket": 8,
+      "meadow": {
+        "level": 0,
+        "kept": 4
+      },
+      "coast": {
+        "level": 0,
+        "kept": 0
+      },
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      },
+      "carrots": 7,
+      "crop": "carrot",
+      "age": 0
+    },
+    "afterShelfPurchase": {
+      "region": "coast",
+      "coins": 16,
+      "basket": 8,
+      "meadow": {
+        "level": 0,
+        "kept": 4
+      },
+      "coast": {
+        "level": 1,
+        "kept": 0
+      },
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      },
+      "carrots": 7,
+      "crop": "carrot",
+      "age": 14
+    },
+    "coastCapacityBefore": 4,
+    "coastCapacityAfter": 12,
+    "meadowCapacity": 4,
+    "coastShelfMessage": "남겨 둔 수확물 0 / 12개",
+    "reopened": {
+      "region": "coast",
+      "coins": 16,
+      "basket": 8,
+      "meadow": {
+        "level": 0,
+        "kept": 4
+      },
+      "coast": {
+        "level": 1,
+        "kept": 0
+      },
+      "olives": {
+        "green": 3,
+        "ripe": 3
+      },
+      "carrots": 7,
+      "crop": "carrot"
+    },
+    "wholeGarden": "토마토-세-개로-파도곶-첫-올리브-완숙과로-넓힌-파도곶-선반-정원.json"
+  }
+}

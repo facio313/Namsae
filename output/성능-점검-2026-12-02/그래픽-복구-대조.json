@@ -1,0 +1,129 @@
+{
+  "browser": "WebKit",
+  "viewport": [
+    520,
+    390
+  ],
+  "fault": "복구 이벤트 이후 정원 canvas.getContext가 WebGL 요청에 null을 반환하도록 해당 페이지에서만 설정",
+  "beforeWeb": [
+    {
+      "mode": "before",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 2,
+        "attempts": 1,
+        "notice": false,
+        "retryVisible": false,
+        "stored": "meadow"
+      },
+      "errors": [
+        "THREE.WebGLRenderer: Error creating WebGL context."
+      ]
+    }
+  ],
+  "afterDevelopmentWeb": [
+    {
+      "mode": "fixed",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 2,
+        "attempts": 1,
+        "notice": true,
+        "retryVisible": true,
+        "stored": "meadow"
+      },
+      "errors": [
+        "TypeError: Importing a module script failed."
+      ]
+    },
+    {
+      "recovered": {
+        "lost": false,
+        "stored": "meadow",
+        "notice": false
+      }
+    }
+  ],
+  "afterStandalone": [
+    {
+      "mode": "fixed",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 2,
+        "attempts": 1,
+        "notice": true,
+        "retryVisible": true,
+        "stored": "meadow"
+      },
+      "errors": []
+    },
+    {
+      "recovered": {
+        "lost": false,
+        "stored": "meadow",
+        "notice": false
+      }
+    }
+  ],
+  "normalRestoreStandalone": [
+    {
+      "mode": "healthy",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 0,
+        "attempts": 1,
+        "notice": false,
+        "retryVisible": false,
+        "stored": "meadow"
+      },
+      "errors": []
+    }
+  ],
+  "afterProductionWeb": [
+    {
+      "mode": "fixed",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 2,
+        "attempts": 1,
+        "notice": true,
+        "retryVisible": true,
+        "stored": "meadow"
+      },
+      "errors": []
+    },
+    {
+      "recovered": {
+        "lost": false,
+        "stored": "meadow",
+        "notice": false
+      }
+    }
+  ],
+  "normalRestoreProductionWeb": [
+    {
+      "mode": "healthy",
+      "before": false,
+      "state": {
+        "lost": 1,
+        "restored": 1,
+        "denied": 0,
+        "attempts": 1,
+        "notice": false,
+        "retryVisible": false,
+        "stored": "meadow"
+      },
+      "errors": []
+    }
+  ]
+}

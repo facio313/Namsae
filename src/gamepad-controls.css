@@ -1,0 +1,17 @@
+.gamepad-menu-guide { display: none; }
+.using-gamepad .hotbar [data-tool] kbd { visibility: hidden; }
+.using-gamepad dialog :focus:not(.world-photo-frame):not(canvas) {
+  outline: 2px solid var(--ui-accent, #a24f2e);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--ui-paper, #f8f5ed);
+}
+.using-gamepad .gamepad-menu-guide {
+  display: block; margin: 5px 0 0; color: #4b634a;
+  font-family: inherit; font-size: 11px; font-weight: 600; line-height: 1.4;
+}
+@media (pointer: coarse) {
+  .using-gamepad .field-actions kbd, .using-gamepad .hotbar [data-panel=seeds] kbd { display: inline-block; }
+}
+.using-gamepad .plant-care .care-gesture{font-size:0;}
+.using-gamepad .plant-care .care-gesture::after{content:var(--care-pad-hint);font-size:clamp(10px,.74rem,13px);}
+.using-gamepad .plant-care[data-picking-ground="true"] .care-gesture::after{content:var(--care-pad-ground-hint);}

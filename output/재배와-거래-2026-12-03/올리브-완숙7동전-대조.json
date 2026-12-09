@@ -1,0 +1,1442 @@
+[
+  {
+    "startDay": 1,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 1,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 30,
+    "goal": "ripe",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 390,
+    "watering": 16,
+    "harvests": {
+      "green": 0,
+      "ripe": 45
+    },
+    "sales": 315,
+    "netAfterLand": 285
+  },
+  {
+    "startDay": 1,
+    "interval": 30,
+    "goal": "ripe",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 450,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 39
+    },
+    "sales": 273,
+    "netAfterLand": 243
+  },
+  {
+    "startDay": 1,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 1,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 60,
+    "goal": "ripe",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 420,
+    "watering": 12,
+    "harvests": {
+      "green": 0,
+      "ripe": 39
+    },
+    "sales": 273,
+    "netAfterLand": 243
+  },
+  {
+    "startDay": 1,
+    "interval": 60,
+    "goal": "ripe",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 18,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 120,
+    "goal": "ripe",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 13,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 120,
+    "goal": "ripe",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 1,
+    "interval": 240,
+    "goal": "ripe",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 240,
+    "goal": "ripe",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 480,
+    "goal": "ripe",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 480,
+    "goal": "ripe",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 1,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 1,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 1,
+    "interval": 960,
+    "goal": "ripe",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 1,
+    "interval": 960,
+    "goal": "ripe",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 9,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 9,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 30,
+    "goal": "ripe",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 390,
+    "watering": 14,
+    "harvests": {
+      "green": 0,
+      "ripe": 42
+    },
+    "sales": 294,
+    "netAfterLand": 264
+  },
+  {
+    "startDay": 9,
+    "interval": 30,
+    "goal": "ripe",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 450,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 9,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 60,
+    "goal": "ripe",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 420,
+    "watering": 12,
+    "harvests": {
+      "green": 0,
+      "ripe": 39
+    },
+    "sales": 273,
+    "netAfterLand": 243
+  },
+  {
+    "startDay": 9,
+    "interval": 60,
+    "goal": "ripe",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 18,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 120,
+    "goal": "ripe",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 13,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 120,
+    "goal": "ripe",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 9,
+    "interval": 240,
+    "goal": "ripe",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 240,
+    "goal": "ripe",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 480,
+    "goal": "ripe",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 480,
+    "goal": "ripe",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 9,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 9,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 9,
+    "interval": 960,
+    "goal": "ripe",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 9,
+    "interval": 960,
+    "goal": "ripe",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 17,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 17,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 30,
+    "goal": "ripe",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 390,
+    "watering": 14,
+    "harvests": {
+      "green": 0,
+      "ripe": 42
+    },
+    "sales": 294,
+    "netAfterLand": 264
+  },
+  {
+    "startDay": 17,
+    "interval": 30,
+    "goal": "ripe",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 450,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 180,
+    "watering": 24,
+    "harvests": {
+      "green": 90,
+      "ripe": 0
+    },
+    "sales": 360,
+    "netAfterLand": 330
+  },
+  {
+    "startDay": 17,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 60,
+    "goal": "ripe",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 420,
+    "watering": 12,
+    "harvests": {
+      "green": 0,
+      "ripe": 39
+    },
+    "sales": 273,
+    "netAfterLand": 243
+  },
+  {
+    "startDay": 17,
+    "interval": 60,
+    "goal": "ripe",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 18,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 120,
+    "goal": "ripe",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 13,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 120,
+    "goal": "ripe",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 240,
+    "watering": 0,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 17,
+    "interval": 240,
+    "goal": "ripe",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 240,
+    "goal": "ripe",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 480,
+    "goal": "ripe",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 480,
+    "goal": "ripe",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 480,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 17,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 17,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 17,
+    "interval": 960,
+    "goal": "ripe",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 17,
+    "interval": 960,
+    "goal": "ripe",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 960,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 25,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 2040,
+    "watering": 24,
+    "harvests": {
+      "green": 87,
+      "ripe": 0
+    },
+    "sales": 348,
+    "netAfterLand": 318
+  },
+  {
+    "startDay": 25,
+    "interval": 30,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 2100,
+    "watering": 0,
+    "harvests": {
+      "green": 69,
+      "ripe": 0
+    },
+    "sales": 276,
+    "netAfterLand": 246
+  },
+  {
+    "startDay": 25,
+    "interval": 30,
+    "goal": "ripe",
+    "water": true,
+    "visits": 256,
+    "firstHarvest": 2250,
+    "watering": 14,
+    "harvests": {
+      "green": 0,
+      "ripe": 42
+    },
+    "sales": 294,
+    "netAfterLand": 264
+  },
+  {
+    "startDay": 25,
+    "interval": 30,
+    "goal": "ripe",
+    "water": false,
+    "visits": 256,
+    "firstHarvest": 2310,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 2040,
+    "watering": 24,
+    "harvests": {
+      "green": 87,
+      "ripe": 0
+    },
+    "sales": 348,
+    "netAfterLand": 318
+  },
+  {
+    "startDay": 25,
+    "interval": 60,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 2100,
+    "watering": 0,
+    "harvests": {
+      "green": 69,
+      "ripe": 0
+    },
+    "sales": 276,
+    "netAfterLand": 246
+  },
+  {
+    "startDay": 25,
+    "interval": 60,
+    "goal": "ripe",
+    "water": true,
+    "visits": 128,
+    "firstHarvest": 2280,
+    "watering": 13,
+    "harvests": {
+      "green": 0,
+      "ripe": 39
+    },
+    "sales": 273,
+    "netAfterLand": 243
+  },
+  {
+    "startDay": 25,
+    "interval": 60,
+    "goal": "ripe",
+    "water": false,
+    "visits": 128,
+    "firstHarvest": 2340,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 2040,
+    "watering": 18,
+    "harvests": {
+      "green": 72,
+      "ripe": 0
+    },
+    "sales": 288,
+    "netAfterLand": 258
+  },
+  {
+    "startDay": 25,
+    "interval": 120,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 2160,
+    "watering": 0,
+    "harvests": {
+      "green": 69,
+      "ripe": 0
+    },
+    "sales": 276,
+    "netAfterLand": 246
+  },
+  {
+    "startDay": 25,
+    "interval": 120,
+    "goal": "ripe",
+    "water": true,
+    "visits": 64,
+    "firstHarvest": 2280,
+    "watering": 12,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 120,
+    "goal": "ripe",
+    "water": false,
+    "visits": 64,
+    "firstHarvest": 2400,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 2160,
+    "watering": 1,
+    "harvests": {
+      "green": 69,
+      "ripe": 0
+    },
+    "sales": 276,
+    "netAfterLand": 246
+  },
+  {
+    "startDay": 25,
+    "interval": 240,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 2160,
+    "watering": 0,
+    "harvests": {
+      "green": 69,
+      "ripe": 0
+    },
+    "sales": 276,
+    "netAfterLand": 246
+  },
+  {
+    "startDay": 25,
+    "interval": 240,
+    "goal": "ripe",
+    "water": true,
+    "visits": 32,
+    "firstHarvest": 2400,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 240,
+    "goal": "ripe",
+    "water": false,
+    "visits": 32,
+    "firstHarvest": 2400,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 2400,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 480,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 2400,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 480,
+    "goal": "ripe",
+    "water": true,
+    "visits": 16,
+    "firstHarvest": 2400,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 480,
+    "goal": "ripe",
+    "water": false,
+    "visits": 16,
+    "firstHarvest": 2400,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 36
+    },
+    "sales": 252,
+    "netAfterLand": 222
+  },
+  {
+    "startDay": 25,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 2880,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 25,
+    "interval": 960,
+    "goal": "firstAvailable",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 2880,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 25,
+    "interval": 960,
+    "goal": "ripe",
+    "water": true,
+    "visits": 8,
+    "firstHarvest": 2880,
+    "watering": 1,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  },
+  {
+    "startDay": 25,
+    "interval": 960,
+    "goal": "ripe",
+    "water": false,
+    "visits": 8,
+    "firstHarvest": 2880,
+    "watering": 0,
+    "harvests": {
+      "green": 0,
+      "ripe": 18
+    },
+    "sales": 126,
+    "netAfterLand": 96
+  }
+]

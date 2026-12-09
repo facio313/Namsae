@@ -1,0 +1,36 @@
+.basket-page {container-type:inline-size;display:grid;gap:15px;min-width:0;color:var(--ui-ink)}
+.basket-heading {display:flex;align-items:center;gap:clamp(13px,3cqw,23px);padding-bottom:11px;border-bottom:1px solid var(--ui-rule)}
+.basket-heading .item {width:clamp(52px,14cqw,85px);height:clamp(52px,14cqw,85px);filter:none;flex:none}
+.basket-heading>div {display:grid;gap:2px}
+.basket-heading strong {font:600 clamp(1.875rem,6cqw,2.8125rem)/1.1 var(--ui-numeric);font-variant-numeric:tabular-nums;letter-spacing:-.015em}
+.basket-heading strong small {margin-left:4px;font:500 0.875rem/1.4 var(--ui-sans)}
+.basket-heading span,.basket-method p,.basket-lot-title small {color:var(--ui-muted);font-size:0.8125rem}
+.basket-method {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px 16px}
+#panel-body .basket-method h4,#panel-body .basket-method p {margin:0}
+.basket-method h4 {font:700 0.9375rem/1.6 var(--ui-sans)}
+.basket-switch {display:inline-flex;align-items:stretch;border:1px solid var(--ui-rule);border-radius:3px}
+#panel .basket-switch button {min-height:44px;background:transparent;border:0;border-radius:0;font-size:0.8125rem}
+#panel .basket-switch [aria-pressed="true"] {color:var(--ui-paper);background:var(--ui-ink)}
+.basket-ledger {display:grid;margin:0;padding:0;list-style:none;border-top:1px solid var(--ui-ink)}
+.basket-lot {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:3px 12px;padding-block:10px;border-bottom:1px solid var(--ui-rule)}
+.basket-lot img {width:52px;height:52px;object-fit:contain}
+.basket-lot-title {display:grid;gap:1px}
+.basket-lot-title strong {font:700 1.0625rem/1.5 var(--ui-serif);word-break:keep-all}
+.basket-sales {grid-column:2;display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+#panel .basket-sales button {min-height:44px;padding-inline:10px}
+.basket-deliveries {display:grid;gap:15px}
+.basket-deliveries>.entry {margin:0;border-block:1px solid var(--ui-rule)}
+.basket-seals {border-top:1px solid var(--ui-rule)}
+.basket-seals summary {min-height:44px;padding-block:11px;color:var(--ui-ink);font-weight:600;cursor:pointer}
+#panel-body .seasonal-basket {padding:12px 0;background:transparent;border:0;border-radius:0}
+#panel-body .seasonal-basket h3 {font:700 1.25rem/1.4 var(--ui-serif)}
+@container(min-width:33rem) {
+ .basket-lot {grid-template-columns:58px minmax(0,1fr) auto}
+ .basket-sales {grid-column:3}
+}
+
+.basket-quantity {grid-column:2/-1;font-size:.875rem}
+.basket-quantity summary {cursor:pointer;min-height:44px;align-content:center}
+.basket-quantity>div {display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.basket-quantity input {width:5.4rem;min-height:44px;font:inherit}
+.basket-quantity output {min-width:0;color:var(--ui-muted)}

@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-03T16:37:32.081Z",
+  "file": "남새.html",
+  "external": [],
+  "errors": [],
+  "input": "658aa7b533822a039031ec11e1b6f491f0a2f05fca242eb5c3d0b81b0075364a",
+  "activeElapsed": 17245,
+  "readyAt": 17485,
+  "end": {
+    "elapsed": 17486,
+    "day": 74,
+    "year": 3,
+    "season": "여름",
+    "seasonDay": 2,
+    "clock": [
+      5,
+      0
+    ],
+    "beds": [
+      {
+        "name": "낮은 물받이",
+        "species": "iris",
+        "stage": "bloom",
+        "growth": 1000,
+        "moisture": 23,
+        "plantedAt": 1980
+      },
+      {
+        "name": "볕 드는 둑",
+        "species": "daisy",
+        "stage": "clump",
+        "growth": 1000,
+        "moisture": 5,
+        "plantedAt": 1980
+      },
+      {
+        "name": "반그늘 돌단",
+        "species": "iris",
+        "stage": "bud",
+        "growth": 884,
+        "moisture": 9,
+        "plantedAt": 9615
+      }
+    ],
+    "held": null,
+    "vase": {
+      "species": "iris",
+      "name": "꽃창포",
+      "source": "반그늘 돌단",
+      "day": 73,
+      "date": "3년 차 여름 1일",
+      "status": "fresh",
+      "hoursLeft": 44
+    },
+    "drying": null,
+    "specimens": [
+      {
+        "species": "iris",
+        "name": "꽃창포",
+        "regionId": "meadow",
+        "bed": 0,
+        "source": "낮은 물받이",
+        "cutAt": 17234,
+        "day": 73,
+        "date": "3년 차 여름 1일",
+        "pressedAt": 17245,
+        "collectedAt": 17486
+      }
+    ],
+    "coins": 8,
+    "photos": 1
+  },
+  "portableHash": "595386c7b879edd3175b4220b32f62a3bf0e85be98102bdf3f6293270b85db80"
+}

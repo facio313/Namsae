@@ -1,0 +1,20 @@
+{
+  "name": "namsae",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && npm run build:standalone",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test",
+    "build:standalone": "node scripts/standalone.mjs"
+  },
+  "dependencies": {
+    "lucide": "^1.76.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.8"
+  }
+}

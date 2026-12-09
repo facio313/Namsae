@@ -1,0 +1,2945 @@
+{
+  "assumptions": "새 정원 12동전, 시작할 때 심겨 있는 작물·무상 선물은 사용하지 않음. 실제 도메인에서 구매와 차감. 이슬골 한 정원 기준의 시설, 세 지역의 지정 토지, 위 순서로 각 한 번. 다른 땅에서 수입을 더 올리지 않음. 보행 시간 제외. 시간·가격은 게임 수치.",
+  "results": [
+    {
+      "startDay": 1,
+      "interval": 30,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 1
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1470,
+          "visitDay": 7,
+          "balance": 1
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 0
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2310,
+          "visitDay": 10,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 2850,
+          "visitDay": 12,
+          "balance": 3
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 3570,
+          "visitDay": 15,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 4350,
+          "visitDay": 19,
+          "balance": 8
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 4800,
+          "visitDay": 21,
+          "balance": 3
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 5550,
+          "visitDay": 24,
+          "balance": 0
+        }
+      ],
+      "inputs": 5,
+      "spent": 322,
+      "potatoesSold": 126,
+      "basilSold": 0,
+      "wallet": 63
+    },
+    {
+      "startDay": 1,
+      "interval": 30,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 690,
+          "visitDay": 3,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 5
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1020,
+          "visitDay": 5,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1290,
+          "visitDay": 6,
+          "balance": 4
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1320,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2310,
+          "visitDay": 10,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 2670,
+          "visitDay": 12,
+          "balance": 7
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3180,
+          "visitDay": 14,
+          "balance": 4
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 243,
+      "basilSold": 0,
+      "wallet": 409
+    },
+    {
+      "startDay": 1,
+      "interval": 30,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 11
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 420,
+          "visitDay": 2,
+          "balance": 16
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 420,
+          "visitDay": 2,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 8
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 16
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 18
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1020,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 1230,
+          "visitDay": 6,
+          "balance": 0
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 1470,
+          "visitDay": 7,
+          "balance": 12
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 6
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 18
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 246,
+      "basilSold": 127,
+      "wallet": 920
+    },
+    {
+      "startDay": 1,
+      "interval": 90,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 8,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 0
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2430,
+          "visitDay": 11,
+          "balance": 6
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 3330,
+          "visitDay": 14,
+          "balance": 7
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3870,
+          "visitDay": 17,
+          "balance": 7
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 5220,
+          "visitDay": 22,
+          "balance": 6
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 5760,
+          "visitDay": 25,
+          "balance": 0
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 7380,
+          "visitDay": 31,
+          "balance": 6
+        }
+      ],
+      "inputs": 5,
+      "spent": 166,
+      "potatoesSold": 58,
+      "basilSold": 0,
+      "wallet": 15
+    },
+    {
+      "startDay": 1,
+      "interval": 90,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 10
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2430,
+          "visitDay": 11,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 2700,
+          "visitDay": 12,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 3330,
+          "visitDay": 14,
+          "balance": 10
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 16
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 3870,
+          "visitDay": 17,
+          "balance": 4
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 4950,
+          "visitDay": 21,
+          "balance": 4
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 6210,
+          "visitDay": 26,
+          "balance": 12
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 6930,
+          "visitDay": 29,
+          "balance": 16
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 7680,
+          "visitDay": 33,
+          "balance": 4
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 108,
+      "basilSold": 0,
+      "wallet": 4
+    },
+    {
+      "startDay": 1,
+      "interval": 90,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 450,
+          "visitDay": 2,
+          "balance": 5
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 2
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 20
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 2
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2070,
+          "visitDay": 9,
+          "balance": 2
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 2340,
+          "visitDay": 10,
+          "balance": 2
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2700,
+          "visitDay": 12,
+          "balance": 18
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2970,
+          "visitDay": 13,
+          "balance": 8
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3330,
+          "visitDay": 14,
+          "balance": 10
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3780,
+          "visitDay": 16,
+          "balance": 0
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 112,
+      "basilSold": 84,
+      "wallet": 346
+    },
+    {
+      "startDay": 1,
+      "interval": 240,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 4,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 6
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 6
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 7200,
+          "visitDay": 31,
+          "balance": 4
+        }
+      ],
+      "inputs": 5,
+      "spent": 78,
+      "potatoesSold": 25,
+      "basilSold": 0,
+      "wallet": 4
+    },
+    {
+      "startDay": 1,
+      "interval": 240,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 5,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 10
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 14
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 5520,
+          "visitDay": 24,
+          "balance": 2
+        }
+      ],
+      "inputs": 10,
+      "spent": 96,
+      "potatoesSold": 40,
+      "basilSold": 0,
+      "wallet": 26
+    },
+    {
+      "startDay": 1,
+      "interval": 240,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 10,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 11
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1680,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2640,
+          "visitDay": 12,
+          "balance": 0
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 8
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 4080,
+          "visitDay": 18,
+          "balance": 2
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 12
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 12
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 2
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 7200,
+          "visitDay": 31,
+          "balance": 2
+        }
+      ],
+      "inputs": 16,
+      "spent": 242,
+      "potatoesSold": 44,
+      "basilSold": 31,
+      "wallet": 10
+    },
+    {
+      "startDay": 9,
+      "interval": 30,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 330,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 690,
+          "visitDay": 3,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1410,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1770,
+          "visitDay": 8,
+          "balance": 1
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 2250,
+          "visitDay": 10,
+          "balance": 0
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2550,
+          "visitDay": 11,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 3000,
+          "visitDay": 13,
+          "balance": 3
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 4950,
+          "visitDay": 21,
+          "balance": 8
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 5760,
+          "visitDay": 25,
+          "balance": 3
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 6510,
+          "visitDay": 28,
+          "balance": 0
+        }
+      ],
+      "inputs": 5,
+      "spent": 322,
+      "potatoesSold": 126,
+      "basilSold": 0,
+      "wallet": 63
+    },
+    {
+      "startDay": 9,
+      "interval": 30,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 330,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 690,
+          "visitDay": 3,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 840,
+          "visitDay": 4,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1050,
+          "visitDay": 5,
+          "balance": 5
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1230,
+          "visitDay": 6,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1560,
+          "visitDay": 7,
+          "balance": 4
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1590,
+          "visitDay": 7,
+          "balance": 1
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2250,
+          "visitDay": 10,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2550,
+          "visitDay": 11,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 2850,
+          "visitDay": 12,
+          "balance": 7
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3270,
+          "visitDay": 14,
+          "balance": 4
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 243,
+      "basilSold": 0,
+      "wallet": 409
+    },
+    {
+      "startDay": 9,
+      "interval": 30,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 450,
+          "visitDay": 2,
+          "balance": 2
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 510,
+          "visitDay": 3,
+          "balance": 12
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 660,
+          "visitDay": 3,
+          "balance": 3
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 750,
+          "visitDay": 4,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 0
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1020,
+          "visitDay": 5,
+          "balance": 5
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 5
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 1410,
+          "visitDay": 6,
+          "balance": 12
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 1590,
+          "visitDay": 7,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 1770,
+          "visitDay": 8,
+          "balance": 0
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 2100,
+          "visitDay": 9,
+          "balance": 8
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 246,
+      "basilSold": 127,
+      "wallet": 920
+    },
+    {
+      "startDay": 9,
+      "interval": 90,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 8,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 540,
+          "visitDay": 3,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1080,
+          "visitDay": 5,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2790,
+          "visitDay": 12,
+          "balance": 7
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3330,
+          "visitDay": 14,
+          "balance": 1
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 4680,
+          "visitDay": 20,
+          "balance": 3
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 0
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 6300,
+          "visitDay": 27,
+          "balance": 0
+        }
+      ],
+      "inputs": 5,
+      "spent": 166,
+      "potatoesSold": 62,
+      "basilSold": 0,
+      "wallet": 27
+    },
+    {
+      "startDay": 9,
+      "interval": 90,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 540,
+          "visitDay": 3,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1080,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1260,
+          "visitDay": 6,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1710,
+          "visitDay": 8,
+          "balance": 5
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1980,
+          "visitDay": 9,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 2790,
+          "visitDay": 12,
+          "balance": 7
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2880,
+          "visitDay": 13,
+          "balance": 4
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 3960,
+          "visitDay": 17,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 4680,
+          "visitDay": 20,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 5400,
+          "visitDay": 23,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 6030,
+          "visitDay": 26,
+          "balance": 7
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 7110,
+          "visitDay": 30,
+          "balance": 7
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 113,
+      "basilSold": 0,
+      "wallet": 19
+    },
+    {
+      "startDay": 9,
+      "interval": 90,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 450,
+          "visitDay": 2,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 11
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 810,
+          "visitDay": 4,
+          "balance": 12
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 3
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 4
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1530,
+          "visitDay": 7,
+          "balance": 5
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 5
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2790,
+          "visitDay": 12,
+          "balance": 12
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3060,
+          "visitDay": 13,
+          "balance": 4
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3690,
+          "visitDay": 16,
+          "balance": 5
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 116,
+      "basilSold": 84,
+      "wallet": 358
+    },
+    {
+      "startDay": 9,
+      "interval": 240,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 4,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 6
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 4560,
+          "visitDay": 20,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 1
+        }
+      ],
+      "inputs": 5,
+      "spent": 78,
+      "potatoesSold": 25,
+      "basilSold": 0,
+      "wallet": 4
+    },
+    {
+      "startDay": 9,
+      "interval": 240,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 5,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 5280,
+          "visitDay": 23,
+          "balance": 16
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 8
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 8
+        }
+      ],
+      "inputs": 10,
+      "spent": 96,
+      "potatoesSold": 36,
+      "basilSold": 0,
+      "wallet": 14
+    },
+    {
+      "startDay": 9,
+      "interval": 240,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 10,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 11
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1680,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2640,
+          "visitDay": 12,
+          "balance": 0
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 8
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 4080,
+          "visitDay": 18,
+          "balance": 2
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 4560,
+          "visitDay": 20,
+          "balance": 4
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 5280,
+          "visitDay": 23,
+          "balance": 4
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 2
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 7440,
+          "visitDay": 32,
+          "balance": 6
+        }
+      ],
+      "inputs": 16,
+      "spent": 242,
+      "potatoesSold": 44,
+      "basilSold": 31,
+      "wallet": 10
+    },
+    {
+      "startDay": 17,
+      "interval": 30,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 1
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1470,
+          "visitDay": 7,
+          "balance": 1
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 2040,
+          "visitDay": 9,
+          "balance": 0
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2640,
+          "visitDay": 12,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 3540,
+          "visitDay": 15,
+          "balance": 3
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 4260,
+          "visitDay": 18,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 5010,
+          "visitDay": 21,
+          "balance": 8
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 5460,
+          "visitDay": 23,
+          "balance": 3
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 6330,
+          "visitDay": 27,
+          "balance": 0
+        }
+      ],
+      "inputs": 5,
+      "spent": 322,
+      "potatoesSold": 126,
+      "basilSold": 0,
+      "wallet": 63
+    },
+    {
+      "startDay": 17,
+      "interval": 30,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 690,
+          "visitDay": 3,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 5
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1020,
+          "visitDay": 5,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1290,
+          "visitDay": 6,
+          "balance": 4
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1320,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2040,
+          "visitDay": 9,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2640,
+          "visitDay": 12,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3240,
+          "visitDay": 14,
+          "balance": 7
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3930,
+          "visitDay": 17,
+          "balance": 4
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 243,
+      "basilSold": 0,
+      "wallet": 409
+    },
+    {
+      "startDay": 17,
+      "interval": 30,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 11
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 420,
+          "visitDay": 2,
+          "balance": 16
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 420,
+          "visitDay": 2,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 8
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 16
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 18
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1020,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 1230,
+          "visitDay": 6,
+          "balance": 0
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 1470,
+          "visitDay": 7,
+          "balance": 12
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 6
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 0
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 246,
+      "basilSold": 127,
+      "wallet": 920
+    },
+    {
+      "startDay": 17,
+      "interval": 90,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 8,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 0
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2610,
+          "visitDay": 11,
+          "balance": 6
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 3870,
+          "visitDay": 17,
+          "balance": 7
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 4680,
+          "visitDay": 20,
+          "balance": 4
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 6030,
+          "visitDay": 26,
+          "balance": 3
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 6300,
+          "visitDay": 27,
+          "balance": 0
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 7470,
+          "visitDay": 32,
+          "balance": 6
+        }
+      ],
+      "inputs": 5,
+      "spent": 166,
+      "potatoesSold": 55,
+      "basilSold": 0,
+      "wallet": 6
+    },
+    {
+      "startDay": 17,
+      "interval": 90,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 11,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2250,
+          "visitDay": 10,
+          "balance": 10
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2610,
+          "visitDay": 11,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3060,
+          "visitDay": 13,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 3870,
+          "visitDay": 17,
+          "balance": 10
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 4140,
+          "visitDay": 18,
+          "balance": 4
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 4950,
+          "visitDay": 21,
+          "balance": 4
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 6030,
+          "visitDay": 26,
+          "balance": 16
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 6570,
+          "visitDay": 28,
+          "balance": 12
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 7200,
+          "visitDay": 31,
+          "balance": 16
+        }
+      ],
+      "inputs": 10,
+      "spent": 274,
+      "potatoesSold": 102,
+      "basilSold": 0,
+      "wallet": 34
+    },
+    {
+      "startDay": 17,
+      "interval": 90,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 450,
+          "visitDay": 2,
+          "balance": 5
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 2
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 20
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 2
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2070,
+          "visitDay": 9,
+          "balance": 2
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 2340,
+          "visitDay": 10,
+          "balance": 2
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2700,
+          "visitDay": 12,
+          "balance": 0
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 3240,
+          "visitDay": 14,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3510,
+          "visitDay": 15,
+          "balance": 0
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 4140,
+          "visitDay": 18,
+          "balance": 4
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 106,
+      "basilSold": 84,
+      "wallet": 328
+    },
+    {
+      "startDay": 17,
+      "interval": 240,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 4,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3360,
+          "visitDay": 15,
+          "balance": 0
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 6
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 1
+        }
+      ],
+      "inputs": 5,
+      "spent": 78,
+      "potatoesSold": 25,
+      "basilSold": 0,
+      "wallet": 4
+    },
+    {
+      "startDay": 17,
+      "interval": 240,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 6,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3360,
+          "visitDay": 15,
+          "balance": 10
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 16
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 8
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 14
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 4
+        }
+      ],
+      "inputs": 10,
+      "spent": 124,
+      "potatoesSold": 44,
+      "basilSold": 0,
+      "wallet": 10
+    },
+    {
+      "startDay": 17,
+      "interval": 240,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 10,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1200,
+          "visitDay": 6,
+          "balance": 11
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1680,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 3360,
+          "visitDay": 15,
+          "balance": 18
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3360,
+          "visitDay": 15,
+          "balance": 0
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 6
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 4800,
+          "visitDay": 21,
+          "balance": 2
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 5520,
+          "visitDay": 24,
+          "balance": 8
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 2
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 7440,
+          "visitDay": 32,
+          "balance": 6
+        }
+      ],
+      "inputs": 16,
+      "spent": 242,
+      "potatoesSold": 44,
+      "basilSold": 31,
+      "wallet": 10
+    },
+    {
+      "startDay": 25,
+      "interval": 30,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1470,
+          "visitDay": 7,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2100,
+          "visitDay": 9,
+          "balance": 1
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 2400,
+          "visitDay": 11,
+          "balance": 1
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 2850,
+          "visitDay": 12,
+          "balance": 0
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 3150,
+          "visitDay": 14,
+          "balance": 6
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 3
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 4290,
+          "visitDay": 18,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 5190,
+          "visitDay": 22,
+          "balance": 8
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 5730,
+          "visitDay": 24,
+          "balance": 3
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 6480,
+          "visitDay": 28,
+          "balance": 0
+        }
+      ],
+      "inputs": 5,
+      "spent": 322,
+      "potatoesSold": 126,
+      "basilSold": 0,
+      "wallet": 63
+    },
+    {
+      "startDay": 25,
+      "interval": 30,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1770,
+          "visitDay": 8,
+          "balance": 5
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1950,
+          "visitDay": 9,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 2250,
+          "visitDay": 10,
+          "balance": 13
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 2250,
+          "visitDay": 10,
+          "balance": 1
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 2550,
+          "visitDay": 11,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2850,
+          "visitDay": 12,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 3150,
+          "visitDay": 14,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3450,
+          "visitDay": 15,
+          "balance": 7
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 3930,
+          "visitDay": 17,
+          "balance": 13
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 243,
+      "basilSold": 0,
+      "wallet": 409
+    },
+    {
+      "startDay": 25,
+      "interval": 30,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 270,
+          "visitDay": 2,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 570,
+          "visitDay": 3,
+          "balance": 10
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 630,
+          "visitDay": 3,
+          "balance": 11
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 870,
+          "visitDay": 4,
+          "balance": 10
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 930,
+          "visitDay": 4,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1230,
+          "visitDay": 6,
+          "balance": 3
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 1530,
+          "visitDay": 7,
+          "balance": 11
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 1770,
+          "visitDay": 8,
+          "balance": 0
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 2010,
+          "visitDay": 9,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 2190,
+          "visitDay": 10,
+          "balance": 1
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 2430,
+          "visitDay": 11,
+          "balance": 5
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 249,
+      "basilSold": 127,
+      "wallet": 929
+    },
+    {
+      "startDay": 25,
+      "interval": 90,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 8,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 3
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1980,
+          "visitDay": 9,
+          "balance": 0
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 3330,
+          "visitDay": 14,
+          "balance": 1
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 4140,
+          "visitDay": 18,
+          "balance": 4
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 3
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 5310,
+          "visitDay": 23,
+          "balance": 0
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 6660,
+          "visitDay": 28,
+          "balance": 3
+        }
+      ],
+      "inputs": 5,
+      "spent": 166,
+      "potatoesSold": 59,
+      "basilSold": 0,
+      "wallet": 18
+    },
+    {
+      "startDay": 25,
+      "interval": 90,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 1
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 1620,
+          "visitDay": 7,
+          "balance": 7
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 1890,
+          "visitDay": 8,
+          "balance": 4
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 2430,
+          "visitDay": 11,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 2970,
+          "visitDay": 13,
+          "balance": 2
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 1
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 3870,
+          "visitDay": 17,
+          "balance": 1
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 4410,
+          "visitDay": 19,
+          "balance": 7
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 7
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 5580,
+          "visitDay": 24,
+          "balance": 3
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 6120,
+          "visitDay": 26,
+          "balance": 1
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 7200,
+          "visitDay": 31,
+          "balance": 1
+        }
+      ],
+      "inputs": 10,
+      "spent": 322,
+      "potatoesSold": 110,
+      "basilSold": 0,
+      "wallet": 10
+    },
+    {
+      "startDay": 25,
+      "interval": 90,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 12,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 450,
+          "visitDay": 2,
+          "balance": 2
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 720,
+          "visitDay": 4,
+          "balance": 2
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 990,
+          "visitDay": 5,
+          "balance": 11
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 1170,
+          "visitDay": 5,
+          "balance": 2
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 5
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 1800,
+          "visitDay": 8,
+          "balance": 11
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 1890,
+          "visitDay": 8,
+          "balance": 3
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 3
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 2700,
+          "visitDay": 12,
+          "balance": 3
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 3060,
+          "visitDay": 13,
+          "balance": 0
+        },
+        {
+          "item": "보관 선반 30칸",
+          "price": 32,
+          "elapsed": 3510,
+          "visitDay": 15,
+          "balance": 3
+        },
+        {
+          "item": "재배 온실",
+          "price": 48,
+          "elapsed": 4050,
+          "visitDay": 17,
+          "balance": 3
+        }
+      ],
+      "inputs": 16,
+      "spent": 322,
+      "potatoesSold": 113,
+      "basilSold": 84,
+      "wallet": 349
+    },
+    {
+      "startDay": 25,
+      "interval": 240,
+      "mode": "한 이랑만 돌봄",
+      "totalPrice": 322,
+      "bought": 4,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 2400,
+          "visitDay": 11,
+          "balance": 4
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3600,
+          "visitDay": 16,
+          "balance": 0
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 6
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 1
+        }
+      ],
+      "inputs": 5,
+      "spent": 78,
+      "potatoesSold": 25,
+      "basilSold": 0,
+      "wallet": 4
+    },
+    {
+      "startDay": 25,
+      "interval": 240,
+      "mode": "두 이랑을 돌봄",
+      "totalPrice": 322,
+      "bought": 5,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 2400,
+          "visitDay": 11,
+          "balance": 4
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 3840,
+          "visitDay": 17,
+          "balance": 1
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 1
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 17
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 6960,
+          "visitDay": 30,
+          "balance": 17
+        }
+      ],
+      "inputs": 10,
+      "spent": 96,
+      "potatoesSold": 39,
+      "basilSold": 0,
+      "wallet": 23
+    },
+    {
+      "startDay": 25,
+      "interval": 240,
+      "mode": "두 이랑과 바질을 돌봄",
+      "totalPrice": 322,
+      "bought": 10,
+      "events": [
+        {
+          "item": "감자 곁이랑",
+          "price": 24,
+          "elapsed": 1440,
+          "visitDay": 7,
+          "balance": 9
+        },
+        {
+          "item": "보관 선반 12칸",
+          "price": 16,
+          "elapsed": 2160,
+          "visitDay": 10,
+          "balance": 0
+        },
+        {
+          "item": "빗물통",
+          "price": 12,
+          "elapsed": 2400,
+          "visitDay": 11,
+          "balance": 10
+        },
+        {
+          "item": "기본 점적관",
+          "price": 26,
+          "elapsed": 3120,
+          "visitDay": 14,
+          "balance": 14
+        },
+        {
+          "item": "분기 점적관",
+          "price": 18,
+          "elapsed": 3360,
+          "visitDay": 15,
+          "balance": 0
+        },
+        {
+          "item": "빗물정원",
+          "price": 28,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 12
+        },
+        {
+          "item": "반그늘 돌단",
+          "price": 12,
+          "elapsed": 4320,
+          "visitDay": 19,
+          "balance": 0
+        },
+        {
+          "item": "미션올리브밭",
+          "price": 30,
+          "elapsed": 5040,
+          "visitDay": 22,
+          "balance": 0
+        },
+        {
+          "item": "구름재 세 고랑",
+          "price": 36,
+          "elapsed": 6240,
+          "visitDay": 27,
+          "balance": 8
+        },
+        {
+          "item": "다랑논 곁논",
+          "price": 40,
+          "elapsed": 7200,
+          "visitDay": 31,
+          "balance": 2
+        }
+      ],
+      "inputs": 16,
+      "spent": 242,
+      "potatoesSold": 46,
+      "basilSold": 31,
+      "wallet": 16
+    }
+  ]
+}

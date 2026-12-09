@@ -1,0 +1,31 @@
+:root[data-theme="dark"] {
+  --ui-paper:#10281f;
+  --ui-ink:#f3edda;
+  --ui-muted:#c0cbbb;
+  --ui-rule:#526759;
+  --ui-accent:#e7bd91;
+  --ui-wash:#2c473a;
+  --ui-leaf:#416550;
+  --ui-cover:#19382b;
+  --ui-on-cover:#fff7e4;
+  --ui-cover-muted:#d3ddc8;
+  --ui-straw:#3c4033;
+}
+.theme-sample {
+  display:inline-block;width:1em;height:1em;border-radius:50%;
+  border:1px solid currentColor;background:linear-gradient(90deg,#f8f4ea 50%,#12372a 50%);
+}
+[data-id=dark] .theme-sample {background:#12372a;}
+[data-id=light] .theme-sample {background:#f8f4ea;}
+:root[data-theme=dark] #panel {--page-side:#203a2e;}
+:root[data-theme=dark] :is(.pref-name input,.sign-fields input,.sign-fields select,.guide-controls-list kbd,.guide-chapters kbd,#panel .chip,#panel .card,.tabs button) {
+  background:var(--ui-wash);color:var(--ui-ink);border-color:var(--ui-rule);
+}
+:root[data-theme=dark] :is(.pref-choice[aria-pressed=true],#panel .chip.active,#panel .card.selected) {border-color:#bdd1b5;}
+:root[data-theme=dark] :is(#loading,#loading #loading-message,.obs-gesture,.obs-scale,.care-value>span,.care-book .care-subhead .care-return-tool) {color:var(--ui-muted);}
+:root[data-theme=dark] :is(#panel .book-plan,.world-photo-toggles [aria-pressed=true],.world-photo button:hover,.hud-utilities[open] summary,.hud-utilities summary:hover) {background:var(--ui-wash);color:var(--ui-ink);}
+:root[data-theme=dark] #panel .book-plan button:hover {background:var(--ui-leaf);}
+:root[data-theme=dark] #panel-body .seed-notes p {color:var(--ui-ink);}
+:root[data-theme=dark] #game[data-contrast=high] #panel {--page-light:#ecefdc;--page-line:#a8b6a4;}
+:root[data-theme=dark] #game[data-contrast=high] #hud .hotbar {background:var(--ui-paper);}
+:root[data-theme=dark] #game[data-contrast=high] #hud .hotbar button:not([aria-pressed=true]) {color:var(--ui-ink);}

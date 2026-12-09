@@ -1,0 +1,2414 @@
+{
+  "date": "2026-11-24",
+  "reachableJsModules": {
+    "before": 529,
+    "final": 531,
+    "entry": "src/entry.js",
+    "scope": "local source files reachable through static, dynamic and worker imports"
+  },
+  "hardware": "Apple M1, 8 GB, macOS, Chrome 157, WebGL2 ANGLE/Metal",
+  "fixtureSHA256": "ba6844ec9d7bf81369e9aa621f1f5ec097588d822439a8da66da8c17e57a11e8",
+  "finalStandaloneSHA256": "95795fc9b21339056e80a696ee52c82aae454877c28e312a1c5ddf85465cf10e",
+  "method": {
+    "order": [
+      "before1",
+      "final1",
+      "final2",
+      "before2",
+      "before3",
+      "final3"
+    ],
+    "browser": "fresh visible Chrome process per run, separate profile, loopback production web",
+    "viewport": [
+      1280,
+      800
+    ],
+    "dpr": 1,
+    "quality": "auto",
+    "input": "after loading hides wait 400ms; W 2600ms, settle 900ms; RMB drag 840↔450 px six times with 18 pointer movements and 160ms rest, then 350ms settle",
+    "frames": "Intervals between animation callbacks with at least one WebGL draw, excluding first partial interval. p95 index=floor((n-1)*0.95), over100 counted at >100.5ms to tolerate nominal multiples around 100ms. FPS = draws-bearing frame intervals per second.",
+    "entry": "navigation start to loading overlay hidden",
+    "summary": "Median of three values from separate runs. HighestMax across all three is also retained."
+  },
+  "primary": {
+    "before": [
+      {
+        "tag": "base1",
+        "run": 1,
+        "ready": 7156,
+        "walk": {
+          "frames": 148,
+          "fps": 48.3,
+          "over100": 2,
+          "over50": 2,
+          "p95": 33.4,
+          "max": 200,
+          "shaderMs": 122,
+          "shaders": 7,
+          "textureMs": 13
+        },
+        "orbit": {
+          "frames": 189,
+          "fps": 24.7,
+          "over100": 10,
+          "over50": 16,
+          "p95": 99,
+          "max": 700,
+          "shaderMs": 486,
+          "shaders": 28,
+          "textureMs": 128
+        },
+        "over100": 12,
+        "err": []
+      },
+      {
+        "tag": "base2",
+        "run": 1,
+        "ready": 6340,
+        "walk": {
+          "frames": 148,
+          "fps": 40.9,
+          "over100": 4,
+          "over50": 5,
+          "p95": 33.7,
+          "max": 366.8,
+          "shaderMs": 218,
+          "shaders": 10,
+          "textureMs": 7
+        },
+        "orbit": {
+          "frames": 166,
+          "fps": 28.1,
+          "over100": 9,
+          "over50": 13,
+          "p95": 83.5,
+          "max": 466.6,
+          "shaderMs": 420,
+          "shaders": 26,
+          "textureMs": 127
+        },
+        "over100": 13,
+        "err": []
+      },
+      {
+        "tag": "base3",
+        "run": 1,
+        "ready": 6413,
+        "walk": {
+          "frames": 130,
+          "fps": 36.3,
+          "over100": 3,
+          "over50": 4,
+          "p95": 34.1,
+          "max": 500.1,
+          "shaderMs": 227,
+          "shaders": 9,
+          "textureMs": 15
+        },
+        "orbit": {
+          "frames": 182,
+          "fps": 32.3,
+          "over100": 8,
+          "over50": 10,
+          "p95": 50.1,
+          "max": 416.7,
+          "shaderMs": 423,
+          "shaders": 24,
+          "textureMs": 128
+        },
+        "over100": 11,
+        "err": []
+      }
+    ],
+    "final": [
+      {
+        "tag": "final1",
+        "run": 1,
+        "ready": 5323,
+        "walk": {
+          "frames": 177,
+          "fps": 47,
+          "over100": 1,
+          "over50": 3,
+          "p95": 49.4,
+          "max": 116.6,
+          "shaderMs": 67,
+          "shaders": 1,
+          "textureMs": 15
+        },
+        "orbit": {
+          "frames": 165,
+          "fps": 31,
+          "over100": 4,
+          "over50": 10,
+          "p95": 50.7,
+          "max": 533.5,
+          "shaderMs": 145,
+          "shaders": 1,
+          "textureMs": 111
+        },
+        "over100": 5,
+        "err": []
+      },
+      {
+        "tag": "final2",
+        "run": 1,
+        "ready": 5444,
+        "walk": {
+          "frames": 173,
+          "fps": 45.7,
+          "over100": 3,
+          "over50": 3,
+          "p95": 33.8,
+          "max": 150.7,
+          "shaderMs": 128,
+          "shaders": 2,
+          "textureMs": 7
+        },
+        "orbit": {
+          "frames": 163,
+          "fps": 31.8,
+          "over100": 3,
+          "over50": 10,
+          "p95": 50.8,
+          "max": 366.7,
+          "shaderMs": 208,
+          "shaders": 2,
+          "textureMs": 101
+        },
+        "over100": 6,
+        "err": []
+      },
+      {
+        "tag": "final3",
+        "run": 1,
+        "ready": 5147,
+        "walk": {
+          "frames": 168,
+          "fps": 46.2,
+          "over100": 1,
+          "over50": 5,
+          "p95": 34.2,
+          "max": 133.4,
+          "shaderMs": 194,
+          "shaders": 3,
+          "textureMs": 26
+        },
+        "orbit": {
+          "frames": 166,
+          "fps": 35.4,
+          "over100": 2,
+          "over50": 6,
+          "p95": 49.7,
+          "max": 216.8,
+          "shaderMs": 31,
+          "shaders": 1,
+          "textureMs": 69
+        },
+        "over100": 3,
+        "err": []
+      }
+    ]
+  },
+  "primarySummary": {
+    "before": {
+      "entryMedianMs": 6413,
+      "over100Median": 12,
+      "walk": {
+        "median": {
+          "frames": 148,
+          "fps": 40.9,
+          "over100": 3,
+          "over50": 4,
+          "p95": 33.7,
+          "max": 366.8,
+          "shaderMs": 218,
+          "shaders": 9,
+          "textureMs": 13
+        },
+        "highestMax": 500.1
+      },
+      "orbit": {
+        "median": {
+          "frames": 182,
+          "fps": 28.1,
+          "over100": 9,
+          "over50": 13,
+          "p95": 83.5,
+          "max": 466.6,
+          "shaderMs": 423,
+          "shaders": 26,
+          "textureMs": 128
+        },
+        "highestMax": 700
+      }
+    },
+    "final": {
+      "entryMedianMs": 5323,
+      "over100Median": 5,
+      "walk": {
+        "median": {
+          "frames": 173,
+          "fps": 46.2,
+          "over100": 1,
+          "over50": 3,
+          "p95": 34.2,
+          "max": 133.4,
+          "shaderMs": 128,
+          "shaders": 2,
+          "textureMs": 15
+        },
+        "highestMax": 150.7
+      },
+      "orbit": {
+        "median": {
+          "frames": 165,
+          "fps": 31.8,
+          "over100": 3,
+          "over50": 10,
+          "p95": 50.7,
+          "max": 366.7,
+          "shaderMs": 145,
+          "shaders": 1,
+          "textureMs": 101
+        },
+        "highestMax": 533.5
+      }
+    }
+  },
+  "previousBuildBeforeSavePrewarm": {
+    "before": [
+      {
+        "tag": "b1",
+        "run": 1,
+        "ready": 6764,
+        "walk": {
+          "frames": 147,
+          "fps": 40.1,
+          "over100": 3,
+          "over50": 4,
+          "p95": 33.6,
+          "max": 366.7,
+          "shaderMs": 226,
+          "shaders": 10,
+          "textureMs": 11
+        },
+        "orbit": {
+          "frames": 171,
+          "fps": 26.7,
+          "over100": 10,
+          "over50": 13,
+          "p95": 116.1,
+          "max": 449.2,
+          "shaderMs": 575,
+          "shaders": 26,
+          "textureMs": 146
+        },
+        "over100": 13,
+        "err": []
+      },
+      {
+        "tag": "b2",
+        "run": 1,
+        "ready": 6006,
+        "walk": {
+          "frames": 125,
+          "fps": 36.8,
+          "over100": 4,
+          "over50": 7,
+          "p95": 50,
+          "max": 333.4,
+          "shaderMs": 190,
+          "shaders": 10,
+          "textureMs": 11
+        },
+        "orbit": {
+          "frames": 179,
+          "fps": 19.8,
+          "over100": 12,
+          "over50": 15,
+          "p95": 183.3,
+          "max": 767.6,
+          "shaderMs": 645,
+          "shaders": 30,
+          "textureMs": 175
+        },
+        "over100": 16,
+        "err": []
+      },
+      {
+        "tag": "b3",
+        "run": 1,
+        "ready": 6478,
+        "walk": {
+          "frames": 153,
+          "fps": 41.3,
+          "over100": 3,
+          "over50": 6,
+          "p95": 34,
+          "max": 450.1,
+          "shaderMs": 128,
+          "shaders": 7,
+          "textureMs": 16
+        },
+        "orbit": {
+          "frames": 161,
+          "fps": 20.7,
+          "over100": 9,
+          "over50": 14,
+          "p95": 116.8,
+          "max": 750.7,
+          "shaderMs": 520,
+          "shaders": 30,
+          "textureMs": 118
+        },
+        "over100": 12,
+        "err": []
+      }
+    ],
+    "after": [
+      {
+        "tag": "a1",
+        "run": 1,
+        "ready": 5360,
+        "walk": {
+          "frames": 168,
+          "fps": 47.3,
+          "over100": 1,
+          "over50": 3,
+          "p95": 33.4,
+          "max": 116.8,
+          "shaderMs": 111,
+          "shaders": 2,
+          "textureMs": 22
+        },
+        "orbit": {
+          "frames": 172,
+          "fps": 33.9,
+          "over100": 2,
+          "over50": 9,
+          "p95": 50.4,
+          "max": 283.4,
+          "shaderMs": 63,
+          "shaders": 1,
+          "textureMs": 77
+        },
+        "over100": 3,
+        "err": []
+      },
+      {
+        "tag": "a2",
+        "run": 1,
+        "ready": 5491,
+        "walk": {
+          "frames": 163,
+          "fps": 45.3,
+          "over100": 2,
+          "over50": 5,
+          "p95": 34.2,
+          "max": 150.4,
+          "shaderMs": 118,
+          "shaders": 3,
+          "textureMs": 13
+        },
+        "orbit": {
+          "frames": 175,
+          "fps": 36.7,
+          "over100": 5,
+          "over50": 7,
+          "p95": 49.9,
+          "max": 233.4,
+          "shaderMs": 45,
+          "shaders": 1,
+          "textureMs": 71
+        },
+        "over100": 7,
+        "err": []
+      },
+      {
+        "tag": "a3",
+        "run": 1,
+        "ready": 5250,
+        "walk": {
+          "frames": 169,
+          "fps": 46.9,
+          "over100": 1,
+          "over50": 5,
+          "p95": 34.3,
+          "max": 116.7,
+          "shaderMs": 64,
+          "shaders": 1,
+          "textureMs": 12
+        },
+        "orbit": {
+          "frames": 172,
+          "fps": 36.7,
+          "over100": 3,
+          "over50": 5,
+          "p95": 49.1,
+          "max": 167.3,
+          "shaderMs": 30,
+          "shaders": 1,
+          "textureMs": 71
+        },
+        "over100": 4,
+        "err": []
+      }
+    ]
+  },
+  "firstFieldSyncCPU": {
+    "environment": "Node 26.8.1, separate original/final runs, native plant meshes created before timer, specimens not seeded for timing",
+    "source": "one sample per version per initial approach and subsequent revisit",
+    "nativePlants": 17,
+    "detailedPlants": 3,
+    "firstMs": {
+      "before": 300,
+      "after": 5.97
+    },
+    "revisitMs": {
+      "before": 230,
+      "after": 0.88
+    },
+    "afterIncrementalSteps": 46,
+    "stepBudgetMs": 3,
+    "stepP95Ms": 4.69,
+    "stepMaxMs": 6.41,
+    "totalTimeToDetail": null
+  },
+  "assets": {
+    "builds": {
+      "before": {
+        "main": {
+          "staticJS": 21,
+          "bytes": 17624669,
+          "embeddedWebPBytes": 14595624,
+          "embeddedWebPs": 32
+        },
+        "portal": {
+          "staticJS": 4,
+          "bytes": 714870,
+          "embeddedWebPBytes": 668384,
+          "embeddedWebPs": 28
+        },
+        "standaloneBytes": 49714216,
+        "separateImages": 0
+      },
+      "final": {
+        "main": {
+          "staticJS": 21,
+          "bytes": 3095866,
+          "embeddedWebPBytes": 0,
+          "embeddedWebPs": 0
+        },
+        "portal": {
+          "staticJS": 4,
+          "bytes": 47498,
+          "embeddedWebPBytes": 0,
+          "embeddedWebPs": 0
+        },
+        "standaloneBytes": 49779959,
+        "separateImages": 59
+      }
+    },
+    "uniqueOriginalWebPHashes": 59,
+    "verifiedAllWebPBytesMatch": true
+  },
+  "autosave": {
+    "node": "v26.8.1",
+    "bytes": 621735,
+    "warmups": 5,
+    "pairs": 30,
+    "samples": {
+      "before": [
+        {
+          "capture": 36.38870900000006,
+          "commit": 7.962374999999952,
+          "elapsed": 44.359459000000015
+        },
+        {
+          "capture": 35.420875000000024,
+          "commit": 9.01974999999993,
+          "elapsed": 44.446750000000065
+        },
+        {
+          "capture": 35.23866700000008,
+          "commit": 6.825124999999844,
+          "elapsed": 42.06845800000019
+        },
+        {
+          "capture": 35.260332999999946,
+          "commit": 9.055750000000216,
+          "elapsed": 44.32695799999988
+        },
+        {
+          "capture": 33.677209000000175,
+          "commit": 6.437833000000182,
+          "elapsed": 40.12262499999997
+        },
+        {
+          "capture": 36.54920900000002,
+          "commit": 6.875208000000157,
+          "elapsed": 43.431959000000006
+        },
+        {
+          "capture": 34.15887499999985,
+          "commit": 6.63841699999989,
+          "elapsed": 40.80704199999991
+        },
+        {
+          "capture": 34.28641599999992,
+          "commit": 8.070457999999917,
+          "elapsed": 42.36433299999999
+        },
+        {
+          "capture": 31.98241700000017,
+          "commit": 7.058916999999838,
+          "elapsed": 39.04887500000018
+        },
+        {
+          "capture": 32.30083300000001,
+          "commit": 7.081959000000097,
+          "elapsed": 39.39104100000009
+        },
+        {
+          "capture": 32.44179200000008,
+          "commit": 7.144166999999925,
+          "elapsed": 39.595792000000074
+        },
+        {
+          "capture": 37.94775000000004,
+          "commit": 6.805082999999968,
+          "elapsed": 44.76687500000003
+        },
+        {
+          "capture": 34.70987500000001,
+          "commit": 8.426249999999982,
+          "elapsed": 43.149167000000034
+        },
+        {
+          "capture": 36.84558399999992,
+          "commit": 7.586832999999842,
+          "elapsed": 44.44337499999983
+        },
+        {
+          "capture": 35.320124999999734,
+          "commit": 8.792417000000114,
+          "elapsed": 44.13012499999968
+        },
+        {
+          "capture": 36.34179099999983,
+          "commit": 7.706040999999914,
+          "elapsed": 44.06062500000007
+        },
+        {
+          "capture": 31.8415829999999,
+          "commit": 7.526499999999942,
+          "elapsed": 39.37612500000023
+        },
+        {
+          "capture": 36.857166000000234,
+          "commit": 7.184250000000247,
+          "elapsed": 44.050874999999905
+        },
+        {
+          "capture": 39.60745900000029,
+          "commit": 7.635874999999942,
+          "elapsed": 47.25400000000036
+        },
+        {
+          "capture": 32.930624999999964,
+          "commit": 7.437792000000172,
+          "elapsed": 40.3784999999998
+        },
+        {
+          "capture": 31.883290999999645,
+          "commit": 7.736249999999927,
+          "elapsed": 39.62608299999965
+        },
+        {
+          "capture": 31.551916999999776,
+          "commit": 7.418834000000061,
+          "elapsed": 38.977750000000015
+        },
+        {
+          "capture": 31.11795800000027,
+          "commit": 6.8702500000003965,
+          "elapsed": 37.995166000000154
+        },
+        {
+          "capture": 33.64825000000019,
+          "commit": 7.412832999999864,
+          "elapsed": 41.0663340000001
+        },
+        {
+          "capture": 33.92883299999994,
+          "commit": 7.915791000000354,
+          "elapsed": 41.851624999999785
+        },
+        {
+          "capture": 54.95791700000018,
+          "commit": 16.649167000000034,
+          "elapsed": 71.61658399999988
+        },
+        {
+          "capture": 70.10249999999996,
+          "commit": 17.22083300000031,
+          "elapsed": 87.33600000000024
+        },
+        {
+          "capture": 78.91208300000017,
+          "commit": 35.35266600000023,
+          "elapsed": 114.27687500000002
+        },
+        {
+          "capture": 56.11629200000016,
+          "commit": 19.33441700000003,
+          "elapsed": 75.46345900000006
+        },
+        {
+          "capture": 77.2846669999999,
+          "commit": 12.392165999999634,
+          "elapsed": 89.68674999999985
+        }
+      ],
+      "after": [
+        {
+          "capture": 3.8322910000000547,
+          "commit": 1.3807500000000346,
+          "elapsed": 42.565041000000065
+        },
+        {
+          "capture": 3.8346669999999676,
+          "commit": 1.2640830000000278,
+          "elapsed": 42.635042
+        },
+        {
+          "capture": 4.252166999999872,
+          "commit": 1.125250000000051,
+          "elapsed": 38.765041999999994
+        },
+        {
+          "capture": 3.912083000000166,
+          "commit": 1.1495840000000044,
+          "elapsed": 38.864500000000135
+        },
+        {
+          "capture": 3.9083340000001954,
+          "commit": 1.18100000000004,
+          "elapsed": 38.96766700000012
+        },
+        {
+          "capture": 4.386999999999944,
+          "commit": 1.343499999999949,
+          "elapsed": 46.604707999999846
+        },
+        {
+          "capture": 4.3468749999999545,
+          "commit": 1.3690420000000358,
+          "elapsed": 38.18962499999998
+        },
+        {
+          "capture": 4.339374999999791,
+          "commit": 1.467209000000139,
+          "elapsed": 39.07454199999984
+        },
+        {
+          "capture": 3.6976250000000164,
+          "commit": 0.8778339999998934,
+          "elapsed": 38.631541999999854
+        },
+        {
+          "capture": 4.206791000000067,
+          "commit": 1.2122910000000502,
+          "elapsed": 37.93891600000006
+        },
+        {
+          "capture": 4.102957999999944,
+          "commit": 1.0451669999999922,
+          "elapsed": 43.22716700000001
+        },
+        {
+          "capture": 4.1405419999998685,
+          "commit": 1.3322499999999309,
+          "elapsed": 40.865291999999954
+        },
+        {
+          "capture": 4.0587920000000395,
+          "commit": 1.0390419999998812,
+          "elapsed": 41.364709000000175
+        },
+        {
+          "capture": 4.419000000000096,
+          "commit": 1.2875409999999192,
+          "elapsed": 44.86983400000008
+        },
+        {
+          "capture": 4.634791999999834,
+          "commit": 1.2707080000000133,
+          "elapsed": 48.268041999999696
+        },
+        {
+          "capture": 4.6083340000000135,
+          "commit": 1.2549159999998665,
+          "elapsed": 46.51816699999972
+        },
+        {
+          "capture": 3.7618749999996908,
+          "commit": 1.4834169999999176,
+          "elapsed": 38.9343329999997
+        },
+        {
+          "capture": 4.825249999999869,
+          "commit": 1.8018750000001091,
+          "elapsed": 43.39149999999972
+        },
+        {
+          "capture": 5.203415999999834,
+          "commit": 1.332582999999886,
+          "elapsed": 42.11179099999981
+        },
+        {
+          "capture": 3.8222500000001673,
+          "commit": 1.4183330000000751,
+          "elapsed": 38.89604199999985
+        },
+        {
+          "capture": 4.1279169999997976,
+          "commit": 1.1560410000001866,
+          "elapsed": 42.362375000000156
+        },
+        {
+          "capture": 4.92574999999988,
+          "commit": 1.20575000000008,
+          "elapsed": 39.16270799999984
+        },
+        {
+          "capture": 5.207249999999931,
+          "commit": 1.1454589999998461,
+          "elapsed": 39.615957999999864
+        },
+        {
+          "capture": 4.110541000000012,
+          "commit": 1.0390000000002146,
+          "elapsed": 37.37850000000026
+        },
+        {
+          "capture": 4.248125000000073,
+          "commit": 1.0844170000000304,
+          "elapsed": 45.149167000000034
+        },
+        {
+          "capture": 3.984041000000161,
+          "commit": 1.0549580000001697,
+          "elapsed": 42.595582999999806
+        },
+        {
+          "capture": 8.691125000000284,
+          "commit": 2.5342500000001564,
+          "elapsed": 72.34316600000011
+        },
+        {
+          "capture": 13.437583999999788,
+          "commit": 1.4796249999999418,
+          "elapsed": 75.20895900000005
+        },
+        {
+          "capture": 11.81104200000027,
+          "commit": 3.598041000000194,
+          "elapsed": 89.44500000000016
+        },
+        {
+          "capture": 9.900041999999758,
+          "commit": 2.7085409999999683,
+          "elapsed": 65.4984999999997
+        }
+      ]
+    },
+    "summary": {
+      "before": {
+        "capture": {
+          "median": 35.25,
+          "p95": 77.28,
+          "max": 78.91
+        },
+        "commit": {
+          "median": 7.61,
+          "p95": 19.33,
+          "max": 35.35
+        },
+        "elapsed": {
+          "median": 43.29,
+          "p95": 89.69,
+          "max": 114.28
+        }
+      },
+      "after": {
+        "capture": {
+          "median": 4.25,
+          "p95": 11.81,
+          "max": 13.44
+        },
+        "commit": {
+          "median": 1.27,
+          "p95": 2.71,
+          "max": 3.6
+        },
+        "elapsed": {
+          "median": 42.24,
+          "p95": 75.21,
+          "max": 89.45
+        }
+      }
+    }
+  },
+  "photo": {
+    "finalComparison": {
+      "metrics": {
+        "before": {
+          "count": 10,
+          "ms": 75.09999996423721,
+          "drawImage": 0.949999988079071,
+          "jpeg": 5.899999976158142,
+          "write": 0.10000002384185791,
+          "worker": 0
+        },
+        "after": {
+          "count": 10,
+          "ms": 72.25,
+          "drawImage": 0.8000000715255737,
+          "jpeg": 5.300000011920929,
+          "write": 0.10000002384185791,
+          "worker": 2.700000047683716
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "label": "before",
+          "hostStart": 20.59619140625,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 3.9000000953674316,
+              "jpeg": 8.199999928474426,
+              "write": 0.10000002384185791,
+              "ms": 120.29999995231628
+            },
+            {
+              "drawImage": 2.100000023841858,
+              "jpeg": 15.100000023841858,
+              "write": 0.5,
+              "ms": 98.30000007152557
+            },
+            {
+              "drawImage": 0.9999998807907104,
+              "jpeg": 9.799999952316284,
+              "write": 0.09999990463256836,
+              "ms": 79
+            },
+            {
+              "drawImage": 0.8999999761581421,
+              "jpeg": 10,
+              "write": 0.09999990463256836,
+              "ms": 74
+            },
+            {
+              "drawImage": 1.0000001192092896,
+              "jpeg": 11.299999952316284,
+              "write": 0.10000002384185791,
+              "ms": 76.19999992847443
+            },
+            {
+              "drawImage": 0.7000000476837158,
+              "jpeg": 2.799999952316284,
+              "write": 0.10000002384185791,
+              "ms": 69.79999995231628
+            }
+          ],
+          "hostEnd": 20.14794921875
+        },
+        {
+          "run": 2,
+          "label": "after",
+          "hostStart": 19.0146484375,
+          "errors": [],
+          "captures": [
+            {
+              "sinceWarm": 2933.2999999523163,
+              "drawImage": 6.900000095367432,
+              "jpeg": 11.200000047683716,
+              "worker": 6.600000023841858,
+              "write": 0.49999988079071045,
+              "ms": 111
+            },
+            {
+              "sinceWarm": 3296.7999999523163,
+              "drawImage": 0.7999999523162842,
+              "jpeg": 2.899999976158142,
+              "worker": 2.899999976158142,
+              "write": 0.10000002384185791,
+              "ms": 67.39999997615814
+            },
+            {
+              "sinceWarm": 3612.0999999046326,
+              "drawImage": 0.8000000715255737,
+              "jpeg": 5.600000023841858,
+              "worker": 4,
+              "write": 0.10000002384185791,
+              "ms": 65.60000002384186
+            },
+            {
+              "sinceWarm": 3929.1999999284744,
+              "drawImage": 0.8999999761581421,
+              "jpeg": 2.600000023841858,
+              "worker": 2.1999999284744263,
+              "write": 0,
+              "ms": 71.5
+            },
+            {
+              "sinceWarm": 4245.199999928474,
+              "drawImage": 1,
+              "jpeg": 5,
+              "worker": 3,
+              "write": 0,
+              "ms": 73
+            },
+            {
+              "sinceWarm": 4579.299999952316,
+              "drawImage": 0.9999998807907104,
+              "jpeg": 8,
+              "worker": 3.200000047683716,
+              "write": 0.10000002384185791,
+              "ms": 75
+            }
+          ],
+          "hostEnd": 18.21240234375
+        },
+        {
+          "run": 3,
+          "label": "after",
+          "hostStart": 18.115234375,
+          "errors": [],
+          "captures": [
+            {
+              "sinceWarm": 2611.2999999523163,
+              "drawImage": 1.0999999046325684,
+              "jpeg": 3.5,
+              "worker": 8.5,
+              "write": 0.10000002384185791,
+              "ms": 78.5
+            },
+            {
+              "sinceWarm": 2940.399999976158,
+              "drawImage": 0.8000000715255737,
+              "jpeg": 8.5,
+              "worker": 2.600000023841858,
+              "write": 0.10000002384185791,
+              "ms": 73.60000002384186
+            },
+            {
+              "sinceWarm": 3258.100000023842,
+              "drawImage": 0.6999999284744263,
+              "jpeg": 2.899999976158142,
+              "worker": 2.3000000715255737,
+              "write": 0.10000002384185791,
+              "ms": 58.299999952316284
+            },
+            {
+              "sinceWarm": 3576.600000023842,
+              "drawImage": 0.7000000476837158,
+              "jpeg": 6.200000047683716,
+              "worker": 2.1999999284744263,
+              "write": 0.10000002384185791,
+              "ms": 54.799999952316284
+            },
+            {
+              "sinceWarm": 3907.5,
+              "drawImage": 0.8000000715255737,
+              "jpeg": 11.100000023841858,
+              "worker": 2.8000000715255737,
+              "write": 0.09999990463256836,
+              "ms": 75.69999992847443
+            },
+            {
+              "sinceWarm": 4240.399999976158,
+              "drawImage": 0.8000000715255737,
+              "jpeg": 2.5,
+              "worker": 2.299999952316284,
+              "write": 0.10000002384185791,
+              "ms": 77.39999997615814
+            }
+          ],
+          "hostEnd": 17.06494140625
+        },
+        {
+          "run": 4,
+          "label": "before",
+          "hostStart": 17.06494140625,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 12.799999952316284,
+              "jpeg": 8.300000071525574,
+              "write": 0.6999999284744263,
+              "ms": 110.70000004768372
+            },
+            {
+              "drawImage": 0.7999998331069946,
+              "jpeg": 3.3000000715255737,
+              "write": 0.10000002384185791,
+              "ms": 59
+            },
+            {
+              "drawImage": 1.0000001192092896,
+              "jpeg": 3,
+              "write": 0.10000002384185791,
+              "ms": 73
+            },
+            {
+              "drawImage": 0.9000000953674316,
+              "jpeg": 2.899999976158142,
+              "write": 0,
+              "ms": 62.799999952316284
+            },
+            {
+              "drawImage": 2.3000000715255737,
+              "jpeg": 7.799999952316284,
+              "write": 0.10000002384185791,
+              "ms": 103.30000007152557
+            },
+            {
+              "drawImage": 0.8999999761581421,
+              "jpeg": 4,
+              "write": 0.2999999523162842,
+              "ms": 83.60000002384186
+            }
+          ],
+          "hostEnd": 15.8662109375
+        }
+      ]
+    },
+    "priorToIdlePrewarm": {
+      "metrics": {
+        "before": {
+          "count": 10,
+          "ms": 68.14999997615814,
+          "drawImage": 1.050000011920929,
+          "jpeg": 6.449999988079071,
+          "write": 0.10000002384185791,
+          "worker": 0
+        },
+        "after": {
+          "count": 10,
+          "ms": 64.15000003576279,
+          "drawImage": 0.8500000834465027,
+          "jpeg": 5.600000023841858,
+          "write": 0.10000002384185791,
+          "worker": 3.199999988079071
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "label": "before",
+          "hostStart": 16.08349609375,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 6.599999904632568,
+              "jpeg": 10.599999904632568,
+              "write": 1.1999999284744263,
+              "ms": 144.60000002384186
+            },
+            {
+              "drawImage": 0.8999999761581421,
+              "jpeg": 3.899999976158142,
+              "write": 0.20000004768371582,
+              "ms": 72.69999992847443
+            },
+            {
+              "drawImage": 0.8000000715255737,
+              "jpeg": 3.299999952316284,
+              "write": 0.10000002384185791,
+              "ms": 57.200000047683716
+            },
+            {
+              "drawImage": 0.9000000953674316,
+              "jpeg": 3.399999976158142,
+              "write": 0.10000002384185791,
+              "ms": 59.5
+            },
+            {
+              "drawImage": 1.0999999046325684,
+              "jpeg": 9.699999928474426,
+              "write": 0.10000002384185791,
+              "ms": 77.29999995231628
+            },
+            {
+              "drawImage": 2.7000001668930054,
+              "jpeg": 6.899999976158142,
+              "write": 0.8999999761581421,
+              "ms": 101.60000002384186
+            }
+          ],
+          "hostEnd": 14.9267578125
+        },
+        {
+          "run": 2,
+          "label": "after",
+          "hostStart": 14.9267578125,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 27.300000071525574,
+              "jpeg": 10,
+              "worker": 66.80000007152557,
+              "write": 0.3999999761581421,
+              "ms": 202.5
+            },
+            {
+              "drawImage": 0.7999999523162842,
+              "jpeg": 5.5,
+              "worker": 3.299999952316284,
+              "write": 0.10000002384185791,
+              "ms": 61.799999952316284
+            },
+            {
+              "drawImage": 0.9000000953674316,
+              "jpeg": 5.700000047683716,
+              "worker": 7.600000023841858,
+              "write": 0.30000007152557373,
+              "ms": 70.20000004768372
+            },
+            {
+              "drawImage": 0.8000000715255737,
+              "jpeg": 10,
+              "worker": 3.5999999046325684,
+              "write": 0.09999990463256836,
+              "ms": 64
+            },
+            {
+              "drawImage": 0.7999999523162842,
+              "jpeg": 11.200000047683716,
+              "worker": 1.8000000715255737,
+              "write": 0,
+              "ms": 60.60000002384186
+            },
+            {
+              "drawImage": 1,
+              "jpeg": 5.399999976158142,
+              "worker": 5.900000095367432,
+              "write": 0.10000002384185791,
+              "ms": 64.30000007152557
+            }
+          ],
+          "hostEnd": 14.42529296875
+        },
+        {
+          "run": 3,
+          "label": "after",
+          "hostStart": 14.42529296875,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 11.600000023841858,
+              "jpeg": 12.5,
+              "worker": 97.29999995231628,
+              "write": 0.8000000715255737,
+              "ms": 224.29999995231628
+            },
+            {
+              "drawImage": 1.2999999523162842,
+              "jpeg": 6.300000071525574,
+              "worker": 2.899999976158142,
+              "write": 0.2999999523162842,
+              "ms": 70.29999995231628
+            },
+            {
+              "drawImage": 0.7999999523162842,
+              "jpeg": 7.399999976158142,
+              "worker": 4,
+              "write": 0.20000004768371582,
+              "ms": 80.5
+            },
+            {
+              "drawImage": 0.9000000953674316,
+              "jpeg": 4,
+              "worker": 2.700000047683716,
+              "write": 0.2999999523162842,
+              "ms": 67.10000002384186
+            },
+            {
+              "drawImage": 0.6999999284744263,
+              "jpeg": 5.300000071525574,
+              "worker": 2.8000000715255737,
+              "write": 0.10000002384185791,
+              "ms": 62.59999990463257
+            },
+            {
+              "drawImage": 1,
+              "jpeg": 2.5,
+              "worker": 3.100000023841858,
+              "write": 0,
+              "ms": 55.300000071525574
+            }
+          ],
+          "hostEnd": 13.40478515625
+        },
+        {
+          "run": 4,
+          "label": "before",
+          "hostStart": 13.40478515625,
+          "errors": [],
+          "captures": [
+            {
+              "drawImage": 7,
+              "jpeg": 20.700000047683716,
+              "write": 2.0999999046325684,
+              "ms": 193.5
+            },
+            {
+              "drawImage": 1.2999998331069946,
+              "jpeg": 7.300000071525574,
+              "write": 0.20000004768371582,
+              "ms": 70.5
+            },
+            {
+              "drawImage": 0.7000000476837158,
+              "jpeg": 6,
+              "write": 0.20000004768371582,
+              "ms": 65.79999995231628
+            },
+            {
+              "drawImage": 1.1999999284744263,
+              "jpeg": 9.100000023841858,
+              "write": 0.09999990463256836,
+              "ms": 63.89999997615814
+            },
+            {
+              "drawImage": 1.0000001192092896,
+              "jpeg": 7.199999928474426,
+              "write": 0.10000002384185791,
+              "ms": 63.799999952316284
+            },
+            {
+              "drawImage": 1.100000023841858,
+              "jpeg": 4.100000023841858,
+              "write": 0.09999990463256836,
+              "ms": 80.90000009536743
+            }
+          ],
+          "hostEnd": 12.7314453125
+        }
+      ]
+    }
+  },
+  "finalBrowserCompatibility": {
+    "chrome-web": {
+      "name": "chrome-web",
+      "viewport": [
+        1024,
+        768
+      ],
+      "delivery": "web",
+      "engine": "chrome",
+      "done": [
+        "portal, four catalog entries, 3D specimen open/close, playable garden",
+        "emulated standard gamepad notebook, world map and regional map",
+        "audio toggled, wildlife lens open/close, touch tool committed",
+        "three photos, readable album photo, PNG download",
+        "real page exit, portal return, reopened garden and all album photographs"
+      ],
+      "errors": [],
+      "external": [],
+      "events": [
+        {
+          "type": "pagehide",
+          "hidden": false,
+          "revision": 6,
+          "sends": 6,
+          "replies": 6
+        },
+        {
+          "type": "visibilitychange",
+          "hidden": true,
+          "revision": 6,
+          "sends": 6,
+          "replies": 6
+        }
+      ],
+      "checks": {
+        "pngBytes": 4171546,
+        "beforeLeaving": {
+          "starts": 1,
+          "sends": 5,
+          "replies": 5,
+          "photoMs": [
+            93.10000002384186,
+            72.20000004768372,
+            79.10000002384186
+          ],
+          "revision": 5,
+          "album": 3,
+          "sounds": [
+            "running"
+          ]
+        },
+        "afterReturn": {
+          "starts": 1,
+          "sends": 0,
+          "replies": 0,
+          "photoMs": [],
+          "revision": 6,
+          "album": 3,
+          "sounds": []
+        }
+      }
+    },
+    "webkit-file": {
+      "name": "webkit-file",
+      "viewport": [
+        390,
+        844
+      ],
+      "delivery": "file",
+      "engine": "webkit",
+      "done": [
+        "portal, four catalog entries, 3D specimen open/close, playable garden",
+        "emulated standard gamepad notebook, world map and regional map",
+        "audio toggled, wildlife lens open/close, touch tool committed",
+        "three photos, readable album photo, PNG download",
+        "real page exit, portal return, reopened garden and all album photographs"
+      ],
+      "errors": [],
+      "external": [],
+      "events": [
+        {
+          "type": "pagehide",
+          "hidden": false,
+          "revision": 5,
+          "sends": 5,
+          "replies": 5
+        },
+        {
+          "type": "visibilitychange",
+          "hidden": true,
+          "revision": 5,
+          "sends": 5,
+          "replies": 5
+        }
+      ],
+      "checks": {
+        "pngBytes": 4042296,
+        "beforeLeaving": {
+          "starts": 1,
+          "sends": 5,
+          "replies": 5,
+          "photoMs": [
+            150,
+            116,
+            105
+          ],
+          "revision": 5,
+          "album": 3,
+          "sounds": [
+            "running"
+          ]
+        },
+        "afterReturn": {
+          "starts": 1,
+          "sends": 0,
+          "replies": 0,
+          "photoMs": [],
+          "revision": 5,
+          "album": 3,
+          "sounds": []
+        }
+      }
+    },
+    "webkit-web": {
+      "name": "webkit-web",
+      "viewport": [
+        1024,
+        768
+      ],
+      "delivery": "web",
+      "engine": "webkit",
+      "done": [
+        "portal, four catalog entries, 3D specimen open/close, playable garden",
+        "emulated standard gamepad notebook, world map and regional map",
+        "audio toggled, wildlife lens open/close, touch tool committed",
+        "three photos, readable album photo, PNG download",
+        "real page exit, portal return, reopened garden and all album photographs"
+      ],
+      "errors": [],
+      "external": [],
+      "events": [
+        {
+          "type": "pagehide",
+          "hidden": false,
+          "revision": 6,
+          "sends": 6,
+          "replies": 6
+        },
+        {
+          "type": "visibilitychange",
+          "hidden": true,
+          "revision": 6,
+          "sends": 6,
+          "replies": 6
+        }
+      ],
+      "checks": {
+        "pngBytes": 4224640,
+        "beforeLeaving": {
+          "starts": 1,
+          "sends": 5,
+          "replies": 5,
+          "photoMs": [
+            240,
+            131,
+            112
+          ],
+          "revision": 5,
+          "album": 3,
+          "sounds": [
+            "running"
+          ]
+        },
+        "afterReturn": {
+          "starts": 1,
+          "sends": 0,
+          "replies": 0,
+          "photoMs": [],
+          "revision": 6,
+          "album": 3,
+          "sounds": []
+        }
+      }
+    },
+    "chrome-file": {
+      "name": "chrome-file",
+      "viewport": [
+        390,
+        844
+      ],
+      "delivery": "file",
+      "engine": "chrome",
+      "done": [
+        "portal, four catalog entries, 3D specimen open/close, playable garden",
+        "emulated standard gamepad notebook, world map and regional map",
+        "audio toggled, wildlife lens open/close, touch tool committed",
+        "three photos, readable album photo, PNG download",
+        "real page exit, portal return, reopened garden and all album photographs"
+      ],
+      "errors": [],
+      "external": [],
+      "events": [
+        {
+          "type": "pagehide",
+          "hidden": false,
+          "revision": 5,
+          "sends": 5,
+          "replies": 5
+        },
+        {
+          "type": "visibilitychange",
+          "hidden": true,
+          "revision": 5,
+          "sends": 5,
+          "replies": 5
+        }
+      ],
+      "checks": {
+        "pngBytes": 4010505,
+        "beforeLeaving": {
+          "starts": 1,
+          "sends": 5,
+          "replies": 5,
+          "photoMs": [
+            141.79999995231628,
+            87.39999997615814,
+            86
+          ],
+          "revision": 5,
+          "album": 3,
+          "sounds": [
+            "running"
+          ]
+        },
+        "afterReturn": {
+          "starts": 1,
+          "sends": 0,
+          "replies": 0,
+          "photoMs": [],
+          "revision": 5,
+          "album": 3,
+          "sounds": []
+        }
+      }
+    }
+  },
+  "trailEndpointRoundTrips": {
+    "before1": {
+      "rows": [
+        {
+          "from": "meadow",
+          "to": "coast",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": 3.715,
+            "z": -28,
+            "angle": 2.930772507083376,
+            "yaw": 6.072365160673169,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 2879,
+          "exitMs": 3065,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 585
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1202
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 253,
+              "triangles": 1265943,
+              "geometries": 217
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "meadow",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": -3.75,
+            "z": 27.6,
+            "angle": -0.376909270324821,
+            "yaw": 2.764683383264972,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 694,
+          "exitMs": 2481,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 422
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1272
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 202,
+              "triangles": 1065868,
+              "geometries": 197
+            }
+          }
+        },
+        {
+          "from": "meadow",
+          "to": "highland",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -1.1,
+            "z": -27.35,
+            "angle": -2.655560724249697,
+            "yaw": 0.4860319293400961,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 907,
+          "exitMs": 2939,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 555
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1484
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 219,
+              "triangles": 1095183,
+              "geometries": 197
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "meadow",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -4.5,
+            "z": 27.45,
+            "angle": 0.7509290623979402,
+            "yaw": 3.8925217159877334,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1016,
+          "exitMs": 1964,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 556
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1153
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 202,
+              "triangles": 1058432,
+              "geometries": 196
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "highland",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 5.05,
+            "z": -28.25,
+            "angle": 2.8794728123243205,
+            "yaw": 6.021065465914114,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 722,
+          "exitMs": 1888,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 442
+            },
+            {
+              "key": "switchRegion",
+              "ms": 960
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 218,
+              "triangles": 1085947,
+              "geometries": 194
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "coast",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 6.3,
+            "z": 27.700000000000003,
+            "angle": -0.18998828791871575,
+            "yaw": 2.9516043656710775,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1088,
+          "exitMs": 2127,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 643
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1043
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 250,
+              "triangles": 1264003,
+              "geometries": 215
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    "after1": {
+      "rows": [
+        {
+          "from": "meadow",
+          "to": "coast",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": 3.715,
+            "z": -28,
+            "angle": 2.930772507083376,
+            "yaw": 6.072365160673169,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1251,
+          "exitMs": 3382,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 460
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1438
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 254,
+              "triangles": 1266879,
+              "geometries": 217
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "meadow",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": -3.75,
+            "z": 27.6,
+            "angle": -0.376909270324821,
+            "yaw": 2.764683383264972,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 820,
+          "exitMs": 1802,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 493
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1076
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 204,
+              "triangles": 1085090,
+              "geometries": 204
+            }
+          }
+        },
+        {
+          "from": "meadow",
+          "to": "highland",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -1.1,
+            "z": -27.35,
+            "angle": -2.655560724249697,
+            "yaw": 0.4860319293400961,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1027,
+          "exitMs": 1961,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 513
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1063
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 222,
+              "triangles": 1121083,
+              "geometries": 199
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "meadow",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -4.5,
+            "z": 27.45,
+            "angle": 0.7509290623979402,
+            "yaw": 3.8925217159877334,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1009,
+          "exitMs": 2219,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 509
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1069
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 201,
+              "triangles": 1057852,
+              "geometries": 196
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "highland",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 5.05,
+            "z": -28.25,
+            "angle": 2.8794728123243205,
+            "yaw": 6.021065465914114,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 781,
+          "exitMs": 2518,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 435
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1342
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 219,
+              "triangles": 1095183,
+              "geometries": 195
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "coast",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 6.3,
+            "z": 27.700000000000003,
+            "angle": -0.18998828791871575,
+            "yaw": 2.9516043656710775,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 691,
+          "exitMs": 2159,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 387
+            },
+            {
+              "key": "switchRegion",
+              "ms": 991
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 252,
+              "triangles": 1264349,
+              "geometries": 216
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    "after2": {
+      "rows": [
+        {
+          "from": "meadow",
+          "to": "coast",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": 3.715,
+            "z": -28,
+            "angle": 2.930772507083376,
+            "yaw": 6.072365160673169,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1173,
+          "exitMs": 2406,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 469
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1137
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 254,
+              "triangles": 1266879,
+              "geometries": 217
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "meadow",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": -3.75,
+            "z": 27.6,
+            "angle": -0.376909270324821,
+            "yaw": 2.764683383264972,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1029,
+          "exitMs": 1991,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 619
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1132
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 204,
+              "triangles": 1085090,
+              "geometries": 203
+            }
+          }
+        },
+        {
+          "from": "meadow",
+          "to": "highland",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -1.1,
+            "z": -27.35,
+            "angle": -2.655560724249697,
+            "yaw": 0.4860319293400961,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 767,
+          "exitMs": 2102,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 517
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1154
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 221,
+              "triangles": 1097535,
+              "geometries": 198
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "meadow",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -4.5,
+            "z": 27.45,
+            "angle": 0.7509290623979402,
+            "yaw": 3.8925217159877334,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 900,
+          "exitMs": 2276,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 580
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1270
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 201,
+              "triangles": 1057852,
+              "geometries": 195
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "highland",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 5.05,
+            "z": -28.25,
+            "angle": 2.8794728123243205,
+            "yaw": 6.021065465914114,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 833,
+          "exitMs": 1739,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 539
+            },
+            {
+              "key": "switchRegion",
+              "ms": 880
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 219,
+              "triangles": 1095183,
+              "geometries": 195
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "coast",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 6.3,
+            "z": 27.700000000000003,
+            "angle": -0.18998828791871575,
+            "yaw": 2.9516043656710775,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 1117,
+          "exitMs": 1801,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 584
+            },
+            {
+              "key": "switchRegion",
+              "ms": 975
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 252,
+              "triangles": 1264349,
+              "geometries": 216
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    "before2": {
+      "rows": [
+        {
+          "from": "meadow",
+          "to": "coast",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": 3.715,
+            "z": -28,
+            "angle": 2.930772507083376,
+            "yaw": 6.072365160673169,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 981,
+          "exitMs": 2547,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 497
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1141
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 254,
+              "triangles": 1266879,
+              "geometries": 217
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "meadow",
+          "path": "estuary",
+          "nearEndStart": {
+            "x": -3.75,
+            "z": 27.6,
+            "angle": -0.376909270324821,
+            "yaw": 2.764683383264972,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 652,
+          "exitMs": 2091,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 369
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1179
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 203,
+              "triangles": 1066046,
+              "geometries": 201
+            }
+          }
+        },
+        {
+          "from": "meadow",
+          "to": "highland",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -1.1,
+            "z": -27.35,
+            "angle": -2.655560724249697,
+            "yaw": 0.4860319293400961,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 987,
+          "exitMs": 2975,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 599
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1492
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 219,
+              "triangles": 1095183,
+              "geometries": 198
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "meadow",
+          "path": "pass",
+          "nearEndStart": {
+            "x": -4.5,
+            "z": 27.45,
+            "angle": 0.7509290623979402,
+            "yaw": 3.8925217159877334,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 791,
+          "exitMs": 2126,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 524
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1235
+            }
+          ],
+          "arrived": {
+            "region": "meadow",
+            "place": "bridge",
+            "gl": {
+              "calls": 202,
+              "triangles": 1058432,
+              "geometries": 196
+            }
+          }
+        },
+        {
+          "from": "coast",
+          "to": "highland",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 5.05,
+            "z": -28.25,
+            "angle": 2.8794728123243205,
+            "yaw": 6.021065465914114,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 858,
+          "exitMs": 1917,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 453
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1057
+            }
+          ],
+          "arrived": {
+            "region": "highland",
+            "place": "bridge",
+            "gl": {
+              "calls": 218,
+              "triangles": 1085947,
+              "geometries": 194
+            }
+          }
+        },
+        {
+          "from": "highland",
+          "to": "coast",
+          "path": "headland",
+          "nearEndStart": {
+            "x": 6.3,
+            "z": 27.700000000000003,
+            "angle": -0.18998828791871575,
+            "yaw": 2.9516043656710775,
+            "pitch": 0.35,
+            "distance": 8
+          },
+          "enterMs": 938,
+          "exitMs": 1977,
+          "transitions": [
+            {
+              "key": "beginTrail",
+              "ms": 561
+            },
+            {
+              "key": "switchRegion",
+              "ms": 1012
+            }
+          ],
+          "arrived": {
+            "region": "coast",
+            "place": "bridge",
+            "gl": {
+              "calls": 251,
+              "triangles": 1260423,
+              "geometries": 216
+            }
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "trailEndpointSummary": {
+    "before": {
+      "n": 12,
+      "enterMedianMs": 922.5,
+      "exitMedianMs": 2126.5,
+      "beginTrailSyncMedianMs": 539.5,
+      "switchRegionSyncMedianMs": 1166.0
+    },
+    "after": {
+      "n": 12,
+      "enterMedianMs": 954.5,
+      "exitMedianMs": 2130.5,
+      "beginTrailSyncMedianMs": 511.0,
+      "switchRegionSyncMedianMs": 1104.0
+    }
+  },
+  "tests": {
+    "total": 838,
+    "passed": 838,
+    "failed": 0,
+    "skipped": 0,
+    "command": "npm test -- --test-concurrency=2"
+  },
+  "buildCommand": "npm run build"
+}

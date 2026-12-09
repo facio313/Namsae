@@ -1,0 +1,38 @@
+.bed-notebook {container-type:inline-size;min-width:0;color:var(--ui-ink)}
+.bed-spread,.bed-subject,.bed-work,.bed-chapter {min-width:0;display:grid;align-content:start}
+.bed-spread {gap:19px}
+.bed-subject {gap:12px}
+.bed-plate {display:flex;align-items:center;gap:clamp(12px,3cqw,24px)}
+.bed-plate-art {width:clamp(76px,22cqw,145px);height:clamp(85px,22cqw,145px);object-fit:contain;flex:none}
+.bed-plate small,.bed-chapter-head span,.bed-readings dt {color:var(--ui-muted);font-size:0.8125rem}
+.bed-plate small {font-style:italic}
+#panel-body .bed-plate h3 {margin:2px 0;font:700 clamp(1.4375rem,5cqw,2.125rem)/1.4 var(--ui-serif);letter-spacing:-.015em;word-break:keep-all}
+#panel-body .bed-plate p,#panel-body .bed-chapter-head p {margin:0;font-size:0.875rem;line-height:1.5}
+.bed-readings {display:flex;gap:clamp(26px,7cqw,52px);margin:0;padding-block:8px;border-block:1px solid var(--ui-rule)}
+.bed-readings dd {margin:2px 0 0;font:500 1.4375rem/1.35 var(--ui-numeric);font-variant-numeric:tabular-nums}
+.bed-links,.bed-chapters {display:flex;align-items:stretch;flex-wrap:wrap;gap:4px 6px}
+#panel .bed-links .action {min-height:44px;padding:6px 10px}
+.bed-chapters {border-bottom:1px solid var(--ui-ink)}
+.bed-chapters button {min-height:44px;padding:7px 7px 5px;border-bottom:3px solid transparent;color:var(--ui-muted);background:transparent;font:600 0.875rem/1.4 var(--ui-sans)}
+.bed-chapters button[aria-pressed="true"] {border-color:var(--ui-accent);color:var(--ui-ink)}
+.bed-chapter {gap:10px;padding-block:12px}
+.bed-chapter>.action {justify-self:start}
+.bed-chapter-head {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 10px}
+#panel-body .bed-chapter-head h4,#panel-body .bed-chapter .specimen h3 {margin:0;font:700 1.125rem/1.5 var(--ui-serif)}
+#panel-body .bed-chapter .entry {margin:0}
+#panel-body .bed-chapter .specimen {margin:0;padding:9px 0;background:transparent;border:0;border-block-start:1px solid var(--ui-rule);border-radius:0}
+#panel-body .bed-chapter>.specimen:first-child {border-block-start:0}
+#panel-body .bed-chapter .specimen p {margin-block:4px 7px}
+#panel .bed-chapter :is(button,summary) {min-height:44px}
+#panel .bed-chapter summary {padding-block:10px}
+#panel :is([data-water-visit],.manual-water) summary {cursor:pointer;padding-block:8px}
+#panel .manual-water label {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+#panel .manual-water input {width:6.5rem;max-width:100%;min-height:44px;padding:.3rem .5rem;font:inherit}
+#panel .bed-chapter select,#panel .bed-chapter input {min-width:0;max-width:100%;min-height:44px;font-size:1rem}
+@container(min-width:40rem){
+ .bed-spread {grid-template-columns:minmax(190px,.85fr) minmax(0,1.75fr);gap:26px}
+ .bed-subject {border-right:1px solid var(--ui-rule);padding-right:22px}
+ .bed-plate {flex-direction:column;align-items:start}
+ .bed-plate-art {align-self:center;width:150px;height:150px}
+ .bed-links {align-items:start}
+}

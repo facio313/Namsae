@@ -1,0 +1,39 @@
+@font-face {
+  font-family:"Namsae Sans";
+  src:url('/fonts/namsae-sans.woff2') format('woff2');
+  font-style:normal;
+  font-weight:400 700;
+  font-display:swap;
+}
+:root {
+  --ui-paper:#faf8f1;
+  --ui-ink:#25392e;
+  --ui-muted:#526156;
+  --ui-rule:#cbd0c1;
+  --ui-accent:#854d35;
+  --ui-wash:#e8ede2;
+  --ui-leaf:#345a45;
+  --ui-cover:#2e4a3d;
+  --ui-on-cover:#fffcf1;
+  --ui-cover-muted:#dce6d8;
+  --ui-straw:#eee5d4;
+  --ui-control-radius:8px;
+  --ui-ginkgo:#ded4b1;
+  --ui-art-saturation:.72;
+  --ui-sans:"Namsae Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --ui-serif:var(--ui-sans);
+  --ui-numeric:var(--ui-sans);
+  --ink:var(--ui-ink);
+  --paper:var(--ui-paper);
+  font-family:var(--ui-sans);
+  font-synthesis:style;
+}
+input,select,textarea {font-family:inherit;}
+#panel .sheet-heading #toast {
+  position:static;inset:auto;display:none;width:100%;max-width:none;margin:5px 0 0;
+  padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;
+  color:var(--ui-on-cover);font:600 0.875rem/1.45 var(--ui-sans);text-align:start;
+  white-space:normal;word-break:keep-all;overflow-wrap:anywhere;transform:none;transition:none;
+}
+#panel .sheet-heading #toast.show {display:block;opacity:1;transform:none}
+#panel .sheet-heading>div:has(#toast.show) {display:block}

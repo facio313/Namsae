@@ -1,0 +1,107 @@
+.plant-care .care-macro-launch {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 12px;min-height:44px;
+  border:1px solid #d5dfc1;border-radius:14px;background:#edeee3;color:#2e4837;
+  font-size:.875rem;font-weight:650;line-height:1.3;box-shadow:0 2px 0 #132d275c;
+}
+.care-macro-launch svg {width:16px;height:16px}
+.organ-workbench {
+  --care-paper:var(--ui-paper,#f8f5ed);--care-ink:var(--ui-ink,#25372f);--care-quiet:var(--ui-muted,#59675b);
+  --care-leaf:var(--ui-leaf,#405e42);--care-rule:var(--ui-rule,#c8cdba);--care-accent:var(--ui-accent,#a24f2e);
+  --care-sans:var(--ui-sans,"Apple SD Gothic Neo","Malgun Gothic",sans-serif);
+  position:fixed;inset:0;margin:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none;
+  background:var(--care-paper);color:var(--care-ink);border:0;border-radius:0;box-shadow:none;
+  font:400 .94rem/1.5 var(--care-sans);word-break:keep-all;overflow-wrap:anywhere;overflow:hidden;
+}
+.organ-workbench *,.organ-workbench *::before,.organ-workbench *::after {box-sizing:border-box}
+.organ-workbench [hidden] {display:none!important}
+.organ-workbench :is(h2,h3,p) {margin:0;color:inherit}
+.organ-workbench svg {width:18px;height:18px;stroke-width:1.65;flex:none;vertical-align:middle}
+.organ-workbench button {font:inherit;line-height:1.4;cursor:pointer;touch-action:manipulation;
+  background:transparent;color:inherit;border:0;-webkit-tap-highlight-color:transparent}
+.organ-workbench button:disabled {opacity:.48;cursor:default}
+.organ-workbench :is(button,select,input,canvas):focus-visible {outline:2px solid var(--care-accent);outline-offset:-2px}
+.organ-workbench[open] {display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,29vw,395px)}
+.organ-workbench::backdrop {background:#24332b}
+.organ-view {position:relative;isolation:isolate;min-width:0;min-height:0;background:#222e27;overflow:hidden}
+.organ-canvas,.organ-canvas canvas {display:block;width:100%;height:100%}
+.organ-canvas canvas {touch-action:none}
+.organ-view-head,.organ-view-foot {
+  position:absolute;left:max(env(safe-area-inset-left),16px);right:16px;display:flex;
+  align-items:center;justify-content:space-between;gap:8px;pointer-events:none;
+}
+.organ-view-head {top:max(env(safe-area-inset-top),16px)}
+.organ-view-foot {bottom:max(env(safe-area-inset-bottom),16px)}
+.organ-view :is(button,.organ-optics) {pointer-events:auto}
+.organ-workbench .organ-return,.organ-scale,.organ-hint,.organ-optics {
+  display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:12px;
+  background:#22332ce8;color:#f4f4e8;border:1px solid #d5e1ce55;
+}
+.organ-workbench .organ-return {min-height:42px;font-weight:600}
+.organ-scale {font-variant-numeric:tabular-nums;font-weight:600}
+.organ-hint {font-size:.78rem}
+.organ-optics {padding:0;gap:0}
+.organ-optics button {width:42px;height:42px;display:grid;place-items:center}
+.organ-optics button+button {border-left:1px solid #dae0cc45}
+.organ-panel {
+  padding:max(env(safe-area-inset-top),32px) max(env(safe-area-inset-right),22px) max(env(safe-area-inset-bottom),22px) 22px;
+  background:var(--care-paper);color:var(--care-ink);overflow:auto;overscroll-behavior:contain;min-height:0;min-width:0;
+}
+.organ-panel header {margin-bottom:18px}
+.organ-place {color:var(--care-quiet);font-size:.83rem}
+.organ-name {font-size:1.6rem;line-height:1.3;letter-spacing:-.035em}
+.organ-picker,.organ-plant-picker,.organ-level {
+  display:block;font-size:.84rem;font-weight:600;color:var(--care-quiet)
+}
+.organ-plant-picker {margin-top:8px}
+.organ-picker,.organ-plant-picker {position:relative}
+.organ-picker::after,.organ-plant-picker::after {
+  content:"";width:6px;height:6px;position:absolute;right:14px;bottom:19px;transform:rotate(45deg);
+  border:solid var(--care-quiet);border-width:0 1.5px 1.5px 0;pointer-events:none;
+}
+.organ-panel select {
+  appearance:none;-webkit-appearance:none;display:block;width:100%;height:42px;margin:5px 0;padding:6px 30px 6px 10px;
+  border:1px solid var(--care-rule);border-radius:7px;background:var(--care-paper);color:var(--care-ink);font:inherit;
+}
+.organ-empty,.organ-impact,.organ-scar {color:var(--care-quiet);font-size:.875rem}
+.organ-panel .organ-empty {margin:12px 0}
+.organ-detail {border-top:1px solid var(--care-rule);margin-top:18px;padding-top:14px}
+.organ-heading {display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.organ-heading h3 {font-size:1.15rem}
+.organ-condition {border-left:5px solid #7f9d64;padding-left:7px;font-size:.84rem}
+.organ-condition[data-condition=yellow] {border-color:#bc9e3e}
+.organ-condition[data-condition=rot] {border-color:#9d725f}
+.organ-condition[data-condition=branch] {border-color:#887657}
+.organ-panel .organ-scar {margin:6px 0 2px}
+.organ-workbench .organ-resume {
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--care-rule);border-radius:7px;
+  min-height:40px;margin:6px 0 0;padding:5px 10px;color:var(--care-ink);background:var(--care-paper);
+}
+.organ-method {display:flex;margin:14px 0 12px;gap:4px}
+.organ-method button {flex:1;padding:6px;min-height:40px;border:1px solid var(--care-rule);border-radius:7px;font-size:.875rem}
+.organ-method button[aria-pressed=true] {background:var(--ui-cover,#3b5142);color:var(--ui-on-cover,#fff)}
+.organ-level output {float:right;font-weight:500;font-variant-numeric:tabular-nums;color:var(--care-ink)}
+.organ-level input {display:block;width:100%;margin:0;min-height:33px;accent-color:var(--care-leaf)}
+.organ-workbench .organ-cut {
+  display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:44px;margin:12px 0 0;padding:7px;
+  background:var(--ui-cover,#3b5142);color:var(--ui-on-cover,#fff);border-radius:8px;font-weight:650;
+}
+.organ-panel .organ-result:not(:empty) {margin-top:12px;color:var(--care-ink);font-weight:600}
+@media(max-width:760px) and (orientation:portrait) {
+  .organ-workbench[open] {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  .organ-panel {max-height:48dvh;padding:10px max(env(safe-area-inset-right),16px) max(env(safe-area-inset-bottom),12px) max(env(safe-area-inset-left),16px)}
+  .organ-panel header {margin-bottom:6px}
+  .organ-panel header:has(.organ-plant-picker[hidden]) {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 8px}
+  .organ-panel header:has(.organ-plant-picker[hidden]) .organ-name {order:-1}
+  .organ-name {font-size:1.2rem}
+  .organ-detail {margin-top:8px;padding-top:7px}
+  .organ-method {margin:6px 0}
+  .organ-workbench .organ-cut {margin-top:6px}
+  .organ-view-head,.organ-view-foot {left:max(env(safe-area-inset-left),10px);right:10px}
+  .organ-view-foot {bottom:10px}
+}
+@media(max-width:390px) {
+  .plant-care .care-macro-launch {padding:5px 7px;font-size:.78rem}
+}
+@media(max-height:450px) and (orientation:landscape) {
+  .organ-panel {padding:10px 14px}
+}

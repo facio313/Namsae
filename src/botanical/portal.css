@@ -1,0 +1,167 @@
+@font-face{
+  font-family:"남새 명조";src:url('/fonts/botanical-title.woff2') format('woff2');
+  font-style:normal;font-weight:700;font-display:swap;
+}
+:root{
+  --b-paper:#f8f4ea;--b-surface:#fcfaf4;--b-ink:#173c29;--b-muted:#565f50;
+  --b-rule:#c9c8b8;--b-wash:#e9ebdf;--b-action:#1c432e;--b-on-action:#fff8e8;
+  --b-serif:"남새 명조","AppleMyungjo","Batang",serif;
+  --b-sans:"Namsae Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+:root[data-theme=dark]{
+  --b-paper:#0b231a;--b-surface:#112d22;--b-ink:#f4eedb;--b-muted:#c1c9b9;
+  --b-rule:#536759;--b-wash:#2b4537;--b-action:#f2ead4;--b-on-action:#163425;
+}
+body:has(#botanical:not([hidden])){margin:0;background:var(--b-paper);color:var(--b-ink);overflow:visible;}
+#botanical {min-height:100vh;min-height:100dvh;background:var(--b-paper);color:var(--b-ink);font:400 1rem/1.55 var(--b-sans);word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%;}
+#botanical *,#botanical *::before,#botanical *::after{box-sizing:border-box;}
+:where(#botanical) :where(h1,h2,h3,h4,p,figure,ul,dl,dd){margin:0;}
+:where(#botanical) :where(h1,h2,h3){font-family:var(--b-serif);letter-spacing:-.045em;line-height:1.28;color:var(--b-ink);}
+:where(#botanical) a{color:inherit;text-decoration:none;}
+:where(#botanical) :where(button,input,select,textarea){font:inherit;}
+:where(#botanical) :where(button){color:inherit;background:none;border:0;cursor:pointer;}
+:where(#botanical) :where(svg){display:inline-block;width:1.16em;height:1.16em;vertical-align:middle;stroke-width:1.55;flex:none;}
+:where(#botanical) :where(img){display:block;max-width:100%;}
+#botanical [hidden]{display:none!important;}
+#botanical :is(button,a,input,select,textarea,summary):focus-visible{outline:2px solid currentColor;outline-offset:3px;}
+#bot-view:focus{outline:0;}
+.b-bound{width:min(1184px,calc(100% - clamp(40px,8vw,128px)));margin-inline:auto;}
+.b-head{position:relative;z-index:5;}
+.b-mainbar,.b-detailbar{min-height:78px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:1px solid var(--b-ink);}
+.b-brand{display:inline-flex;gap:19px;align-items:center;justify-self:start;font:700 2.25rem/1.15 var(--b-serif);letter-spacing:-.075em;white-space:nowrap;}
+.b-brand small{border-left:1px solid var(--b-rule);padding-left:16px;font:600 .82rem/1 Georgia,serif;letter-spacing:.075em;}
+#botanical .b-nav,#botanical .b-footer nav,#botanical .b-pop nav{position:static;inset:auto;display:flex;gap:clamp(16px,3.2vw,49px);align-items:center;margin:0;padding:0;background:none;border:0;}
+.b-nav>a{position:relative;display:grid;align-items:center;min-height:57px;padding:0 3px;font-weight:600;}
+.b-nav>a[aria-current]::after{content:"";height:3px;position:absolute;inset:auto 4px 0;background:currentColor;}
+.b-utilities{display:flex;gap:7px;align-items:center;justify-content:flex-end;}
+#botanical .b-icon-button,.b-detailbar>a:first-child{display:grid;place-items:center;width:41px;height:42px;padding:0;border:0;background:transparent;border-radius:4px;}
+.b-icon-button svg,.b-detailbar>a:first-child svg{width:22px;height:22px;}
+.b-icon-button:hover,.b-nav a:hover,.b-my:hover{color:var(--b-muted);}
+.b-my{border-left:1px solid var(--b-rule);padding:0 4px 0 19px;margin-left:6px;font-weight:600;}
+.b-my[aria-current]{text-decoration:underline!important;text-underline-offset:6px;}
+#botanical .b-menu-button,.b-detailbar{display:none;}
+.b-pop{position:absolute;right:0;top:calc(100% + 7px);padding:16px;min-width:228px;background:var(--b-surface);border:1px solid var(--b-rule);border-radius:6px;box-shadow:0 10px 25px #10271e24;}
+.b-pop strong{display:block;font:700 1rem/1.5 var(--b-serif);margin-bottom:9px;}
+.b-theme-list{display:flex;gap:6px;}
+#botanical .b-theme-list button{display:flex;align-items:center;gap:5px;min-height:40px;padding:5px 10px;border:1px solid var(--b-rule);border-radius:4px;color:var(--b-ink);background:var(--b-surface);font-size:.875rem;}
+#botanical .b-theme-list [aria-pressed=true]{color:var(--b-on-action);background:var(--b-action);border-color:var(--b-action);}
+#botanical .b-pop nav{align-items:stretch;flex-direction:column;gap:0;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--b-rule);}
+.b-pop nav a{padding:8px 5px;}
+.b-hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 69% 45%,#fffaf078,transparent 66%);}
+.b-hero-inner{position:relative;min-height:clamp(445px,39.2vw,570px);display:flex;align-items:center;}
+.b-hero-copy{position:relative;z-index:1;padding:50px 0 46px 1.5%;width:52%;}
+#botanical .b-kicker,.b-plate{font:700 .8rem/1.45 Georgia,serif;text-transform:uppercase;letter-spacing:.22em;}
+#botanical .b-kicker{margin:0 0 clamp(22px,2.2vw,35px);color:#405d49;}
+#botanical .b-hero h1{margin:0;font:700 clamp(3rem,5.1vw,4.9rem)/1.22 var(--b-serif);letter-spacing:-.075em;}
+.b-hero-rule,.b-story-banner>div>span{display:block;width:38px;height:2px;margin:23px 0;background:#ab734e;}
+#botanical .b-intro{color:var(--b-muted);line-height:1.65;font-size:clamp(1rem,1.4vw,1.18rem);}
+.b-hero-links{display:flex;align-items:center;gap:31px;margin-top:30px;}
+#botanical .b-solid,#botanical .b-story-banner a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:43px;padding:8px 21px;border-radius:5px;font-weight:600;}
+#botanical .b-solid{background:var(--b-action);color:var(--b-on-action);border:1px solid var(--b-action);}
+.b-solid svg,.b-section-title svg{width:1.1em;}
+.b-story-link{border-bottom:1px solid var(--b-muted);font-size:.94rem;}
+#botanical .b-olive-art{position:absolute;right:0;top:2%;height:94%;width:53%;object-fit:contain;object-position:70% 50%;pointer-events:none;}
+#botanical :is(.b-daisy-art,.b-leaf-art,.b-forest,.b-mobile-olive){display:none;}
+.b-plate{position:absolute;right:1%;bottom:5%;display:flex;align-items:center;gap:10px;font-size:.65rem;color:var(--b-muted);letter-spacing:.16em;}
+.b-plate:before{content:"";width:34px;border-top:1px solid var(--b-rule);}
+.b-search-band{background:var(--b-surface);border-block:1px solid color-mix(in srgb,var(--b-rule) 36%,transparent);}
+.b-search-row{display:flex;align-items:center;gap:clamp(16px,3.2vw,48px);padding:22px 0;}
+.b-search-form{display:flex;align-items:center;gap:12px;flex:1;padding:0 17px;border:1px solid var(--b-rule);border-radius:6px;min-height:47px;min-width:0;}
+.b-search-form svg{width:21px;height:21px;}
+.b-search-form:focus-within{outline:2px solid var(--b-ink);outline-offset:1px;}
+#botanical .b-search-form input{width:100%;min-width:0;min-height:44px;background:transparent;border:0;color:var(--b-ink);outline:none;padding:3px 0;}
+#botanical input::placeholder,#botanical textarea::placeholder{color:var(--b-muted);opacity:.95;}
+.b-quick-tags{display:flex;gap:10px;}
+.b-quick-tags a{padding:6px 16px;border:1px solid var(--b-rule);border-radius:25px;font-size:.9rem;white-space:nowrap;}
+.b-quick-tags a:hover{background:var(--b-wash);}
+.b-feature{padding:clamp(32px,3.5vw,55px) 0 clamp(36px,4vw,60px);}
+.b-section-title{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:clamp(17px,2vw,28px);}
+#botanical .b-section-title h2,#botanical .b-story-banner h2{font:700 clamp(1.62rem,2.8vw,2.5rem)/1.25 var(--b-serif);letter-spacing:-.05em;}
+.b-section-title>a{display:flex;align-items:center;gap:7px;min-height:36px;font-weight:600;font-size:.93rem;}
+.b-home-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,29px);}
+.b-home-grid .bp-card-media{aspect-ratio:.91;}
+:root[data-theme=dark] .b-home-grid .bp-card-media{aspect-ratio:.98;}
+.b-home-grid [data-bot-art=monstera-home]{object-position:center 72%;}
+.b-story-banner{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;min-height:clamp(195px,22vw,280px);border-radius:8px;background:#1b402b;color:#f6efdc;}
+#botanical .b-banner-art{position:absolute;left:0;bottom:-3%;width:55%;height:103%;object-fit:contain;object-position:left bottom;pointer-events:none;}
+.b-story-banner>div{position:relative;width:45%;padding:24px 4% 26px 0;}
+.b-story-banner>div>span{margin:0 0 13px;}
+#botanical .b-story-banner h2{color:#f6efdc;}
+#botanical .b-story-banner p{margin:9px 0 18px;color:#dfdfcb;}
+#botanical .b-story-banner a{color:#f6efdc;border:1px solid #a6b69c;font-size:.9rem;min-height:38px;font-weight:500;}
+#botanical .b-footer{position:relative;margin-top:32px;display:flex;align-items:center;gap:28px;min-height:75px;border-top:1px solid var(--b-ink);}
+#bot-footer-theme{top:auto;bottom:calc(100% + 5px);z-index:3;}
+.b-footer .b-brand{font-size:1.55rem;}
+#botanical .b-footer nav{margin-left:auto;gap:0;flex-wrap:wrap;}
+#botanical .b-footer :is(nav a,nav button,small){font:500 .8rem/1.4 var(--b-sans);color:var(--b-muted);}
+#botanical .b-footer :is(nav a,nav button){padding:3px 10px;border:0;background:transparent;}
+#botanical .b-footer nav>:not(:first-child){border-left:1px solid var(--b-rule);}
+#bot-status{position:fixed;z-index:20;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:90vw;width:max-content;padding:10px 17px;background:var(--b-action);color:var(--b-on-action);border:1px solid var(--b-rule);border-radius:5px;box-shadow:0 3px 16px #0002;font-size:.94rem;}
+:root[data-theme=dark] .b-hero{background:radial-gradient(at 95% 28%,#475643 0%,#293c2e 35%,#152a1e 77%);}
+:root[data-theme=dark] .b-hero-copy{margin-left:59%;width:41%;padding-left:3%;padding-block:31px;}
+:root[data-theme=dark] .b-hero h1{font-size:clamp(3rem,4.7vw,4.7rem);line-height:1.18;}
+:root[data-theme=dark] .b-title-break{display:block;}
+:root[data-theme=dark] #botanical .b-kicker{color:var(--b-ink);}
+:root[data-theme=dark] .b-hero-rule{background:#d7d5b9;margin:17px 0;}
+:root[data-theme=dark] #botanical :is(.b-olive-art,.b-plate){display:none;}
+:root[data-theme=dark] #botanical .b-leaf-art{display:block;position:absolute;left:calc((100vw - 100%)/-2);top:0;height:100%;width:53%;object-fit:cover;object-position:55% 45%;mask-image:linear-gradient(90deg,#000 75%,transparent);}
+:root[data-theme=dark] #botanical .b-daisy-art{display:block;position:absolute;left:31%;top:7%;width:24%;height:84%;object-fit:cover;box-shadow:0 4px 26px #00180e29;}
+:root[data-theme=dark] .b-search-band{background:#273e31;}
+:root[data-theme=dark] .b-story-banner{background:#123422;}
+:root[data-theme=dark] #botanical .b-forest{display:grid;place-items:center;position:relative;isolation:isolate;min-height:clamp(125px,15vw,210px);margin-top:28px;overflow:hidden;}
+.b-forest-art{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.b-forest:after{content:"";position:absolute;z-index:-1;inset:0;background:#07190c59;}
+#botanical .b-forest p{display:flex;align-items:center;gap:16px;color:#fff7df;font:700 clamp(1.25rem,2.1vw,1.9rem) var(--b-serif);}
+.b-forest p:after,.b-forest p:before{content:"";width:24px;border-top:1px solid currentColor;}
+@media(max-width:700px){
+  .b-bound{width:calc(100% - 36px);}
+  .b-mainbar,.b-detailbar{min-height:59px;}
+  .b-mainbar{display:flex;justify-content:space-between;}
+  .b-brand{font-size:1.85rem;}
+  #botanical .b-nav,#botanical .b-theme-button,.b-my,.b-brand small{display:none;}
+  #botanical .b-menu-button{display:grid;}
+  .b-utilities{gap:1px;}
+  .b-pop{max-width:100%;min-width:min(270px,100%);}
+  #botanical[data-page=plant] .b-mainbar,#botanical[data-page=write] .b-head{display:none;}
+  #botanical[data-page=plant] .b-detailbar{display:grid;grid-template-columns:1fr auto 1fr;}
+  .b-detailbar>a:first-child{justify-self:start;}.b-detailbar button{justify-self:end;}
+  .b-hero-inner{display:block;min-height:0;padding-bottom:clamp(160px,43vw,245px);}
+  .b-hero-copy{width:100%;padding:27px 5px 0;}
+  #botanical .b-kicker{font-size:.71rem;margin:0 0 16px;}
+  #botanical .b-hero h1{font-size:clamp(2.45rem,8.2vw,3.75rem);line-height:1.22;}
+  .b-hero-rule{width:28px;margin:13px 0;}
+  #botanical .b-intro{font-size:.94rem;line-height:1.5;}
+  .b-hero-links{margin-top:16px;gap:20px;}
+  #botanical .b-solid{min-height:40px;padding:6px 16px;}
+  #botanical .b-olive-art{display:none;}
+  :root:not([data-theme=dark]) #botanical .b-mobile-olive{display:block;position:absolute;right:0;bottom:0;width:100%;height:clamp(165px,47vw,255px);object-fit:contain;object-position:55% 100%;}
+  .b-plate{display:none;}
+  .b-search-row{gap:10px;padding:12px 0;flex-wrap:wrap;}
+  .b-search-form{min-height:42px;}.b-search-form input{font-size:1rem;}
+  .b-quick-tags{gap:5px;}.b-quick-tags a{padding:4px 10px;font-size:.82rem;}
+  .b-feature{padding:26px 0 29px;}
+  #botanical .b-section-title h2{font-size:1.55rem;}.b-section-title{margin-bottom:12px;}
+  .b-section-title>a{font-size:.82rem;}
+  .b-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+  :root[data-theme] .b-home-grid .bp-card-media{aspect-ratio:1.5;}
+  .b-home-grid>:nth-child(n+3){display:none;}
+  .b-story-banner{min-height:155px;justify-content:flex-start;}
+  .b-story-banner>div{padding:16px;width:61%;}
+  #botanical .b-banner-art{left:auto;right:-4%;width:53%;height:94%;object-position:bottom right;}
+  #botanical .b-story-banner h2{font-size:1.38rem;}
+  #botanical .b-story-banner p{font-size:.82rem;margin:6px 0 10px;}
+  .b-story-banner>div>span{width:24px;margin-bottom:7px;}
+  #botanical .b-footer{gap:8px;flex-wrap:wrap;padding:15px 0;min-height:64px;}
+  #botanical .b-footer :is(nav a,nav button){padding-inline:7px;}
+  .b-footer small{margin-left:auto;}
+  :root[data-theme=dark] .b-hero-inner{padding-bottom:0;min-height:370px;display:flex;align-items:flex-start;}
+  :root[data-theme=dark] .b-hero-copy{width:100%;margin-left:0;padding:27px 5px 40px;}
+  :root[data-theme=dark] .b-title-break{display:inline;}
+  :root[data-theme=dark] #botanical .b-daisy-art{inset:0 auto 0 calc((100vw - 100%)/-2);width:100vw;max-width:none;height:100%;object-fit:cover;object-position:52% 58%;z-index:-1;box-shadow:none;}
+  :root[data-theme=dark] .b-hero-inner:after{content:"";position:absolute;z-index:-1;inset:0 calc((100vw - 100%)/-2);background:linear-gradient(95deg,#081b0feb 4%,#081b0f94 50%,#081b0f1a 100%);pointer-events:none;}
+  :root[data-theme=dark] .b-hero-copy{z-index:2;}
+  :root[data-theme=dark] #botanical .b-leaf-art{display:none;}
+  :root[data-theme=dark] #botanical .b-forest{min-height:112px;margin-top:16px;}
+}
+@media(max-width:480px){.b-search-band{display:none;}.b-story-link{display:none;}.b-footer small{display:none;}}
+:root:not([data-theme=dark]) #botanical{background-image:url('/art/paper-grain.webp');}

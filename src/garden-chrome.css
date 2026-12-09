@@ -1,0 +1,127 @@
+/* Keep the garden in view. The name tag and notebook are the only permanent navigation. */
+#hud .hud-heading {
+  position:absolute;inset:var(--hud-top) var(--hud-right) auto var(--hud-left);
+  display:flex;align-items:flex-start;justify-content:space-between;gap:10px;pointer-events:none;
+}
+.hud-register,.hud-utilities {position:relative;pointer-events:auto;}
+.hud-register {min-width:0;max-width:100%;}
+#hud .location {position:static;max-width:none;text-shadow:none;}
+#hud .location h1 {margin:0;font:inherit;white-space:normal;overflow:visible;}
+#register-toggle,.pocket-book,.hud-utilities summary,#garden-facts,.hud-utilities .top-actions {
+  color:var(--ui-ink);background:var(--ui-paper);border:1px solid #6f80604d;
+  box-shadow:0 3px 9px #26332326;
+}
+#register-toggle {
+  display:flex;align-items:center;gap:8px;max-width:100%;min-height:52px;padding:4px 12px 4px 7px;
+  border-radius:12px;text-align:start;touch-action:manipulation;
+}
+.hud-imprint {flex:none;width:37px;height:43px;border-radius:8px;background:var(--ui-wash) url('/art/sprout-pal.webp') center / auto 92% no-repeat;}
+.hud-imprint,#loading::before {filter:saturate(var(--ui-art-saturation));}
+.register-identity {display:grid;min-width:0;gap:1px;}
+#region-name {font:700 clamp(1.25rem,1.65vw,1.5rem)/1.22 var(--ui-sans);letter-spacing:-.015em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+#register-glance {font:500 .8125rem/1.35 var(--ui-sans);font-variant-numeric:tabular-nums;color:var(--ui-muted);word-break:keep-all;overflow-wrap:anywhere;}
+#register-toggle[aria-expanded=true] #register-glance {display:none;}
+#register-toggle[aria-expanded=true] #region-name {display:block;-webkit-line-clamp:unset;line-clamp:unset;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;}
+.register-chevron {flex:none;display:grid;place-items:center;}
+.register-chevron svg {width:12px;height:12px;stroke-width:2.2;transform:rotate(90deg);}
+#register-toggle[aria-expanded=true] .register-chevron svg {transform:rotate(-90deg);}
+#garden-facts,.hud-utilities .top-actions {
+  position:absolute;top:calc(100% + 7px);z-index:3;border-radius:12px;
+  max-height:calc(100dvh - var(--hud-top) - 74px);overflow:auto;overscroll-behavior:contain;
+}
+#garden-facts {
+  left:0;width:min(278px,calc(100vw - var(--hud-left) - var(--hud-right)));padding:6px 12px;
+  max-height:calc(100dvh - var(--hud-top) - 100% - var(--hud-bottom) - 7px);
+  display:grid;grid-template-columns:auto minmax(0,1fr);
+}
+#garden-facts[hidden] {display:none;}
+#hud #garden-facts .climate {grid-column:1/-1;margin:0;padding:6px 3px;color:var(--ui-muted);font:500 .875rem/1.45 var(--ui-sans);}
+#garden-facts button {position:static;inset:auto;min-height:44px;border:0;border-radius:10px;background:transparent;color:inherit;text-shadow:none;}
+#garden-facts .wallet,#garden-facts .almanac {display:flex;align-items:center;margin:0;padding:4px;gap:6px;font:600 .9375rem/1.35 var(--ui-sans);}
+#garden-facts .wallet {min-width:44px;padding-inline-end:11px;overflow-wrap:anywhere;}
+#garden-facts .wallet svg {color:#886d43;width:17px;height:17px;}
+#garden-facts .almanac {justify-content:space-between;flex-wrap:wrap;width:100%;text-align:left;}
+#garden-facts .almanac > :is(.hud-day,.hud-weather) {display:flex;gap:2px 5px;align-items:center;width:auto;height:auto;border:0;border-radius:0;background:transparent;}
+#garden-facts .almanac .hud-day {flex-direction:column;align-items:start;}
+#garden-facts :is(#weather,#day,#temperature,#clock) {display:inline;margin:0;font:inherit;}
+#garden-facts #day,#garden-facts #temperature {font-size:.8125rem;}
+#garden-facts #weather-icon {display:grid;place-items:center;}
+#garden-facts .hud-weather {flex-wrap:wrap;}
+#garden-facts :is(#weather,#temperature,#clock) {white-space:nowrap;}
+#garden-facts .hud-weather svg {width:14px;height:14px;}
+#hud #garden-facts .objective {
+  display:flex;align-items:center;justify-content:space-between;gap:8px;grid-column:1/-1;
+  width:100%;max-width:none;margin:3px 0 4px;padding:8px 10px;background:var(--ui-wash);
+}
+#garden-facts .objective-copy {display:grid;text-align:start;gap:2px;}
+#garden-facts .objective small,#garden-facts #objective-hint {margin:0;max-width:none;color:var(--ui-muted);font:500 .8125rem/1.45 var(--ui-sans);}
+#garden-facts .objective strong {font:600 .9375rem/1.4 var(--ui-sans);}
+:is(.on-trail,.in-cottage) #hud #garden-facts :is(.wallet,.objective),
+:is(.on-island,.in-mist) #hud #garden-facts .objective {display:none;}
+:is(.on-island,.in-mist) #hud #garden-facts .objective:is([data-panel=cultivars],[data-panel=herbarium]) {display:flex;}
+:is(.on-trail,.in-cottage) #garden-facts .almanac {grid-column:1/-1;}
+#garden-facts button:hover,.hud-utilities .top-actions button:hover {background:var(--ui-wash);}
+#hud .hud-register #toast {
+  position:absolute;top:calc(100% + 8px);left:0;z-index:4;width:max-content;max-width:min(75vw,295px);
+  padding:7px 13px;border:0;border-radius:14px;background:#354a37;color:#fffdf4;
+  font:500 .875rem/1.5 var(--ui-sans);text-align:start;overflow-wrap:anywhere;transform:none;
+}
+#hud .hud-register:not([data-folded]) #toast {position:static;width:auto;margin:4px 0 0;}
+#hud .topbar {
+  position:static;flex:none;display:block;width:auto;height:auto;inset:auto;padding:0;margin:0;
+  background:transparent;border:0;box-shadow:none;
+}
+#hud .topbar nav {display:flex;align-items:center;gap:0;padding:0;margin:0;border:1px solid #aab5a6;border-radius:12px;background:var(--ui-paper);box-shadow:0 3px 9px #26332326;}
+#hud .topbar .pocket-book,.hud-utilities summary {
+  display:flex;align-items:center;justify-content:center;width:auto;min-width:46px;height:46px;gap:5px;
+  border:0;border-radius:10px 0 0 10px;box-shadow:none;padding:0 13px;font:600 1rem/1.25 var(--ui-sans);cursor:pointer;touch-action:manipulation;
+}
+#hud .topbar .pocket-book {background:var(--ui-cover);color:var(--ui-on-cover);}
+#hud .pocket-book svg {display:block;width:22px;height:22px;stroke:currentColor;stroke-width:1.65;fill:none;}
+#hud .pocket-book span {display:inline;}
+.hud-utilities summary {list-style:none;width:46px;padding:0;border-left:1px solid var(--ui-rule);border-radius:0 10px 10px 0;}
+.hud-utilities summary span {display:block;letter-spacing:1px;font:700 1.375rem/1 var(--ui-sans);}
+.hud-utilities summary::-webkit-details-marker {display:none;}
+#hud .topbar .pocket-book:hover{background:#233e30;}
+.hud-utilities summary:hover,.hud-utilities[open] summary {background:#edeee5;color:#354c35;}
+.hud-utilities .top-actions {
+  right:0;display:grid;gap:1px;width:max-content;min-width:167px;max-width:calc(100vw - 22px);
+  margin:0;padding:6px;z-index:4;
+}
+#hud .hud-utilities .top-actions button {
+  display:flex;align-items:center;justify-content:flex-start;gap:10px;width:100%;height:auto;min-height:44px;
+  padding:6px 10px;border:0;border-radius:12px;background:transparent;color:inherit;
+  font:600 .9375rem/1.4 var(--ui-sans);text-align:start;word-break:keep-all;
+}
+#hud .hud-utilities .top-actions button:hover {background:var(--ui-wash);}
+.hud-utilities .top-actions button[aria-label]::after {content:attr(aria-label);}
+#hud .hud-utilities .top-actions button span {display:inline;}
+#hud .hud-utilities .top-actions svg {display:block;width:18px;height:18px;stroke-width:1.85;}
+#hud #mini {display:block;flex:none;width:20px;height:20px;border-radius:6px;}
+.hud-utilities .top-actions kbd {margin-inline-start:auto;color:#5d6a55;}
+.in-cottage #hud .top-actions .hud-atlas-shortcut {display:none;}
+#hud .hud-heading :is(button,summary):focus-visible {outline:3px solid #8d512e;outline-offset:-3px;}
+#hud .topbar .pocket-book:focus-visible {outline-color:var(--ui-on-cover);}
+#game[data-contrast=high] #hud .hud-heading :is(#register-toggle,.pocket-book,summary,#garden-facts,.top-actions) {border:2px solid #26392b;}
+#game[data-contrast=high] #hud .hud-heading :is(.topbar,.location,.almanac) {background:transparent;color:inherit;box-shadow:none;}
+@media (max-width:660px),(max-height:520px) {
+  #register-toggle {min-height:46px;padding:3px 8px 3px 5px;gap:5px;}
+  .hud-imprint {width:30px;height:36px;}
+  #region-name {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;}
+  #hud .topbar .pocket-book {width:46px;padding:0;}
+  #hud .pocket-book span {position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);}
+}
+@media (pointer:coarse) {.hud-utilities .top-actions kbd {display:none;}}
+@media (max-height:410px) and (orientation:landscape) {
+  .hud-utilities .top-actions {grid-template-columns:repeat(2,minmax(0,1fr));width:22rem;}
+}
+@media (forced-colors:active) {
+  #hud .hud-heading :is(button,summary,#garden-facts,.top-actions) {border:1px solid ButtonText;}
+}
+#loading {
+  gap:7px;padding:16px;color:#3c533d;background:var(--ui-paper);text-align:center;
+}
+#loading::before {content:"";width:clamp(75px,14vmin,113px);height:clamp(100px,19vmin,151px);background:url('/art/sprout-pal.webp') center/contain no-repeat;}
+.loading-mark {font:700 clamp(2.5rem,6vmin,3.5rem)/1.15 var(--ui-sans);letter-spacing:-.02em;}
+#loading #loading-message {max-width:32em;color:#5e6c59;font:500 1rem/1.5 var(--ui-sans);}
+#loading button {min-height:44px;padding:7px 17px;border-radius:18px;background:var(--ui-leaf);color:white;}

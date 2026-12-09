@@ -1,0 +1,70 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {Group} from 'three';
+import {createWorld} from '../src/world.js';
+import {SPAWN,insideBed,findPath} from '../src/navigation.js';
+import {createFarm,DAY_SECONDS} from '../src/farm.js';
+import {restoreBorders} from '../src/flower-borders.js';
+import {advanceRainGarden,restoreRainGarden,workRainGarden} from '../src/rain-garden.js';
+import {RAIN_GARDEN,RAIN_BEDS,RAIN_EXTENSION,RAIN_PATH} from '../src/rain-garden-layout.js';
+import {POTATO_PLOTS} from '../src/potato-field-layout.js';
+import {SITES} from '../src/homestead.js';
+import {yardEdge} from '../src/pot-yard-layout.js';
+
+test('the meadow rain garden has a reachable sign and two distinct, grounded seasonal planting shelves',t=>{
+  const farm=createFarm(),state=restoreRainGarden(null,farm),borders=restoreBorders(null,farm);
+  const world=createWorld(new Group(),'meadow');t.after(()=>world.dispose());
+  const work=(action,i=0,species='')=>workRainGarden(state,farm,borders,action,i,species,state.revision);
+  const at=RAIN_GARDEN.pin,walk=(x,z)=>world.canWalk(x,z)&&!insideBed(x,z,.18);
+  const mark=world.landmarks.find(m=>m.id==='rainGarden');
+  assert.equal(mark.x,at.x);assert.equal(mark.z,at.z);
+  assert.deepEqual(findPath(SPAWN,at,walk,world.canCross).at(-1),at);
+  assert.ok(walk(at.x,at.z));assert.ok(SITES.every(s=>Math.hypot(at.x-s.x,at.z-s.z)>2));
+  assert.ok(POTATO_PLOTS.every(p=>Math.hypot(at.x-p.x,at.z-p.z)>5));assert.ok(yardEdge(at.x,at.z)>0);
+  world.syncRainGarden(state,farm);
+  const group=world.object.getObjectByName(RAIN_GARDEN.name);
+  assert.ok(group.getObjectByName('빗방울 무늬 현장 표지'));
+  assert.equal(group.getObjectByName('조성한 빗물정원').visible,false);
+  farm.coins=28;work('build');work('plant',0,'iris');work('plant',1,'daisy');
+  world.syncRainGarden(state,farm);
+  assert.ok(!walk(RAIN_BEDS[0].x,RAIN_BEDS[0].z));assert.ok(walk(at.x,at.z));
+  const low=group.getObjectByName('낮은 물받이'),high=group.getObjectByName('볕 드는 둑');
+  assert.ok(low.getObjectByName('꽃창포 · sprout'));assert.ok(high.getObjectByName('구절초 · sprout'));
+  assert.ok(high.position.y-world.groundHeight(high.position.x,high.position.z)>low.position.y-world.groundHeight(low.position.x,low.position.z)+.05);
+  const rainStart=2*DAY_SECONDS-84;
+  farm.elapsed=rainStart+220;advanceRainGarden(state,farm);world.syncRainGarden(state,farm);
+  assert.equal(group.getObjectByName('물받이에 고인 빗물').visible,true);
+  farm.elapsed=9*DAY_SECONDS;advanceRainGarden(state,farm);world.syncRainGarden(state,farm);
+  const flower=low.getObjectByName('꽃창포 · bloom');
+  assert.ok(flower.geometry.attributes.position.count>100);
+  work('move');world.syncRainGarden(state,farm);
+  assert.ok(high.getObjectByName('꽃창포 · bloom'));assert.equal(low.getObjectByName('꽃창포 · bloom'),undefined);
+  farm.elapsed=25*DAY_SECONDS;advanceRainGarden(state,farm);world.syncRainGarden(state,farm);
+  assert.ok(high.getObjectByName('꽃창포 · dormant'));assert.ok(low.getObjectByName('구절초 · dormant'));
+});
+
+test('buying the northern terrace changes its footprint, keeps the path around it clear and grounds its living division',t=>{
+  const farm=createFarm(),state=restoreRainGarden(null,farm),borders=restoreBorders(null,farm);
+  const world=createWorld(new Group(),'meadow');t.after(()=>world.dispose());
+  const job=(cmd,i=0,id='')=>workRainGarden(state,farm,borders,cmd,i,id,state.revision);
+  const walk=(x,z)=>world.canWalk(x,z)&&!insideBed(x,z,.18),pin=RAIN_GARDEN.pin,ext=RAIN_EXTENSION;
+  const group=world.object.getObjectByName(RAIN_GARDEN.name);
+  farm.coins=40;assert.ok(job('build').ok);job('plant',0,'iris');job('plant',1,'daisy');
+  farm.elapsed=8*DAY_SECONDS;advanceRainGarden(state,farm);world.syncRainGarden(state,farm);
+  assert.ok(walk(ext.x,ext.z));assert.equal(group.getObjectByName('확장한 북쪽 화단'),undefined);
+  assert.ok(job('expand').ok);assert.ok(job('divide-into',0,'2').ok);world.syncRainGarden(state,farm);
+  assert.ok(!walk(ext.x,ext.z));assert.ok(group.getObjectByName('확장한 북쪽 화단').visible);
+  assert.ok(group.getObjectByName('북쪽에 돋운 반그늘 돌단 흙'));assert.ok(group.getObjectByName('반그늘 돌단의 테두리와 성긴 버들발'));
+  const shelves=RAIN_BEDS.map(b=>group.getObjectByName(b.name));
+  assert.ok(shelves[0].getObjectByName('꽃창포 · leaf'));assert.ok(shelves[2].getObjectByName('꽃창포 · sprout'));
+  const heights=shelves.map(s=>s.position.y-world.groundHeight(s.position.x,s.position.z));
+  assert.ok(heights[0]<heights[2]&&heights[2]<heights[1]);
+  for(const [x,z] of RAIN_PATH)assert.ok(walk(x,z));
+  for(const target of [pin,{x:ext.x,z:ext.z-.99},...SITES.map(s=>({x:s.x,z:s.z+1.2}))]){
+    assert.deepEqual(findPath(SPAWN,target,walk,world.canCross).at(-1),target);
+  }
+  assert.ok(POTATO_PLOTS.every(p=>Math.hypot(ext.x-p.x,ext.z-p.z)>5));assert.ok(yardEdge(ext.x,ext.z)>3);
+  farm.elapsed=12*DAY_SECONDS;advanceRainGarden(state,farm);world.syncRainGarden(state,farm);
+  assert.ok(shelves[2].getObjectByName('꽃창포 · bloom'));job('cut',2);world.syncRainGarden(state,farm);
+  assert.ok(shelves[2].getObjectByName('꽃창포 · leaf'));assert.equal(shelves[2].getObjectByName('꽃창포 · bloom'),undefined);
+});
